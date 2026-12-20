@@ -391,6 +391,7 @@ class PN_COOKIES_MANAGER_Script_Blocker {
 	private function get_iframe_patterns() {
 		return array(
 			'youtube.com'      => 'functional',
+			'youtube-nocookie.com' => 'functional',
 			'youtu.be'         => 'functional',
 			'vimeo.com'        => 'functional',
 			'google.com/maps'  => 'functional',

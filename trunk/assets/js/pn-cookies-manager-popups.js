@@ -40,7 +40,7 @@
           
           // Add the close button only if ESC is not disabled
           if (!escDisabled) {
-            var closeButton = $('<button class="pn-cookies-manager-popup-close-wrapper" type="button"><i class="material-icons-outlined">close</i></button>');
+            var closeButton = $('<button class="pn-cookies-manager-popup-close-wrapper" type="button" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>');
             closeButton.on('click', function(e) {
               e.preventDefault();
               PN_COOKIES_MANAGER_Popups.close();

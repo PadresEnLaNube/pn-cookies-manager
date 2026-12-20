@@ -10,6 +10,10 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Ajax {
   /**
    * Load ajax functions.
@@ -41,13 +45,14 @@ class PN_COOKIES_MANAGER_Ajax {
 
       $pn_cookies_manager_ajax_keys_raw = !empty($_POST['pn_cookies_manager_ajax_keys']) ? map_deep(wp_unslash($_POST['pn_cookies_manager_ajax_keys']), 'sanitize_text_field') : [];
       $pn_cookies_manager_ajax_keys = array_map(function($key) {
+        $key = is_array($key) ? $key : [];
         return array(
-          'id' => sanitize_key($key['id']),
-          'node' => sanitize_key($key['node']),
-          'type' => sanitize_key($key['type']),
-          'field_config' => !empty($key['field_config']) ? $key['field_config'] : []
+          'id' => isset($key['id']) && is_scalar($key['id']) ? sanitize_key($key['id']) : '',
+          'node' => isset($key['node']) && is_scalar($key['node']) ? sanitize_key($key['node']) : '',
+          'type' => isset($key['type']) && is_scalar($key['type']) ? sanitize_key($key['type']) : '',
+          'field_config' => !empty($key['field_config']) && is_array($key['field_config']) ? $key['field_config'] : []
         );
-      }, $pn_cookies_manager_ajax_keys_raw);
+      }, is_array($pn_cookies_manager_ajax_keys_raw) ? $pn_cookies_manager_ajax_keys_raw : []);
 
       $pn_cookies_manager_key_value = [];
 
@@ -118,7 +123,7 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $user_ids = !empty($_POST['user_ids']) ? array_map('intval', (array) $_POST['user_ids']) : [];
+          $user_ids = !empty($_POST['user_ids']) ? array_map('intval', (array) wp_unslash($_POST['user_ids'])) : []; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- Each ID is cast with intval().
           $role = !empty($_POST['role']) ? sanitize_text_field(wp_unslash($_POST['role'])) : '';
           $action_type = !empty($_POST['action_type']) ? sanitize_text_field(wp_unslash($_POST['action_type'])) : '';
 
@@ -152,9 +157,9 @@ class PN_COOKIES_MANAGER_Ajax {
 
           $label = $role_labels[$role];
           if ($action_type === 'assign') {
-            $message = sprintf(__('%s role assigned to %d user(s) successfully.', 'pn-cookies-manager'), $label, $processed);
+            $message = sprintf(/* translators: 1: role name, 2: number of users. */ __('%1$s role assigned to %2$d user(s) successfully.', 'pn-cookies-manager'), $label, $processed);
           } else {
-            $message = sprintf(__('%s role removed from %d user(s) successfully.', 'pn-cookies-manager'), $label, $processed);
+            $message = sprintf(/* translators: 1: role name, 2: number of users. */ __('%1$s role removed from %2$d user(s) successfully.', 'pn-cookies-manager'), $label, $processed);
           }
 
           echo wp_json_encode([
@@ -164,10 +169,17 @@ class PN_COOKIES_MANAGER_Ajax {
           exit;
           break;
         case 'pn_cookies_manager_calendar_view':
-          $calendar_view = !empty($_POST['calendar_view']) ? sanitize_text_field(wp_unslash($_POST['calendar_view'])) : 'month';
-          $calendar_year = !empty($_POST['calendar_year']) ? intval($_POST['calendar_year']) : gmdate('Y');
-          $calendar_month = !empty($_POST['calendar_month']) ? intval($_POST['calendar_month']) : gmdate('m');
-          $calendar_day = !empty($_POST['calendar_day']) ? intval($_POST['calendar_day']) : gmdate('d');
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+          $calendar_view = !empty($_POST['calendar_view']) ? sanitize_key(wp_unslash($_POST['calendar_view'])) : 'month';
+          if (!in_array($calendar_view, ['month', 'week', 'day'], true)) {
+            $calendar_view = 'month';
+          }
+          $calendar_year = !empty($_POST['calendar_year']) ? intval(wp_unslash($_POST['calendar_year'])) : (int) gmdate('Y');
+          $calendar_month = !empty($_POST['calendar_month']) ? intval(wp_unslash($_POST['calendar_month'])) : (int) gmdate('m');
+          $calendar_day = !empty($_POST['calendar_day']) ? intval(wp_unslash($_POST['calendar_day'])) : (int) gmdate('d');
           
           $plugin_calendar = new PN_COOKIES_MANAGER_Calendar();
           $calendar_html = $plugin_calendar->pn_cookies_manager_calendar_render_view_content($calendar_view, $calendar_year, $calendar_month, $calendar_day);
@@ -204,7 +216,7 @@ class PN_COOKIES_MANAGER_Ajax {
           $export    = [];
 
           foreach ($options as $key => $config) {
-            if (!isset($config['input']) || in_array($config['input'], ['html_multi'])) continue;
+            if (!isset($config['input']) || in_array($config['input'], ['html_multi', 'cookie_scanner', 'scheduled_scan_report', 'banner_preview_button'])) continue;
             if (isset($config['type']) && in_array($config['type'], ['nonce', 'submit'])) continue;
             if (isset($config['section'])) continue;
 
@@ -224,7 +236,8 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $raw = isset($_POST['settings']) ? wp_unslash($_POST['settings']) : '';
+          // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- JSON payload; every imported value is allow-listed and sanitized after decoding below.
+          $raw = isset($_POST['settings']) && is_string($_POST['settings']) ? wp_unslash($_POST['settings']) : '';
           $import = json_decode($raw, true);
 
           if (!is_array($import) || empty($import)) {
@@ -238,10 +251,19 @@ class PN_COOKIES_MANAGER_Ajax {
           $count     = 0;
 
           foreach ($import as $key => $value) {
-            if (in_array($key, $allowed)) {
-              update_option($key, sanitize_text_field($value));
-              $count++;
+            if (!in_array($key, $allowed, true)) {
+              continue;
             }
+            if (is_array($value)) {
+              // Preserve array options (e.g. the cookie registry).
+              $value = map_deep($value, 'sanitize_text_field');
+            } elseif (is_scalar($value)) {
+              $value = sanitize_text_field((string) $value);
+            } else {
+              continue;
+            }
+            update_option($key, $value);
+            $count++;
           }
 
           echo wp_json_encode(['error_key' => '', 'count' => $count]);
@@ -255,8 +277,8 @@ class PN_COOKIES_MANAGER_Ajax {
           }
 
           // Increase execution time for batch
-          @set_time_limit(60); // 60 seconds per batch
-          @ini_set('memory_limit', '256M');
+          @set_time_limit(60); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_set_time_limit -- Best effort for long scans on shared hosting.
+          @ini_set('memory_limit', '256M'); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_ini_set -- Best effort for long scans on shared hosting.
 
           $urls_raw = isset($_POST['urls']) ? sanitize_textarea_field(wp_unslash($_POST['urls'])) : '';
           $urls = array_filter(array_map('trim', explode("\n", $urls_raw)));
@@ -285,9 +307,11 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $cookies_json = isset($_POST['cookies']) ? wp_unslash($_POST['cookies']) : '';
+          // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized -- JSON payload; decoded values are sanitized with map_deep() below.
+          $cookies_json = isset($_POST['cookies']) && is_string($_POST['cookies']) ? wp_unslash($_POST['cookies']) : '';
           $cookies = json_decode($cookies_json, true);
-          $urls_scanned = isset($_POST['urls_scanned']) ? intval($_POST['urls_scanned']) : 0;
+          $cookies = is_array($cookies) ? map_deep($cookies, 'sanitize_text_field') : [];
+          $urls_scanned = isset($_POST['urls_scanned']) ? absint(wp_unslash($_POST['urls_scanned'])) : 0;
 
           if (empty($cookies) || !is_array($cookies)) {
             echo wp_json_encode(['error_key' => 'no_cookies', 'message' => __('No cookies to save.', 'pn-cookies-manager')]);
@@ -304,17 +328,19 @@ class PN_COOKIES_MANAGER_Ajax {
           $scan_id = $scanner->save_scan_results($results);
 
           if ($scan_id === false) {
-            error_log('PN Cookies Manager - Failed to save scan results');
+            if (defined('WP_DEBUG') && WP_DEBUG) {
+              error_log('PN Cookies Manager - Failed to save scan results'); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging.
+            }
             echo wp_json_encode([
               'error_key' => 'save_failed',
               'scan_id' => null,
-              'message' => sprintf(__('Scan completed. Found %d cookies on %d pages. Warning: Failed to save scan history.', 'pn-cookies-manager'), count($cookies), $urls_scanned),
+              'message' => sprintf(/* translators: 1: number of cookies found, 2: number of pages scanned. */ __('Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save scan history.', 'pn-cookies-manager'), count($cookies), $urls_scanned),
             ]);
           } else {
             echo wp_json_encode([
               'error_key' => '',
               'scan_id' => $scan_id,
-              'message' => sprintf(__('Scan completed. Found %d unique cookies on %d pages.', 'pn-cookies-manager'), count($cookies), $urls_scanned),
+              'message' => sprintf(/* translators: 1: number of cookies found, 2: number of pages scanned. */ __('Scan completed. Found %1$d unique cookies on %2$d pages.', 'pn-cookies-manager'), count($cookies), $urls_scanned),
             ]);
           }
           exit;
@@ -327,8 +353,8 @@ class PN_COOKIES_MANAGER_Ajax {
           }
 
           // Increase execution time and memory for large scans
-          @set_time_limit(300); // 5 minutes
-          @ini_set('memory_limit', '512M');
+          @set_time_limit(300); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_set_time_limit -- Best effort for long scans on shared hosting.
+          @ini_set('memory_limit', '512M'); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_ini_set -- Best effort for long scans on shared hosting.
 
           $urls_raw = isset($_POST['urls']) ? sanitize_textarea_field(wp_unslash($_POST['urls'])) : '';
           $urls = array_filter(array_map('trim', explode("\n", $urls_raw)));
@@ -350,14 +376,16 @@ class PN_COOKIES_MANAGER_Ajax {
           $scan_id = $scanner->save_scan_results($results);
 
           if ($scan_id === false) {
-            error_log('PN Cookies Manager - Failed to save scan results');
+            if (defined('WP_DEBUG') && WP_DEBUG) {
+              error_log('PN Cookies Manager - Failed to save scan results'); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging.
+            }
             echo wp_json_encode([
               'error_key' => 'save_failed',
               'scan_id' => null,
               'cookies' => $results['cookies'],
               'urls_scanned' => $results['urls_scanned'],
               'errors' => $results['errors'],
-              'message' => sprintf(__('Scan completed. Found %d cookies on %d pages. Warning: Failed to save scan history.', 'pn-cookies-manager'), count($results['cookies']), $results['urls_scanned']),
+              'message' => sprintf(/* translators: 1: number of cookies found, 2: number of pages scanned. */ __('Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save scan history.', 'pn-cookies-manager'), count($results['cookies']), $results['urls_scanned']),
             ]);
           } else {
             echo wp_json_encode([
@@ -366,7 +394,7 @@ class PN_COOKIES_MANAGER_Ajax {
               'cookies' => $results['cookies'],
               'urls_scanned' => $results['urls_scanned'],
               'errors' => $results['errors'],
-              'message' => sprintf(__('Scan completed. Found %d cookies on %d pages.', 'pn-cookies-manager'), count($results['cookies']), $results['urls_scanned']),
+              'message' => sprintf(/* translators: 1: number of cookies found, 2: number of pages scanned. */ __('Scan completed. Found %1$d cookies on %2$d pages.', 'pn-cookies-manager'), count($results['cookies']), $results['urls_scanned']),
             ]);
           }
           exit;
@@ -378,7 +406,7 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $scan_id = isset($_POST['scan_id']) ? intval($_POST['scan_id']) : 0;
+          $scan_id = isset($_POST['scan_id']) ? absint(wp_unslash($_POST['scan_id'])) : 0;
 
           if (empty($scan_id)) {
             echo wp_json_encode(['error_key' => 'invalid_scan_id']);
@@ -396,7 +424,7 @@ class PN_COOKIES_MANAGER_Ajax {
           echo wp_json_encode([
             'error_key' => '',
             'csv' => $csv,
-            'filename' => 'cookie-scan-' . date('Y-m-d-H-i-s') . '.csv',
+            'filename' => 'cookie-scan-' . wp_date('Y-m-d-H-i-s') . '.csv',
           ]);
           exit;
           break;
@@ -440,7 +468,7 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $scan_id = isset($_POST['scan_id']) ? intval($_POST['scan_id']) : 0;
+          $scan_id = isset($_POST['scan_id']) ? absint(wp_unslash($_POST['scan_id'])) : 0;
 
           if (empty($scan_id)) {
             echo wp_json_encode(['error_key' => 'invalid_scan_id']);
@@ -470,7 +498,7 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $scan_id = isset($_POST['scan_id']) ? intval($_POST['scan_id']) : 0;
+          $scan_id = isset($_POST['scan_id']) ? absint(wp_unslash($_POST['scan_id'])) : 0;
 
           if (empty($scan_id)) {
             echo wp_json_encode(['error_key' => 'invalid_scan_id']);
@@ -505,7 +533,7 @@ class PN_COOKIES_MANAGER_Ajax {
           }
 
           $slug = isset($_POST['slug']) ? sanitize_text_field( wp_unslash( $_POST['slug'] ) ) : '';
-          $allowed_slugs = ['pn-customers-manager', 'mailpn', 'userspn', 'pn-tasks-manager'];
+          $allowed_slugs = ['pn-customers-manager', 'mailpn', 'userspn', 'pn-tasks-manager', 'pn-learning-manager'];
 
           if (!in_array($slug, $allowed_slugs, true)) {
             echo wp_json_encode(['error_key' => 'invalid_slug']);
@@ -555,6 +583,7 @@ class PN_COOKIES_MANAGER_Ajax {
             'mailpn'               => 'mailpn/mailpn.php',
             'userspn'              => 'userspn/userspn.php',
             'pn-tasks-manager'     => 'pn-tasks-manager/pn-tasks-manager.php',
+            'pn-learning-manager'  => 'pn-learning-manager/pn-learning-manager.php',
           ];
 
           if (!isset($plugin_files[$slug])) {
@@ -580,7 +609,7 @@ class PN_COOKIES_MANAGER_Ajax {
             exit;
           }
 
-          $scan_id = isset($_POST['scan_id']) ? intval($_POST['scan_id']) : 0;
+          $scan_id = isset($_POST['scan_id']) ? absint(wp_unslash($_POST['scan_id'])) : 0;
 
           if (empty($scan_id)) {
             echo wp_json_encode(['error_key' => 'invalid_scan_id', 'message' => __('Invalid scan ID.', 'pn-cookies-manager')]);
@@ -682,13 +711,15 @@ class PN_COOKIES_MANAGER_Ajax {
           }
 
           $message = sprintf(
-            __('%d cookies imported successfully, %d skipped (already exist).', 'pn-cookies-manager'),
+            /* translators: 1: cookies imported, 2: cookies skipped as duplicates. */
+            __('%1$d cookies imported successfully, %2$d skipped (already exist).', 'pn-cookies-manager'),
             $imported_count,
             $skipped_count
           );
 
           if (!empty($categories_affected)) {
             $message .= ' ' . sprintf(
+              /* translators: %s: comma-separated category names. */
               __('Categories affected: %s', 'pn-cookies-manager'),
               implode(', ', array_map('ucfirst', $categories_affected))
             );
@@ -706,9 +737,13 @@ class PN_COOKIES_MANAGER_Ajax {
 
         case 'pn_cookies_manager_auto_configure':
           if (!current_user_can('manage_options')) {
-            echo wp_json_encode(['error_key' => 'permission_denied']);
+            echo wp_json_encode([
+              'error_key' => 'permission_denied',
+              'error_content' => __('You do not have permission to auto-configure this plugin.', 'pn-cookies-manager'),
+            ]);
             exit;
           }
+          $presets_added = 0;
 
           // Populate all preset cookies into each category
           $presets = PN_COOKIES_MANAGER_Settings::pn_cookies_manager_get_presets();
@@ -742,6 +777,7 @@ class PN_COOKIES_MANAGER_Ajax {
               $existing_durations[] = $preset['duration'];
               $existing_descriptions[] = $preset['description'];
               $lower_map[] = strtolower(trim($preset['id']));
+              $presets_added++;
             }
 
             update_option('pn_cookies_manager_cookies_' . $cat . '_id', $existing_ids, false);
@@ -779,20 +815,78 @@ class PN_COOKIES_MANAGER_Ajax {
           update_option('pn_cookies_manager_google_consent_mode', 'on');
           update_option('pn_cookies_manager_analytics_enabled', 'on');
 
-          // Mark as auto-configured
+          // Verify the writes really persisted before claiming success:
+          // read the key options back and compare with what was applied.
+          // (update_option() alone cannot tell us: it returns false when
+          // the stored value already equals the new one.)
+          $expected = [
+            'pn_cookies_manager_banner_position' => 'bottom',
+            'pn_cookies_manager_banner_layout' => 'box',
+            'pn_cookies_manager_script_blocking_enabled' => 'on',
+            'pn_cookies_manager_gcm_mode' => 'advanced',
+            'pn_cookies_manager_gcm_regional_defaults' => 'strict',
+            'pn_cookies_manager_gpc_enabled' => 'on',
+            'pn_cookies_manager_geo_fallback' => 'strict',
+            'pn_cookies_manager_google_consent_mode' => 'on',
+            'pn_cookies_manager_analytics_enabled' => 'on',
+          ];
+          foreach ($expected as $option_name => $option_value) {
+            if (get_option($option_name) !== $option_value) {
+              echo wp_json_encode([
+                'error_key' => 'auto_configure_not_saved',
+                'error_content' => __('Auto-configure could not save the recommended settings. Please check that options can be written and try again.', 'pn-cookies-manager'),
+              ]);
+              exit;
+            }
+          }
+
+          $total_cookies = 0;
+          foreach ($valid_categories as $cat) {
+            $ids = get_option('pn_cookies_manager_cookies_' . $cat . '_id', []);
+            $total_cookies += is_array($ids) ? count($ids) : 0;
+          }
+
+          // Mark as auto-configured only once everything is verified saved.
           update_option('pn_cookies_manager_auto_configured', true);
+
+          $summary = [
+            sprintf(
+              /* translators: 1: presets added now, 2: total cookies in the registry */
+              __('Cookie registry: %1$d preset(s) added, %2$d cookie(s) registered in total.', 'pn-cookies-manager'),
+              $presets_added,
+              $total_cookies
+            ),
+            __('Script blocking before consent: enabled with the default patterns.', 'pn-cookies-manager'),
+            __('Google Consent Mode v2: advanced, strict regional defaults, GPC enabled.', 'pn-cookies-manager'),
+            __('Consent analytics: enabled.', 'pn-cookies-manager'),
+          ];
+          $message = __('Quick Setup complete: recommended GDPR defaults applied and saved.', 'pn-cookies-manager');
+
+          // Leave a one-time notice for the reloaded settings page, so the
+          // confirmation does not vanish with the page reload.
+          set_transient(
+            'pn_cookies_manager_auto_configure_notice_' . get_current_user_id(),
+            $message . ' ' . implode(' ', $summary),
+            120
+          );
 
           echo wp_json_encode([
             'error_key' => '',
-            'message' => __('Plugin auto-configured successfully with recommended defaults.', 'pn-cookies-manager'),
+            'message' => $message,
+            'summary' => $summary,
           ]);
           exit;
           break;
 
         case 'pn_cookies_manager_complete_tutorial':
-          $completed = !empty($_POST['completed']) ? true : false;
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'permission_denied']);
+            exit;
+          }
+          $completed = isset($_POST['completed']) && 'false' !== sanitize_text_field(wp_unslash($_POST['completed'])) && !empty($_POST['completed']);
           PN_COOKIES_MANAGER_Tutorial::mark_completed($completed);
           echo wp_json_encode(['success' => true]);
+          exit;
           exit;
           break;
       }

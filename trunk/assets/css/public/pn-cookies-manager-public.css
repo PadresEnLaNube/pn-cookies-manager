@@ -18,3 +18,29 @@
     font-size:225px!important;
     padding:50px 0;
 }
+/* CCPA/CPRA Do Not Sell link, footer link and opt-out panel */
+.pncm-do-not-sell-footer{
+    text-align:center;
+    padding:12px 16px;
+    font-size:14px;
+}
+.pncm-ccpa-panel{
+    max-width:720px;
+    margin:24px auto;
+    padding:24px;
+    border:1px solid rgba(0,0,0,.15);
+    border-radius:8px;
+}
+.pncm-ccpa-panel__btn{
+    display:inline-block;
+    margin:8px 8px 0 0;
+    padding:10px 18px;
+    border:0;
+    border-radius:6px;
+    cursor:pointer;
+    font:inherit;
+}
+.pncm-ccpa-panel__btn--secondary{
+    background:transparent;
+    border:1px solid currentColor;
+}

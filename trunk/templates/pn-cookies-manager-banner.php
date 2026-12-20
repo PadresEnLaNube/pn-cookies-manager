@@ -52,7 +52,7 @@ if (empty($pn_cookies_manager_title)) {
   $pn_cookies_manager_title = __('We use cookies', 'pn-cookies-manager');
 }
 if (empty($pn_cookies_manager_message)) {
-  $pn_cookies_manager_message = __('We use cookies to improve your experience. By continuing to browse, you accept our use of cookies.', 'pn-cookies-manager');
+  $pn_cookies_manager_message = __('We use cookies to improve your experience. Choose which categories you accept; you can change your choice at any time.', 'pn-cookies-manager');
 }
 if (empty($pn_cookies_manager_accept_text)) {
   $pn_cookies_manager_accept_text = __('Accept all', 'pn-cookies-manager');
@@ -151,7 +151,7 @@ $pn_cookies_manager_save_text = __('Save preferences', 'pn-cookies-manager');
 <div class="pn-cookies-manager-banner-overlay" aria-hidden="true"></div>
 
 <!-- Cookie Banner -->
-<div class="<?php echo esc_attr($pn_cookies_manager_banner_classes); ?>" role="dialog" aria-labelledby="pn-cookies-manager-banner-title" aria-describedby="pn-cookies-manager-banner-message" aria-modal="false">
+<div class="<?php echo esc_attr($pn_cookies_manager_banner_classes); ?>" role="dialog" tabindex="-1" aria-labelledby="pn-cookies-manager-banner-title" aria-describedby="pn-cookies-manager-banner-message" aria-modal="false">
   <?php if (!empty($pn_cookies_manager_title)) : ?>
     <h3 class="pn-cookies-manager-banner-title" id="pn-cookies-manager-banner-title"><?php echo esc_html($pn_cookies_manager_title); ?></h3>
   <?php endif; ?>

@@ -12,6 +12,9 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
 
 class PN_COOKIES_MANAGER {
 	/**
@@ -49,11 +52,7 @@ class PN_COOKIES_MANAGER {
 	 * @since    1.0.0
 	 */
 	public function __construct() {
-		if (defined('PN_COOKIES_MANAGER_VERSION')) {
-			$this->pn_cookies_manager_version = PN_COOKIES_MANAGER_VERSION;
-		} else {
-			$this->pn_cookies_manager_version = '1.0.55';
-		}
+		$this->pn_cookies_manager_version = PN_COOKIES_MANAGER_VERSION;
 
 		$this->pn_cookies_manager_plugin_name = 'pn-cookies-manager';
 
@@ -72,6 +71,9 @@ class PN_COOKIES_MANAGER {
 		self::pn_cookies_manager_load_analytics();
 		self::pn_cookies_manager_load_script_blocker();
 		self::pn_cookies_manager_load_wp_consent_api();
+		self::pn_cookies_manager_load_ai();
+		self::pn_cookies_manager_load_scheduled_scan();
+		self::pn_cookies_manager_load_privacy_extras();
 	}
 			
 	/**
@@ -210,6 +212,25 @@ class PN_COOKIES_MANAGER {
 		 */
 		require_once PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-wp-consent-api.php';
 
+		/**
+		 * The class defining the AI layer (Abilities API, REST discovery, llms.txt).
+		 */
+		require_once PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-ai.php';
+
+		/**
+		 * The class defining the scheduled weekly cookie scan.
+		 */
+		require_once PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-scheduled-scan.php';
+
+		/**
+		 * Regional privacy extras: CCPA/CPRA opt-out, experimental TCF
+		 * v2.2 and cross-subdomain consent (all off by default).
+		 */
+		$pn_cm_privacy_file = PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-privacy-extras.php';
+		if (file_exists($pn_cm_privacy_file)) {
+			require_once $pn_cm_privacy_file;
+		}
+
 		$this->pn_cookies_manager_loader = new PN_COOKIES_MANAGER_Loader();
 	}
 
@@ -310,6 +331,7 @@ class PN_COOKIES_MANAGER {
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_action('admin_menu', $plugin_settings, 'pn_cookies_manager_admin_menu');
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_action('activated_plugin', $plugin_settings, 'pn_cookies_manager_activated_plugin');
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_action('admin_init', $plugin_settings, 'pn_cookies_manager_check_activation');
+		$this->pn_cookies_manager_loader->pn_cookies_manager_add_action('admin_notices', $plugin_settings, 'pn_cookies_manager_trusted_proxy_notice');
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_filter('plugin_action_links_pn-cookies-manager/pn-cookies-manager.php', $plugin_settings, 'pn_cookies_manager_plugin_action_links');
 	}
 
@@ -344,7 +366,6 @@ class PN_COOKIES_MANAGER {
 	 */
 	private function pn_cookies_manager_load_shortcodes() {
 		$plugin_shortcodes = new PN_COOKIES_MANAGER_Shortcodes();
-		$this->pn_cookies_manager_loader->pn_cookies_manager_add_shortcode('pn-cookies-manager-test', $plugin_shortcodes, 'pn_cookies_manager_test');
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_shortcode('pn-cookies-manager-call-to-action', $plugin_shortcodes, 'pn_cookies_manager_call_to_action');
 		$this->pn_cookies_manager_loader->pn_cookies_manager_add_shortcode('pn-cookies-manager-cookies-list', $plugin_shortcodes, 'pn_cookies_manager_cookies_list');
 	}
@@ -482,6 +503,39 @@ class PN_COOKIES_MANAGER {
 		if ( $wp_consent->is_active() ) {
 			$wp_consent->register();
 		}
+	}
+
+	/**
+	 * Load the AI layer (Abilities API, REST pn/v1 discovery, llms.txt).
+	 *
+	 * @since    1.0.58
+	 * @access   private
+	 */
+	private function pn_cookies_manager_load_ai() {
+		PN_COOKIES_MANAGER_AI::register();
+	}
+
+	/**
+	 * Load the scheduled weekly cookie scan (cron, report, alerts).
+	 *
+	 * @since    1.0.59
+	 * @access   private
+	 */
+	private function pn_cookies_manager_load_scheduled_scan() {
+		PN_COOKIES_MANAGER_Scheduled_Scan::register();
+	}
+
+	/**
+	 * Load regional privacy extras (CCPA/CPRA, experimental TCF,
+	 * cross-subdomain consent). Registers option validation,
+	 * shortcodes and the optional footer link; every feature stays
+	 * off until enabled in settings.
+	 *
+	 * @since 1.0.63
+	 * @access private
+	 */
+	private function pn_cookies_manager_load_privacy_extras() {
+		PN_COOKIES_MANAGER_Privacy_Extras::register();
 	}
 
 	/**

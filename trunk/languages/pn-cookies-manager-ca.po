@@ -1,31 +1,35 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: PN Cookies Manager\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-11 10:13+0000\n"
-"PO-Revision-Date: 2026-07-03 13:45+0000\n"
-"Last-Translator: Relatia.es\n"
-"Language-Team: Catalan\n"
+"POT-Creation-Date: 2025-12-26 08:36+0000\n"
+"PO-Revision-Date: 2026-12-19 19:01+0100\n"
+"Last-Translator: Padres en la Nube (machine-assisted, informal address)\n"
+"Language-Team: Català\n"
 "Language: ca\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.8.1; wp-6.9.1; php-8.3.28\n"
-"X-Domain: pn-cookies-manager"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: pn-cookies-manager\n"
+"X-Generator: PN i18n (machine-assisted from es_ES)\n"
 
 #. 1: accepted count, 2: rejected count, 3: acceptance percentage
-#: includes/class-pn-cookies-manager-analytics.php:345
+#: includes/class-pn-cookies-manager-analytics.php:511
 #, php-format
 msgid "%1$s accepted / %2$s rejected (%3$s%%)"
-msgstr "%1$s acceptat / %2$s rebutjat (%3$s%%)"
+msgstr "%1$s acceptats / %2$s rebutjats (%3$s%%)"
 
-#: includes/class-pn-cookies-manager-ajax.php:652
+#: includes/class-pn-cookies-manager-analytics.php:622
+msgid "%d consent log entries purged."
+msgstr "S'han eliminat %d entrades del registre de consentiment."
+
+#: includes/class-pn-cookies-manager-ajax.php:662
 msgid "%d cookies imported successfully, %d skipped (already exist)."
-msgstr "%d galetes importades correctament, %d omeses (ja existeixen)."
+msgstr "%d cookies importades correctament, %d omeses (ja existeixen)."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:117
+#: includes/admin/class-pn-cookies-manager-admin.php:122
 msgid "%d pages selected"
 msgstr "%d pàgines seleccionades"
 
@@ -38,16 +42,16 @@ msgstr "Cal %s."
 #: includes/class-pn-cookies-manager-ajax.php:153
 #, php-format
 msgid "%s role assigned to %d user(s) successfully."
-msgstr "El rol %s s'ha assignat correctament a %d usuaris."
+msgstr "%s rol assignat a %d usuari(s) correctament."
 
 #: includes/class-pn-cookies-manager-ajax.php:155
 #, php-format
 msgid "%s role removed from %d user(s) successfully."
-msgstr "El rol %s s'ha eliminat correctament de %d usuari(s)."
+msgstr "El rol %s s'ha eliminat correctament de l'usuari(s) %d."
 
 #: includes/class-pn-cookies-manager-settings.php:266
 msgid "+ Add selected"
-msgstr "+ Afegeix la selecció"
+msgstr "+ Afegir seleccionats"
 
 #: includes/class-pn-cookies-manager-settings.php:135
 #: includes/class-pn-cookies-manager-settings.php:167
@@ -62,18 +66,18 @@ msgstr "1 minut"
 #: includes/class-pn-cookies-manager-settings.php:65
 #: includes/class-pn-cookies-manager-settings.php:117
 #: includes/class-pn-cookies-manager-settings.php:129
-#: includes/class-pn-cookies-manager-scanner.php:468
+#: includes/class-pn-cookies-manager-scanner.php:473
 msgid "1 year"
 msgstr "1 any"
 
 #: includes/class-pn-cookies-manager-settings.php:155
-#: includes/class-pn-cookies-manager-scanner.php:457
+#: includes/class-pn-cookies-manager-scanner.php:462
 msgid "13 months"
 msgstr "13 mesos"
 
 #: includes/class-pn-cookies-manager-settings.php:91
 #: includes/class-pn-cookies-manager-settings.php:97
-#: includes/class-pn-cookies-manager-scanner.php:419
+#: includes/class-pn-cookies-manager-scanner.php:424
 msgid "2 years"
 msgstr "2 anys"
 
@@ -85,8 +89,8 @@ msgstr "24 hores"
 msgid "30 minutes"
 msgstr "30 minuts"
 
-#: includes/class-pn-cookies-manager-scanner.php:407
-#: includes/class-pn-cookies-manager-scanner.php:431
+#: includes/class-pn-cookies-manager-scanner.php:412
+#: includes/class-pn-cookies-manager-scanner.php:436
 msgid "6 months"
 msgstr "6 mesos"
 
@@ -100,194 +104,241 @@ msgstr "6 mesos"
 msgid "90 days"
 msgstr "90 dies"
 
-#: includes/class-pn-cookies-manager-analytics.php:316
-#: includes/class-pn-cookies-manager-analytics.php:417
+#: includes/class-pn-cookies-manager-analytics.php:482
+#: includes/class-pn-cookies-manager-analytics.php:583
 msgid "Accept All"
-msgstr "Accepta-ho tot"
+msgstr "Acceptar-ho tot"
 
 #: templates/pn-cookies-manager-banner.php:58
 #: includes/class-pn-cookies-manager-settings.php:641
 #: includes/public/class-pn-cookies-manager-public.php:104
-#: includes/admin/class-pn-cookies-manager-admin.php:78
+#: includes/admin/class-pn-cookies-manager-admin.php:83
 msgid "Accept all"
-msgstr "Accepta-ho tot"
+msgstr "Acceptar-ho tot"
 
 #: includes/class-pn-cookies-manager-settings.php:704
 msgid "Accept button background"
-msgstr "Fons del botó Accepta"
+msgstr "Fons del botó D'acord"
 
 #: includes/class-pn-cookies-manager-settings.php:640
 msgid "Accept button text"
-msgstr "Accepta el text del botó"
+msgstr "Text del botó D'acord"
 
 #: includes/class-pn-cookies-manager-settings.php:713
 msgid "Accept button text color"
-msgstr "Accepta el color del text del botó"
+msgstr "Color del text del botó D'acord"
 
 #. %d: number of "accept all" consent actions
-#: includes/class-pn-cookies-manager-analytics.php:399
+#: includes/class-pn-cookies-manager-analytics.php:565
 msgid "Accept: %d"
-msgstr "Accepta: %d"
+msgstr "Acceptar: %d"
 
-#: includes/class-pn-cookies-manager-forms.php:820
+#: includes/class-pn-cookies-manager-forms.php:837
 msgid "Actions"
-msgstr "Accions"
+msgstr "Comportament"
 
-#: includes/class-pn-cookies-manager-settings.php:1232
-#: includes/class-pn-cookies-manager-settings.php:1283
+#: includes/class-pn-cookies-manager-settings.php:1378
+#: includes/class-pn-cookies-manager-settings.php:1430
 msgid "Activate"
 msgstr "Activa"
 
-#: includes/class-pn-cookies-manager-settings.php:1279
+#: includes/class-pn-cookies-manager-settings.php:1426
 msgid "Activating..."
 msgstr "Activant..."
 
-#: includes/class-pn-cookies-manager-settings.php:1227
-#: includes/class-pn-cookies-manager-settings.php:1282
+#: includes/class-pn-cookies-manager-settings.php:1373
+#: includes/class-pn-cookies-manager-settings.php:1429
 msgid "Active"
 msgstr "Actiu"
 
-#: includes/class-pn-cookies-manager-forms.php:445
+#: includes/class-pn-cookies-manager-forms.php:462
 msgid "Add audio"
-msgstr "Afegeix àudio"
+msgstr "Afegir àudio"
 
-#: includes/class-pn-cookies-manager-forms.php:445
+#: includes/class-pn-cookies-manager-forms.php:462
 msgid "Add audios"
-msgstr "Afegeix àudios"
+msgstr "Afegir àudios"
 
-#: includes/class-pn-cookies-manager-forms.php:578
+#: includes/class-pn-cookies-manager-forms.php:595
 msgid "Add element"
-msgstr "Afegeix un element"
+msgstr "Afegir element"
 
-#: includes/class-pn-cookies-manager-forms.php:466
+#: includes/class-pn-cookies-manager-forms.php:483
 msgid "Add file"
-msgstr "Afegeix un fitxer"
+msgstr "Afegeix fitxer"
 
-#: includes/class-pn-cookies-manager-forms.php:466
+#: includes/class-pn-cookies-manager-forms.php:483
 msgid "Add files"
 msgstr "Afegeix fitxers"
 
-#: includes/class-pn-cookies-manager-forms.php:403
+#: includes/class-pn-cookies-manager-forms.php:420
 msgid "Add image"
-msgstr "Afegeix una imatge"
+msgstr "Afegir imatge"
 
-#: includes/class-pn-cookies-manager-forms.php:403
+#: includes/class-pn-cookies-manager-forms.php:420
 msgid "Add images"
-msgstr "Afegeix imatges"
+msgstr "Afegir imatges"
 
-#: includes/class-pn-cookies-manager-forms.php:424
+#: includes/class-pn-cookies-manager-forms.php:441
 msgid "Add video"
-msgstr "Afegeix vídeo"
+msgstr "Afegir vídeo"
 
-#: includes/class-pn-cookies-manager-forms.php:424
+#: includes/class-pn-cookies-manager-forms.php:441
 msgid "Add videos"
-msgstr "Afegeix vídeos"
+msgstr "Afegir vídeos"
+
+#: includes/class-pn-cookies-manager-settings.php:966
+msgid "Advanced (default)"
+msgstr "Avançat (predeterminat)"
+
+#: includes/class-pn-cookies-manager-settings.php:963
+msgid ""
+"Advanced: Tags load with denied state and update on consent (recommended). "
+"Basic: Tags are completely blocked until consent is given."
+msgstr ""
+"Avançat: Les etiquetes es carreguen amb estat denegat i s'actualitzen en "
+"rebre el consentiment (recomanat). Bàsic: Les etiquetes es bloquegen "
+"completament fins que s'atorga el consentiment."
 
 #: templates/pn-cookies-manager-banner.php:90
-#: includes/class-pn-cookies-manager-analytics.php:307
+#: includes/class-pn-cookies-manager-analytics.php:473
 #: includes/class-pn-cookies-manager-settings.php:830
-#: includes/admin/class-pn-cookies-manager-admin.php:71
+#: includes/admin/class-pn-cookies-manager-admin.php:76
 msgid "Advertising"
 msgstr "Publicitat"
+
+#: includes/class-pn-cookies-manager-settings.php:919
+msgid "Advertising blocking patterns"
+msgstr "Patrons de bloqueig publicitari"
 
 #: includes/class-pn-cookies-manager-shortcodes.php:112
 msgid "Advertising Cookies"
 msgstr "Galetes publicitàries"
 
-#: includes/class-pn-cookies-manager-analytics.php:456
+#: includes/class-pn-cookies-manager-analytics.php:648
 msgid "All time"
-msgstr "Tots els temps"
+msgstr "Tot el temps"
 
 #: includes/class-pn-cookies-manager-settings.php:258
 msgid "already added"
 msgstr "ja afegit"
 
-#: includes/class-pn-cookies-manager-settings.php:976
+#: includes/class-pn-cookies-manager-settings.php:1115
 msgid "Alternative background color"
-msgstr "Color de fons alternatiu"
+msgstr "Fons alternatiu"
 
-#: includes/class-pn-cookies-manager-settings.php:986
+#: includes/class-pn-cookies-manager-settings.php:1125
 msgid "Alternative border color"
-msgstr "Color de vora alternatiu"
+msgstr "Vora alternativa"
 
-#: includes/class-pn-cookies-manager-settings.php:966
+#: includes/class-pn-cookies-manager-settings.php:1105
 msgid "Alternative color"
 msgstr "Color alternatiu"
 
 #: includes/class-pn-cookies-manager-common.php:182
 msgid "An error has occurred. Please try again in a few minutes."
-msgstr ""
-"S'ha produït un error. Si us plau, torneu-ho a intentar d'aquí a uns minuts."
+msgstr "S'ha produït un error. Torneu-ho a intentar en uns minuts."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:100
+#: includes/admin/class-pn-cookies-manager-admin.php:105
 msgid "An error occurred during the scan."
 msgstr "S'ha produït un error durant l'escaneig."
 
 #: templates/pn-cookies-manager-banner.php:80
-#: includes/class-pn-cookies-manager-analytics.php:67
-#: includes/class-pn-cookies-manager-analytics.php:68
-#: includes/class-pn-cookies-manager-analytics.php:305
+#: includes/class-pn-cookies-manager-analytics.php:220
+#: includes/class-pn-cookies-manager-analytics.php:221
+#: includes/class-pn-cookies-manager-analytics.php:471
 #: includes/class-pn-cookies-manager-settings.php:822
-#: includes/admin/class-pn-cookies-manager-admin.php:69
+#: includes/admin/class-pn-cookies-manager-admin.php:74
 msgid "Analytics"
 msgstr "Analítica"
 
+#: includes/class-pn-cookies-manager-tutorial.php:163
+msgid "Analytics and performance cookies"
+msgstr "Galetes d'anàlisi i rendiment"
+
+#: includes/class-pn-cookies-manager-settings.php:909
+msgid "Analytics blocking patterns"
+msgstr "Patrons de bloqueig analític"
+
 #: includes/class-pn-cookies-manager-shortcodes.php:104
 msgid "Analytics Cookies"
-msgstr "Galetes d'analítica"
+msgstr "Galetes d'anàlisi"
 
-#: includes/class-pn-cookies-manager-analytics.php:442
+#: includes/class-pn-cookies-manager-analytics.php:634
 msgid "Analytics data has been cleared."
-msgstr "Les dades d'analítica s'han esborrat."
+msgstr "Les dades analítiques han estat eliminades."
 
-#: includes/class-pn-cookies-manager-analytics.php:482
+#: includes/class-pn-cookies-manager-analytics.php:674
 msgid ""
 "Are you sure you want to delete all analytics data? This action cannot be "
 "undone."
 msgstr ""
-"Esteu segur que voleu suprimir totes les dades analítiques? Aquesta acció no "
+"Estàs segur que vols suprimir totes les dades analítiques? Aquesta acció no "
 "es pot desfer."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:114
+#: includes/admin/class-pn-cookies-manager-admin.php:119
 msgid "Are you sure you want to delete this scan?"
-msgstr "Esteu segur que voleu suprimir aquesta exploració?"
+msgstr "Estàs segur que vols suprimir aquest escaneig?"
 
-#: includes/class-pn-cookies-manager-forms.php:764
+#: includes/class-pn-cookies-manager-settings.php:1419
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Segur que vols amagar la imatge del banner? Pots tornar a activar-la a la "
+"configuració del sistema."
+
+#: includes/class-pn-cookies-manager-analytics.php:696
+msgid "Are you sure you want to purge old consent log entries?"
+msgstr ""
+"Estàs segur que vols suprimir les entrades antigues del registre de "
+"consentiment?"
+
+#: includes/class-pn-cookies-manager-forms.php:781
 #, php-format
 msgid "Assign %s Role"
-msgstr "Assigna el rol de %s"
+msgstr "Assignar rol a %s"
 
-#: includes/class-pn-cookies-manager-forms.php:296
+#: includes/class-pn-cookies-manager-forms.php:310
 msgid "Atleast 8 Character"
 msgstr "Almenys 8 caràcters"
 
+#: includes/class-pn-cookies-manager-tutorial.php:242
+#: includes/class-pn-cookies-manager-tutorial.php:282
+msgid "Back"
+msgstr "Enrere"
+
 #: includes/class-pn-cookies-manager-settings.php:686
 msgid "Banner background color"
-msgstr "Color de fons del bàner"
+msgstr "Color de fons del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:507
 msgid "Banner layout"
-msgstr "Disseny de bàner"
+msgstr "Disseny del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:618
 msgid "Banner message"
-msgstr "Missatge de bàner"
+msgstr "Missatge del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:484
 msgid "Banner Position"
-msgstr "Posició del bàner"
+msgstr "Posició del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:492
 msgid "Banner position"
-msgstr "Posició del bàner"
+msgstr "Posició del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:695
 msgid "Banner text color"
-msgstr "Color del text del bàner"
+msgstr "Color del text del banner"
 
 #: includes/class-pn-cookies-manager-settings.php:608
 msgid "Banner title"
-msgstr "Títol del bàner"
+msgstr "Títol del banner"
+
+#: includes/class-pn-cookies-manager-settings.php:967
+msgid "Basic"
+msgstr "Bàsic"
 
 #: assets/js/blocks/block.json:1
 msgctxt "block description"
@@ -307,12 +358,18 @@ msgstr "RGPD"
 #: assets/js/blocks/block.json:1
 msgctxt "block keyword"
 msgid "privacy"
-msgstr "privacitat"
+msgstr "privadesa"
+
+#: includes/class-pn-cookies-manager-settings.php:901
+msgid "Block scripts and iframes from loading before user consent is given."
+msgstr ""
+"Bloquegeu la càrrega de scripts i iframes abans que l'usuari doni el seu "
+"consentiment."
 
 #: assets/js/blocks/block.json:1
 msgctxt "block title"
 msgid "Cookies List"
-msgstr "Llista de galetes"
+msgstr "Llista de cookies"
 
 #: includes/class-pn-cookies-manager-settings.php:334
 msgid "Blog Page"
@@ -320,32 +377,32 @@ msgstr "Pàgina del bloc"
 
 #: includes/class-pn-cookies-manager-settings.php:389
 msgid "Blog Post"
-msgstr "Entrada de blog"
+msgstr "Entrada de bloc"
 
 #: includes/class-pn-cookies-manager-settings.php:569
 msgid "Border radius (px)"
-msgstr "Radi de la vora (px)"
+msgstr "Ràdio de la vora (px)"
 
 #: includes/class-pn-cookies-manager-settings.php:455
 #: includes/class-pn-cookies-manager-settings.php:496
 msgid "Bottom"
-msgstr "Part inferior"
+msgstr "A baix"
 
 #: includes/class-pn-cookies-manager-settings.php:360
 msgid "Cart Page"
-msgstr "Pàgina del carretó"
+msgstr "Pàgina del carret"
 
-#: includes/class-pn-cookies-manager-ajax.php:659
+#: includes/class-pn-cookies-manager-ajax.php:669
 #, php-format
 msgid "Categories affected: %s"
 msgstr "Categories afectades: %s"
 
-#: includes/class-pn-cookies-manager-forms.php:801
-#: includes/class-pn-cookies-manager-scanner.php:586
+#: includes/class-pn-cookies-manager-forms.php:818
+#: includes/class-pn-cookies-manager-scanner.php:591
 msgid "Category"
 msgstr "Categoria"
 
-#: includes/class-pn-cookies-manager-analytics.php:330
+#: includes/class-pn-cookies-manager-analytics.php:496
 msgid "Category Acceptance Rates"
 msgstr "Taxes d'acceptació de categories"
 
@@ -357,73 +414,151 @@ msgstr "Centre"
 msgid "Center (modal)"
 msgstr "Centre (modal)"
 
+#: includes/class-pn-cookies-manager-tutorial.php:234
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Consulta la nostra documentació o utilitza els suggeriments emergents "
+"disponibles a tota la interfície per obtenir ajuda."
+
 #: includes/class-pn-cookies-manager-settings.php:362
 msgid "Checkout Page"
 msgstr "Pàgina de pagament"
 
-#: includes/class-pn-cookies-manager-forms.php:654
-msgid "Clear"
-msgstr "Clar"
+#: includes/class-pn-cookies-manager-tutorial.php:127
+msgid "Choose banner position and layout"
+msgstr "Trieu la posició i el disseny del banner."
 
-#: includes/class-pn-cookies-manager-analytics.php:483
+#: includes/class-pn-cookies-manager-forms.php:671
+msgid "Clear"
+msgstr "Netejar"
+
+#: includes/class-pn-cookies-manager-analytics.php:675
 msgid "Clear analytics data"
 msgstr "Esborrar dades analítiques"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:119
+#: includes/admin/class-pn-cookies-manager-admin.php:124
 msgid "Clear Selection"
-msgstr "Esborra la selecció"
+msgstr "Esborrar selecció"
 
 #: templates/pn-cookies-manager-banner.php:183
 msgid "Close"
-msgstr "Tanca"
+msgstr "Tancar"
 
 #: includes/class-pn-cookies-manager-settings.php:760
 msgid ""
 "Color of the floating cookie icon that lets users re-open cookie settings."
 msgstr ""
-"Color de la icona flotant de galeta que permet als usuaris tornar a obrir la "
-"configuració de les galetes."
+"Color de la icona de galeta flotant que permet als usuaris tornar a obrir la"
+" configuració de cookies."
 
 #: includes/class-pn-cookies-manager-settings.php:677
 msgid "Colors"
 msgstr "Colors"
 
+#: includes/class-pn-cookies-manager-settings.php:922
+msgid ""
+"Comma-separated list of URL patterns to block for the Advertising category."
+msgstr ""
+"Llista separada per comes de patrons d'URL per bloquejar a la categoria de "
+"Publicitat."
+
+#: includes/class-pn-cookies-manager-settings.php:912
+msgid ""
+"Comma-separated list of URL patterns to block for the Analytics category."
+msgstr ""
+"Llista separada per comes de patrons d'URL que es bloquejaran per a la "
+"categoria Anàlisi."
+
+#: includes/class-pn-cookies-manager-settings.php:942
+msgid ""
+"Comma-separated list of URL patterns to block for the Functional category "
+"(empty by default)."
+msgstr ""
+"Llista separada per comes de patrons d'URL per bloquejar a la categoria "
+"Funcional (buida per defecte)."
+
+#: includes/class-pn-cookies-manager-settings.php:932
+msgid ""
+"Comma-separated list of URL patterns to block for the Performance category."
+msgstr ""
+"Llista separada per comes de patrons d'URL que es bloquejaran per a la "
+"categoria Rendiment."
+
 #: includes/class-pn-cookies-manager-settings.php:233
 msgid "Common cookies:"
-msgstr "Galetes comunes:"
+msgstr "Cookies comunes:"
 
 #: includes/class-pn-cookies-manager-settings.php:512
 msgid "Compact box"
 msgstr "Caixa compacta"
 
+#. Description of the plugin
+msgid ""
+"Comprehensive cookie consent management with automated scanner, smart "
+"registry, and GDPR compliance. Scan, categorize, and manage cookies with an "
+"intuitive interface."
+msgstr ""
+"Gestió integral del consentiment de cookies amb escàner automatitzat, "
+"registre intel·ligent i compliment del RGPD. Escanegeu, classifiqueu i "
+"gestioneu les galetes amb una interfície intuïtiva."
+
+#: includes/class-pn-cookies-manager-settings.php:892
+msgid ""
+"Configure preventive blocking of scripts and iframes before user consent. "
+"Scripts matching these patterns will be blocked until the user grants "
+"consent for the corresponding category."
+msgstr ""
+"Configura el bloqueig preventiu de scripts i iframes abans del consentiment "
+"de lusuari. Els scripts que coincideixin amb aquests patrons es bloquejaran "
+"fins que l'usuari atorgui el consentiment per a la categoria corresponent."
+
+#: includes/class-pn-cookies-manager-settings.php:955
+msgid ""
+"Configure privacy compliance features including GPC support, regional "
+"defaults, and consent mode."
+msgstr ""
+"Configura les funcions de compliment de la privadesa, incloent la "
+"compatibilitat amb GPC, la configuració regional predeterminada i el mode de"
+" consentiment."
+
+#: includes/class-pn-cookies-manager-tutorial.php:124
+msgid ""
+"Configure the appearance and behavior of your cookie consent banner to match"
+" your website design."
+msgstr ""
+"Configura l'aparença i el comportament del teu banner de consentiment de "
+"galetes perquè coincideixin amb el disseny del teu lloc web."
+
 #: includes/class-pn-cookies-manager-settings.php:543
 msgid "Configure the appearance and styling of the banner."
-msgstr "Configura l'aspecte i l'estil del bàner."
+msgstr "Configura l'aparença i l'estil del banner."
 
 #: includes/class-pn-cookies-manager-settings.php:431
 msgid "Configure the design and content of the cookie consent banner."
 msgstr ""
-"Configura el disseny i el contingut del bàner de consentiment de cookies."
+"Configurar el disseny i el contingut del banner de consentiment de galetes."
 
-#: includes/class-pn-cookies-manager-settings.php:928
+#: includes/class-pn-cookies-manager-settings.php:1067
 msgid "Configure the design of the plugin."
-msgstr "Configura el disseny del complement."
+msgstr "Configurar el disseny del complement."
 
 #: includes/class-pn-cookies-manager-settings.php:485
 msgid "Configure the position and layout of the cookie consent banner."
 msgstr ""
-"Configura la posició i el disseny del bàner de consentiment de les galetes."
+"Configura la posició i el disseny del banner de consentiment de galetes."
 
 #: includes/class-pn-cookies-manager-settings.php:444
 msgid ""
 "Configure the position of the floating cookie icon that reopens the banner."
 msgstr ""
-"Configura la posició de la icona de galeta flotant que torna a obrir el "
+"Configura la posició de la icona flotant de la galeta que torna a obrir el "
 "bàner."
 
-#: includes/class-pn-cookies-manager-settings.php:891
+#: includes/class-pn-cookies-manager-settings.php:1020
 msgid "Configure the system settings."
-msgstr "Configura els paràmetres del sistema."
+msgstr "Configurar els paràmetres del sistema."
 
 #: includes/class-pn-cookies-manager-common.php:219
 msgid "Connection error"
@@ -434,48 +569,59 @@ msgid "Connection error: Could not connect to server"
 msgstr "Error de connexió: No s'ha pogut connectar al servidor"
 
 #: includes/class-pn-cookies-manager-scanner.php:135
-msgid "Connects multiple page views by a user into a single session recording."
+msgid ""
+"Connects multiple page views by a user into a single session recording."
 msgstr ""
-"Connecta diverses visualitzacions de pàgina d'un usuari en una sola gravació "
-"de sessió."
+"Connecta les múltiples pàgines que un usuari ha visitat en un sol "
+"enregistrament de sessió."
 
-#: includes/class-pn-cookies-manager-settings.php:909
+#: includes/class-pn-cookies-manager-settings.php:1048
 msgid "Consent Analytics"
-msgstr "Analítica de consentiment"
+msgstr "Anàlisi del consentiment"
 
 #: includes/class-pn-cookies-manager-settings.php:582
 msgid "Consent cookie duration (days)"
 msgstr "Durada de la galeta de consentiment (dies)"
 
+#: includes/class-pn-cookies-manager-tutorial.php:193
+msgid "Consent log and audit trail"
+msgstr "Registre de consentiment i pista d'auditoria"
+
+#: includes/class-pn-cookies-manager-analytics.php:682
+msgid "Consent Proof Log"
+msgstr "Registre de comprovant de consentiment"
+
 #: templates/pn-cookies-manager-banner.php:210
-#: includes/admin/class-pn-cookies-manager-admin.php:83
+#: includes/admin/class-pn-cookies-manager-admin.php:88
 msgid "Cookie"
-msgstr "Galeta"
+msgstr "Cookie"
 
 #: includes/class-pn-cookies-manager-settings.php:430
 msgid "Cookie Banner"
-msgstr "Bàner de galetes"
+msgstr "Banner de cookies"
 
-#: templates/pn-cookies-manager-banner.php:151
-msgid "Cookie consent"
-msgstr "Consentiment de les galetes"
+#: includes/class-pn-cookies-manager-tutorial.php:118
+msgid "Cookie Banner Setup"
+msgstr "Configuració del banner de cookies"
+
+#: includes/class-pn-cookies-manager-tutorial.php:154
+msgid "Cookie Categories"
+msgstr "Categories de cookies"
+
+#: includes/class-pn-cookies-manager-tutorial.php:95
+msgid "Cookie categorization and management"
+msgstr "Categorització i gestió de cookies"
 
 #: includes/class-pn-cookies-manager-settings.php:855
 msgid "Cookie ID"
 msgstr "ID de galeta"
 
-#: includes/class-pn-cookies-manager-forms.php:798
+#: includes/class-pn-cookies-manager-forms.php:815
 #: includes/class-pn-cookies-manager-shortcodes.php:156
 #: includes/class-pn-cookies-manager-shortcodes.php:164
-#: includes/class-pn-cookies-manager-scanner.php:583
-#, fuzzy
-#| msgid "Cookie date"
+#: includes/class-pn-cookies-manager-scanner.php:588
 msgid "Cookie Name"
-msgstr "Data de la galeta"
-
-#: templates/pn-cookies-manager-banner.php:180
-msgid "Cookie preferences"
-msgstr "Preferències de galetes"
+msgstr "Nom de la galeta"
 
 #: includes/class-pn-cookies-manager-settings.php:808
 msgid "Cookie Registry"
@@ -484,111 +630,126 @@ msgstr "Registre de galetes"
 #: includes/class-pn-cookies-manager-settings.php:777
 #: includes/class-pn-cookies-manager-settings.php:795
 msgid "Cookie Scanner"
-msgstr "Escàner de galetes"
+msgstr "Escàner de cookies"
 
 #: templates/pn-cookies-manager-banner.php:64
 #: templates/pn-cookies-manager-banner.php:254
 #: includes/class-pn-cookies-manager-settings.php:663
 #: includes/public/class-pn-cookies-manager-public.php:103
-#: includes/admin/class-pn-cookies-manager-admin.php:80
+#: includes/admin/class-pn-cookies-manager-admin.php:85
 msgid "Cookie settings"
-msgstr "Configuració de les galetes"
+msgstr "Configuració de cookies"
 
-#: includes/class-pn-cookies-manager-forms.php:819
+#: includes/class-pn-cookies-manager-forms.php:836
 msgid "Cookies Found"
-msgstr "Galetes trobades"
+msgstr "S'han trobat cookies"
 
-#: includes/class-pn-cookies-manager-settings.php:1059
-#: includes/class-pn-cookies-manager-settings.php:1060
+#: includes/class-pn-cookies-manager-settings.php:1198
+#: includes/class-pn-cookies-manager-settings.php:1199
 msgid "Cookies Manager"
 msgstr "Gestor de galetes"
 
-#: includes/class-pn-cookies-manager-analytics.php:461
+#: includes/class-pn-cookies-manager-analytics.php:653
 msgid "Cookies Manager - Analytics"
-msgstr "Gestor de galetes - Analítica"
+msgstr "Gestor de Cookies - Analítica"
 
 #: includes/class-pn-cookies-manager-settings.php:819
 msgid ""
 "Cookies that enable enhanced functionality and personalization, such as "
 "language preferences or region."
 msgstr ""
-"Galetes que permeten una funcionalitat i una personalització millorades, com "
-"ara les preferències d'idioma o la regió."
+"Galetes que permeten una millor funcionalitat i personalització, com les "
+"preferències d'idioma o regió."
 
 #: templates/pn-cookies-manager-banner.php:76
 #: includes/class-pn-cookies-manager-shortcodes.php:101
-#: includes/admin/class-pn-cookies-manager-admin.php:68
+#: includes/admin/class-pn-cookies-manager-admin.php:73
 msgid "Cookies that enable enhanced functionality and personalization."
-msgstr ""
-"Galetes que permeten una funcionalitat i una personalització millorades."
+msgstr "Galetes que permeten una millor funcionalitat i personalització."
 
 #: includes/class-pn-cookies-manager-settings.php:823
 msgid ""
-"Cookies used to collect information about how visitors use the website, such "
-"as Google Analytics."
+"Cookies used to collect information about how visitors use the website, such"
+" as Google Analytics."
 msgstr ""
-"Galetes que s'utilitzen per recopilar informació sobre com els visitants "
+"Cookies utilitzades per recopilar informació sobre com els visitants "
 "utilitzen el lloc web, com ara Google Analytics."
 
 #: templates/pn-cookies-manager-banner.php:81
 #: includes/class-pn-cookies-manager-shortcodes.php:105
-#: includes/admin/class-pn-cookies-manager-admin.php:69
-msgid "Cookies used to collect information about how visitors use the website."
+#: includes/admin/class-pn-cookies-manager-admin.php:74
+msgid ""
+"Cookies used to collect information about how visitors use the website."
 msgstr ""
 "Galetes utilitzades per recopilar informació sobre com els visitants "
 "utilitzen el lloc web."
 
 #: includes/class-pn-cookies-manager-settings.php:831
 msgid ""
-"Cookies used to deliver relevant ads and track ad campaign performance, such "
-"as Facebook Pixel."
+"Cookies used to deliver relevant ads and track ad campaign performance, such"
+" as Facebook Pixel."
 msgstr ""
-"Galetes utilitzades per mostrar anuncis rellevants i fer un seguiment del "
-"rendiment de les campanyes publicitàries, com ara Facebook Pixel."
+"Cookies utilitzades per oferir anuncis rellevants i fer un seguiment del "
+"rendiment de les campanyes publicitàries, com Facebook Pixel."
 
 #: templates/pn-cookies-manager-banner.php:91
 #: includes/class-pn-cookies-manager-shortcodes.php:113
-#: includes/admin/class-pn-cookies-manager-admin.php:71
+#: includes/admin/class-pn-cookies-manager-admin.php:76
 msgid "Cookies used to deliver relevant ads and track campaign performance."
 msgstr ""
-"Galetes utilitzades per mostrar anuncis rellevants i fer un seguiment del "
-"rendiment de les campanyes."
+"Cookies utilitzades per oferir anuncis rellevants i fer un seguiment del "
+"rendiment de la campanya."
 
 #: includes/class-pn-cookies-manager-settings.php:827
 msgid ""
-"Cookies used to monitor and improve the performance and speed of the website."
+"Cookies used to monitor and improve the performance and speed of the "
+"website."
 msgstr ""
 "Galetes utilitzades per monitoritzar i millorar el rendiment i la velocitat "
 "del lloc web."
 
 #: templates/pn-cookies-manager-banner.php:86
 #: includes/class-pn-cookies-manager-shortcodes.php:109
-#: includes/admin/class-pn-cookies-manager-admin.php:70
+#: includes/admin/class-pn-cookies-manager-admin.php:75
 msgid "Cookies used to monitor and improve website performance."
 msgstr ""
-"Galetes utilitzades per monitoritzar i millorar el rendiment del lloc web."
+"Cookies utilitzades per monitoritzar i millorar el rendiment del lloc web."
 
 #: includes/class-pn-cookies-manager-common.php:205
 msgid "Copied"
 msgstr "Copiat"
 
-#: includes/class-pn-cookies-manager-settings.php:1123
-msgid "CRM, funnels, contact messages, WhatsApp & Instagram AI."
-msgstr "CRM, embuts de vendes, missatges de contacte, WhatsApp i Instagram IA."
+#: includes/class-pn-cookies-manager-scanner.php:652
+msgid "Could not resolve the hostname to an IP address."
+msgstr "No s'ha pogut resoldre el nom d'amfitrió a una adreça IP."
 
-#: includes/class-pn-cookies-manager-analytics.php:324
-#: includes/class-pn-cookies-manager-analytics.php:419
+#: includes/class-pn-cookies-manager-settings.php:1269
+msgid "CRM, funnels, contact messages, WhatsApp & Instagram AI."
+msgstr ""
+"CRM, embuts de conversió, missatges de contacte, IA per a WhatsApp i "
+"Instagram."
+
+#: includes/class-pn-cookies-manager-analytics.php:490
+#: includes/class-pn-cookies-manager-analytics.php:585
 msgid "Custom"
 msgstr "Personalitzat"
 
 #. %d: number of custom consent actions
-#: includes/class-pn-cookies-manager-analytics.php:407
+#: includes/class-pn-cookies-manager-analytics.php:573
 msgid "Custom: %d"
 msgstr "Personalitzat: %d"
 
+#: includes/class-pn-cookies-manager-tutorial.php:94
+msgid "Customizable cookie consent banner"
+msgstr "Banner de consentiment de cookies personalitzable"
+
+#: includes/class-pn-cookies-manager-tutorial.php:126
+msgid "Customize colors, fonts and styles"
+msgstr "Personalitza els colors, les fonts i els estils."
+
 #: includes/class-pn-cookies-manager-settings.php:678
 msgid "Customize the banner color scheme."
-msgstr "Personalitza l'esquema de colors del bàner."
+msgstr "Personalitza la combinació de colors del banner."
 
 #: includes/class-pn-cookies-manager-settings.php:600
 msgid ""
@@ -596,76 +757,79 @@ msgid ""
 "texts. If you enter a custom value, it will be displayed as-is and will not "
 "be translated."
 msgstr ""
-"Personalitza els textos del bàner. Deixa'l en blanc per utilitzar els textos "
-"traduïbles per defecte. Si introdueixes un valor personalitzat, es mostrarà "
-"tal com està i no es traduirà."
+"Personalitza els textos del banner. Deixa aquest camp en blanc per utilitzar"
+" els textos traduïbles per defecte. Si introduïu un valor personalitzat, es "
+"mostrarà tal qual i no es traduirà."
 
-#: includes/class-pn-cookies-manager-analytics.php:363
+#: includes/class-pn-cookies-manager-analytics.php:529
 msgid "Daily Trend"
 msgstr "Tendència diària"
 
-#: includes/class-pn-cookies-manager-forms.php:818
+#: includes/class-pn-cookies-manager-forms.php:835
 msgid "Date & Time"
 msgstr "Data i hora"
 
+#: includes/class-pn-cookies-manager-analytics.php:695
+msgid "days"
+msgstr "dies"
+
 #: includes/class-pn-cookies-manager-settings.php:643
 msgid "Default: \"Accept all\" (translatable)."
-msgstr "Per defecte: \"Accepta-ho tot\" (traduïble)."
+msgstr "Per defecte: \"Acceptar tot\" (traduïble)."
 
 #: includes/class-pn-cookies-manager-settings.php:665
 msgid "Default: \"Cookie settings\" (translatable)."
-msgstr "Per defecte: \"Configuració de galetes\" (traduïble)."
+msgstr "Per defecte: \"Configuració de cookies\" (traduïble)."
 
 #: includes/class-pn-cookies-manager-settings.php:654
 msgid "Default: \"Reject all\" (translatable)."
-msgstr "Per defecte: \"Rebutja-ho tot\" (traduïble)."
+msgstr "Per defecte: \"Rebutjar tot\" (traduïble)."
 
 #: includes/class-pn-cookies-manager-settings.php:621
-msgid ""
-"Default: \"We use cookies to improve your experience...\" (translatable)."
+msgid "Default: \"We use cookies to improve your experience...\" (translatable)."
 msgstr ""
-"Per defecte: \"Utilitzem cookies per millorar la vostra experiència...\" "
+"Per defecte: \"Utilitzem cookies per millorar la teva experiència...\" "
 "(traduïble)."
 
 #: includes/class-pn-cookies-manager-settings.php:611
 msgid "Default: \"We use cookies\" (translatable)."
 msgstr "Per defecte: \"Utilitzem cookies\" (traduïble)."
 
-#: includes/class-pn-cookies-manager-forms.php:850
-#: includes/admin/class-pn-cookies-manager-admin.php:113
+#: includes/class-pn-cookies-manager-forms.php:867
+#: includes/admin/class-pn-cookies-manager-admin.php:118
 msgid "Delete"
-msgstr "Suprimeix"
+msgstr "Esborrar"
 
 #: includes/class-pn-cookies-manager-settings.php:871
 msgid "Describe the purpose of this cookie."
-msgstr "Descriu la finalitat d'aquesta galeta."
+msgstr "Descriu el propòsit d'aquesta galeta."
 
 #: templates/pn-cookies-manager-banner.php:212
 #: includes/class-pn-cookies-manager-settings.php:870
 #: includes/class-pn-cookies-manager-shortcodes.php:158
 #: includes/class-pn-cookies-manager-shortcodes.php:170
-#: includes/admin/class-pn-cookies-manager-admin.php:85
+#: includes/admin/class-pn-cookies-manager-admin.php:90
 msgid "Description"
 msgstr "Descripció"
 
 #: includes/class-pn-cookies-manager-settings.php:542
-#: includes/class-pn-cookies-manager-settings.php:927
+#: includes/class-pn-cookies-manager-settings.php:1066
 msgid "Design"
 msgstr "Disseny"
 
 #: includes/class-pn-cookies-manager-settings.php:552
 msgid "Display a dark overlay behind the banner to focus user attention."
 msgstr ""
-"Mostra una superposició fosca darrere del bàner per centrar l'atenció de "
-"l'usuari."
+"Mostra una superposició fosca darrere del banner per centrar latenció de "
+"lusuari."
 
 #: templates/pn-cookies-manager-banner.php:211
-#: includes/class-pn-cookies-manager-forms.php:800
+#: includes/class-pn-cookies-manager-forms.php:817
 #: includes/class-pn-cookies-manager-settings.php:863
 #: includes/class-pn-cookies-manager-shortcodes.php:157
 #: includes/class-pn-cookies-manager-shortcodes.php:167
-#: includes/class-pn-cookies-manager-scanner.php:585
-#: includes/admin/class-pn-cookies-manager-admin.php:84
+#: includes/class-pn-cookies-manager-scanner.php:590
+#: includes/admin/class-pn-cookies-manager-admin.php:89
 msgid "Duration"
 msgstr "Durada"
 
@@ -673,104 +837,122 @@ msgstr "Durada"
 msgid "e.g. 2 years, 30 days, session"
 msgstr "p. ex. 2 anys, 30 dies, sessió"
 
-#: includes/class-pn-cookies-manager-forms.php:441
+#: includes/class-pn-cookies-manager-forms.php:458
 #: includes/class-pn-cookies-manager-common.php:194
 msgid "Edit audio"
-msgstr "Edita l'àudio"
+msgstr "Edita àudio"
 
-#: includes/class-pn-cookies-manager-forms.php:441
+#: includes/class-pn-cookies-manager-forms.php:458
 #: includes/class-pn-cookies-manager-common.php:195
 msgid "Edit audios"
 msgstr "Edita àudios"
 
-#: includes/class-pn-cookies-manager-forms.php:462
+#: includes/class-pn-cookies-manager-tutorial.php:128
+msgid "Edit consent messages and button labels"
+msgstr "Edita els missatges de consentiment i les etiquetes dels botons."
+
+#: includes/class-pn-cookies-manager-forms.php:479
 #: includes/class-pn-cookies-manager-common.php:198
 msgid "Edit file"
-msgstr "Edita el fitxer"
+msgstr "Edita fitxer"
 
-#: includes/class-pn-cookies-manager-forms.php:462
+#: includes/class-pn-cookies-manager-forms.php:479
 #: includes/class-pn-cookies-manager-common.php:199
 msgid "Edit files"
 msgstr "Edita fitxers"
 
-#: includes/class-pn-cookies-manager-forms.php:399
+#: includes/class-pn-cookies-manager-forms.php:416
 #: includes/class-pn-cookies-manager-common.php:186
 msgid "Edit image"
-msgstr "Edita la imatge"
+msgstr "Editar imatge"
 
-#: includes/class-pn-cookies-manager-forms.php:399
+#: includes/class-pn-cookies-manager-forms.php:416
 #: includes/class-pn-cookies-manager-common.php:187
 msgid "Edit images"
-msgstr "Edita imatges"
+msgstr "Editar imatges"
 
-#: includes/class-pn-cookies-manager-forms.php:420
+#: includes/class-pn-cookies-manager-forms.php:437
 #: includes/class-pn-cookies-manager-common.php:190
 msgid "Edit video"
-msgstr "Edita vídeo"
+msgstr "Editar vídeo"
 
-#: includes/class-pn-cookies-manager-forms.php:420
+#: includes/class-pn-cookies-manager-forms.php:437
 #: includes/class-pn-cookies-manager-common.php:191
 msgid "Edit videos"
-msgstr "Edita vídeos"
+msgstr "Editar vídeos"
 
-#: includes/class-pn-cookies-manager-settings.php:1130
+#: includes/class-pn-cookies-manager-settings.php:1276
 msgid "Email campaigns, automations, SMTP and newsletter management."
 msgstr ""
 "Campanyes de correu electrònic, automatitzacions, SMTP i gestió de "
-"butlletins."
+"butlletins informatius."
 
-#: includes/class-pn-cookies-manager-settings.php:910
+#: includes/class-pn-cookies-manager-settings.php:1049
 msgid ""
 "Enable consent analytics to track user cookie preferences (accept, reject, "
 "custom). When disabled, consent clicks will not be recorded and the "
 "Analytics submenu will be hidden."
 msgstr ""
-"Activa l'analítica de consentiment per fer un seguiment de les preferències "
-"de les galetes de l'usuari (acceptar, rebutjar, personalitzada). Quan està "
-"desactivada, els clics de consentiment no es registraran i el submenú "
-"d'Analítica s'ocultarà."
+"Habilita l'anàlisi de consentiment per fer un seguiment de les preferències "
+"de cookies de l'usuari (acceptar, rebutjar, personalitzat). Quan estigui "
+"desactivat, no es registraran els clics de consentiment i el submenú "
+"d'Anàlisi s'amagarà."
 
-#: includes/class-pn-cookies-manager-settings.php:900
+#: includes/class-pn-cookies-manager-settings.php:1039
 msgid ""
 "Enable Google Additional Consent Mode (v2). When active, the plugin will "
 "send consent signals (ad_storage, analytics_storage, ad_user_data, "
 "ad_personalization) to Google services based on user preferences."
 msgstr ""
-"Activa el mode de consentiment addicional de Google (v2). Quan estigui actiu,"
-" el connector enviarà senyals de consentiment (ad_storage, analytics_storage,"
-" ad_user_data, ad_personalization) als serveis de Google en funció de les "
-"preferències de l'usuari."
+"Habilita el Mode de Consentiment Addicional de Google (v2). Quan estigui "
+"actiu, el complement enviarà senyals de consentiment (ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization) als serveis de Google "
+"segons les preferències de l'usuari."
 
-#: includes/class-pn-cookies-manager-settings.php:1205
+#: includes/class-pn-cookies-manager-settings.php:900
+msgid "Enable script blocking"
+msgstr "Habilitar el bloqueig de seqüències"
+
+#: includes/class-pn-cookies-manager-settings.php:1351
 msgid "Enhance your workflow with these companion plugins."
-msgstr "Millora el teu flux de treball amb aquests complements complementaris."
+msgstr ""
+"Optimitza el teu flux de treball amb aquests connectors complementaris."
+
+#: includes/class-pn-cookies-manager-tutorial.php:190
+msgid ""
+"Ensure your website meets GDPR and other privacy regulations with built-in "
+"compliance features."
+msgstr ""
+"Assegureu-vos que el vostre lloc web compleixi amb el RGPD i altres "
+"normatives de privadesa mitjançant funcions de compliment integrades."
 
 #: includes/class-pn-cookies-manager-scanner.php:114
 msgid "Ensures data from subsequent visits is attributed to the same user."
 msgstr ""
-"Garanteix que les dades de visites posteriors s'atribueixin al mateix usuari."
+"Garanteix que les dades de les visites posteriors s'atribueixin al mateix "
+"usuari."
 
-#: includes/class-pn-cookies-manager-settings.php:1281
+#: includes/class-pn-cookies-manager-settings.php:1428
 msgid "Error activating plugin."
-msgstr "Error en activar el connector."
+msgstr "Error en activar el complement."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:115
+#: includes/admin/class-pn-cookies-manager-admin.php:120
 msgid "Error deleting scan."
-msgstr "S'ha produït un error en suprimir l'escaneig."
+msgstr "Error en eliminar l'escaneig."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:104
+#: includes/admin/class-pn-cookies-manager-admin.php:109
 msgid "Error exporting scan results."
-msgstr "S'ha produït un error en exportar els resultats de l'escaneig."
+msgstr "Error en exportar els resultats de l'escaneig."
 
-#: includes/class-pn-cookies-manager-settings.php:1277
+#: includes/class-pn-cookies-manager-settings.php:1424
 msgid "Error exporting settings."
-msgstr "S'ha produït un error en exportar la configuració."
+msgstr "Error en exportar la configuració."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:106
+#: includes/admin/class-pn-cookies-manager-admin.php:111
 msgid "Error importing cookies to registry."
 msgstr "Error en importar les galetes al registre."
 
-#: includes/class-pn-cookies-manager-settings.php:1275
+#: includes/class-pn-cookies-manager-settings.php:1422
 msgid "Error importing settings."
 msgstr "Error en importar la configuració."
 
@@ -778,71 +960,84 @@ msgstr "Error en importar la configuració."
 msgid "Error in transcription"
 msgstr "Error en la transcripció"
 
-#: includes/class-pn-cookies-manager-settings.php:1280
+#: includes/class-pn-cookies-manager-settings.php:1427
 msgid "Error installing plugin."
 msgstr "Error en instal·lar el complement."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:116
+#: includes/admin/class-pn-cookies-manager-admin.php:121
 msgid "Error loading scan results."
-msgstr "S'ha produït un error en carregar els resultats de l'escaneig."
+msgstr "Error en carregar els resultats de l'escaneig."
 
 #: includes/class-pn-cookies-manager-common.php:224
 msgid "Error processing audio"
-msgstr "S'ha produït un error en processar l'àudio"
+msgstr "Error en processar l'àudio"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:87
+#: includes/admin/class-pn-cookies-manager-admin.php:92
 msgid "Error saving options. Please try again."
-msgstr "S'ha produït un error en desar les opcions. Torna-ho a provar."
+msgstr "Error en desar les opcions. Intenta-ho de nou."
 
 #: includes/class-pn-cookies-manager-common.php:212
 msgid "Error: Could not access microphone"
 msgstr "Error: No s'ha pogut accedir al micròfon"
 
-#: includes/class-pn-cookies-manager-scanner.php:329
+#: includes/class-pn-cookies-manager-scanner.php:334
 msgid "Essential cookie required for the website to function properly."
-msgstr "Galeta essencial necessària perquè el lloc web funcioni correctament."
+msgstr ""
+"Cookie essencial necessària per al funcionament correcte del lloc web."
+
+#: includes/class-pn-cookies-manager-tutorial.php:162
+msgid "Essential cookies (always active)"
+msgstr "Cookies essencials (sempre actives)"
 
 #: includes/class-pn-cookies-manager-settings.php:815
 msgid ""
 "Essential cookies required for the website to function. These cannot be "
 "disabled by users."
 msgstr ""
-"Galetes essencials necessàries per al funcionament del lloc web. Els usuaris "
-"no les poden desactivar."
+"Galetes essencials per al funcionament del lloc web. No poden ser "
+"desactivades pels usuaris."
 
 #: templates/pn-cookies-manager-banner.php:71
 #: includes/class-pn-cookies-manager-shortcodes.php:97
-#: includes/admin/class-pn-cookies-manager-admin.php:67
+#: includes/admin/class-pn-cookies-manager-admin.php:72
 msgid ""
 "Essential cookies required for the website to function. These cannot be "
 "disabled."
 msgstr ""
-"Galetes essencials necessàries per al funcionament del lloc web. No es poden "
-"desactivar."
+"Galetes essencials per al funcionament del lloc web. No es poden desactivar."
 
-#: includes/class-pn-cookies-manager-forms.php:785
+#: includes/class-pn-cookies-manager-analytics.php:688
+#: includes/class-pn-cookies-manager-forms.php:802
 msgid "Export CSV"
-msgstr "Exporta CSV"
+msgstr "Exportar CSV"
 
-#: includes/class-pn-cookies-manager-settings.php:1186
+#: includes/class-pn-cookies-manager-settings.php:1332
 msgid "Export settings"
-msgstr "Configuració d'exportació"
+msgstr "Exportar configuració"
 
 #: includes/class-pn-cookies-manager-settings.php:150
 msgid ""
-"Facebook Pixel cookie used to deliver, measure, and improve the relevance of "
-"ads."
+"Facebook Pixel cookie used to deliver, measure, and improve the relevance of"
+" ads."
 msgstr ""
-"La galeta del píxel de Facebook s'utilitza per oferir, mesurar i millorar la "
+"Cookie de píxel de Facebook utilitzada per oferir, mesurar i millorar la "
 "rellevància dels anuncis."
 
-#: includes/class-pn-cookies-manager-ajax.php:448
+#: includes/class-pn-cookies-manager-ajax.php:458
 msgid "Failed to delete scan."
-msgstr "No s'ha pogut suprimir l'escaneig."
+msgstr "No s'ha pogut eliminar l'escaneig."
 
-#: includes/class-pn-cookies-manager-ajax.php:380
+#: includes/class-pn-cookies-manager-ajax.php:390
 msgid "Failed to export scan results."
 msgstr "No s'han pogut exportar els resultats de l'escaneig."
+
+#: includes/class-pn-cookies-manager-tutorial.php:227
+msgid "Fine-tune settings as needed"
+msgstr "Ajusteu la configuració segons calgui."
+
+#: includes/class-pn-cookies-manager-tutorial.php:245
+msgid "Finish Tutorial"
+msgstr "Finalitzar el tutorial"
 
 #: includes/class-pn-cookies-manager-settings.php:513
 msgid "Floating card"
@@ -853,101 +1048,140 @@ msgid "Full-width bar"
 msgstr "Barra d'amplada completa"
 
 #: templates/pn-cookies-manager-banner.php:75
-#: includes/class-pn-cookies-manager-analytics.php:304
+#: includes/class-pn-cookies-manager-analytics.php:470
 #: includes/class-pn-cookies-manager-settings.php:818
-#: includes/admin/class-pn-cookies-manager-admin.php:68
+#: includes/admin/class-pn-cookies-manager-admin.php:73
 msgid "Functional"
 msgstr "Funcional"
 
+#: includes/class-pn-cookies-manager-tutorial.php:165
+msgid "Functional and preference cookies"
+msgstr "Galetes funcionals i de preferències"
+
+#: includes/class-pn-cookies-manager-settings.php:939
+msgid "Functional blocking patterns"
+msgstr "Patrons de bloqueig funcional"
+
 #: includes/class-pn-cookies-manager-shortcodes.php:100
 msgid "Functional Cookies"
-msgstr "Galetes funcionals"
+msgstr "Cookies funcionals"
+
+#: includes/class-pn-cookies-manager-tutorial.php:96
+msgid "GDPR and privacy regulation compliance"
+msgstr "Compliment del RGPD i de la normativa de privadesa"
+
+#: includes/class-pn-cookies-manager-tutorial.php:184
+msgid "GDPR Compliance"
+msgstr "Compliment del RGPD"
+
+#: includes/class-pn-cookies-manager-tutorial.php:192
+msgid "GDPR-compliant consent mechanisms"
+msgstr "Mecanismes de consentiment que compleixen amb el RGPD"
+
+#: includes/class-pn-cookies-manager-settings.php:1001
+msgid "Geolocation fallback"
+msgstr "Sistema de geolocalització alternatiu"
+
+#: includes/class-pn-cookies-manager-tutorial.php:103
+msgid "Get Started"
+msgstr "Comença"
+
+#: includes/class-pn-cookies-manager-settings.php:992
+msgid "Global Privacy Control (GPC)"
+msgstr "Control de privadesa global (GPC)"
 
 #: includes/class-pn-cookies-manager-settings.php:174
 msgid ""
-"Google Ads conversion tracking cookie used to measure ad effectiveness after "
-"a user clicks an ad."
+"Google Ads conversion tracking cookie used to measure ad effectiveness after"
+" a user clicks an ad."
 msgstr ""
-"Galeta de seguiment de conversions de Google Ads que s'utilitza per mesurar "
-"l'eficàcia dels anuncis després que un usuari hi faci clic."
+"Cookie de seguiment de conversions de Google Ads que s'utilitza per mesurar "
+"l'eficàcia dels anuncis després que un usuari faci clic a un anunci."
 
 #: includes/class-pn-cookies-manager-settings.php:144
 msgid "Google Ads cookie used to store and track conversions."
 msgstr ""
-"Galeta de Google Ads que s'utilitza per emmagatzemar i fer un seguiment de "
-"les conversions."
+"Cookie de Google Ads utilitzada per emmagatzemar i rastrejar conversions."
 
 #: includes/class-pn-cookies-manager-settings.php:98
 msgid "Google Analytics 4 cookie used to persist session state."
 msgstr ""
-"La galeta de Google Analytics 4 s'utilitza per persistir l'estat de la "
-"sessió."
+"Cookie de Google Analytics 4 utilitzat per conservar l'estat de la sessió."
 
 #: includes/class-pn-cookies-manager-settings.php:92
 msgid ""
 "Google Analytics cookie used to distinguish unique users by assigning a "
 "randomly generated number."
 msgstr ""
-"Galeta de Google Analytics que s'utilitza per distingir usuaris únics "
-"assignant un número generat aleatòriament."
+"Cookie de Google Analytics utilitzada per distingir usuaris únics assignant-"
+"los un número generat aleatòriament."
 
 #: includes/class-pn-cookies-manager-settings.php:104
 msgid ""
 "Google Analytics cookie used to distinguish users. Expires after 24 hours."
 msgstr ""
-"Galeta de Google Analytics utilitzada per distingir els usuaris. Caduca al "
-"cap de 24 hores."
+"Cookie de Google Analytics utilitzada per distingir els usuaris. Caduca a "
+"les 24 hores."
 
 #: includes/class-pn-cookies-manager-settings.php:110
 msgid ""
 "Google Analytics cookie used to throttle request rate, limiting data "
 "collection on high traffic sites."
 msgstr ""
-"La galeta de Google Analytics s'utilitza per regular la taxa de sol·licituds,"
-" limitant la recopilació de dades en llocs web amb molt trànsit."
+"Cookie de Google Analytics utilitzada per limitar la taxa de sol·licituds, "
+"cosa que limita la recopilació de dades en llocs d'alt trànsit."
 
-#: includes/class-pn-cookies-manager-settings.php:899
+#: includes/class-pn-cookies-manager-settings.php:962
+msgid "Google Consent Mode type"
+msgstr "Tipus de mode de consentiment de Google"
+
+#: includes/class-pn-cookies-manager-settings.php:1038
 msgid "Google Consent Mode v2"
 msgstr "Mode de consentiment de Google v2"
 
 #: includes/class-pn-cookies-manager-settings.php:180
 msgid ""
-"Google Display & Video 360 cookie used to track conversions from display ads."
+"Google Display & Video 360 cookie used to track conversions from display "
+"ads."
 msgstr ""
-"Galeta de Google Display & Video 360 que s'utilitza per fer un seguiment de "
-"les conversions dels anuncis de display."
+"Cookie de Google Display & Video 360 utilitzada per fer un seguiment de les "
+"conversions d'anuncis de display."
 
-#: includes/class-pn-cookies-manager-scanner.php:433
+#: includes/class-pn-cookies-manager-scanner.php:438
 msgid "Google Maps cookie for preferences and functionality."
-msgstr "Galeta de Google Maps per a preferències i funcionalitat."
+msgstr "Cookie de Google Maps per a preferències i funcionalitat."
 
 #: includes/class-pn-cookies-manager-settings.php:186
 msgid ""
-"Google Merchant Center cookie used to store and track conversion information "
-"for Shopping campaigns."
+"Google Merchant Center cookie used to store and track conversion information"
+" for Shopping campaigns."
 msgstr ""
-"La galeta de Google Merchant Center s'utilitza per emmagatzemar i fer un "
-"seguiment de la informació de conversió per a les campanyes de Shopping."
+"Cookie de Google Merchant Center utilitzada per emmagatzemar i rastrejar "
+"informació de conversió per a campanyes de Shopping."
 
 #: includes/class-pn-cookies-manager-settings.php:192
 msgid ""
 "Google Merchant Center cookie used to store click information from Google "
 "Shopping free listings."
 msgstr ""
-"La galeta de Google Merchant Center s'utilitza per emmagatzemar informació "
-"sobre clics de les fitxes gratuïtes de Google Shopping."
+"Cookie de Google Merchant Center utilitzada per emmagatzemar informació de "
+"clics de les llistes gratuïtes de Google Shopping."
 
 #: includes/class-pn-cookies-manager-settings.php:561
 msgid ""
 "Hide cookie categories that have no cookies registered in the Cookie "
 "Registry."
 msgstr ""
-"Amaga les categories de galetes que no tenen cap galeta registrada al "
+"Amagar les categories de galetes que no tenen galetes registrades al "
 "Registre de galetes."
 
 #: includes/class-pn-cookies-manager-settings.php:560
 msgid "Hide empty categories"
-msgstr "Amaga les categories buides"
+msgstr "Amagar categories buides"
+
+#: includes/class-pn-cookies-manager-settings.php:1227
+msgid "Hide image"
+msgstr "Amagar imatge"
 
 #: includes/class-pn-cookies-manager-scanner.php:121
 msgid ""
@@ -972,14 +1206,14 @@ msgstr "Posició horitzontal"
 #: includes/class-pn-cookies-manager-settings.php:523
 msgid "Horizontal position for compact box and floating card layouts."
 msgstr ""
-"Posició horitzontal per a dissenys de caixa compacta i targeta flotant."
+"Posició horitzontal per a dissenys de caixes compactes i targetes flotants."
 
 #: includes/class-pn-cookies-manager-settings.php:118
 msgid ""
 "Hotjar cookie that ensures data from subsequent visits is attributed to the "
 "same user."
 msgstr ""
-"Galeta de Hotjar que garanteix que les dades de visites posteriors "
+"Cookie de Hotjar que garanteix que les dades de visites posteriors "
 "s'atribueixin al mateix usuari."
 
 #: includes/class-pn-cookies-manager-settings.php:124
@@ -987,18 +1221,33 @@ msgid ""
 "Hotjar cookie that holds current session data to ensure subsequent requests "
 "are attributed to the same session."
 msgstr ""
-"Galeta de Hotjar que conté dades de la sessió actual per garantir que les "
-"sol·licituds posteriors s'atribueixin a la mateixa sessió."
+"Cookie de Hotjar que emmagatzema dades de la sessió actual per garantir que "
+"les sol·licituds posteriors s'atribueixin a la mateixa sessió."
 
 #: includes/class-pn-cookies-manager-settings.php:587
 msgid ""
 "How many days the user consent cookie is stored. The GDPR (via CNIL/EDPB "
-"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days "
-"(6 months)."
+"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days"
+" (6 months)."
 msgstr ""
 "Quants dies s'emmagatzema la galeta de consentiment de l'usuari. El RGPD "
-"(via directrius CNIL/EDPB) recomana un màxim de 13 mesos (~395 dies). Per "
-"defecte: 182 dies (6 mesos)."
+"(segons les directrius de la CNIL/EDPB) recomana un màxim de 13 mesos "
+"(aproximadament 395 dies). Valor per defecte: 182 dies (6 mesos)."
+
+#: includes/class-pn-cookies-manager-settings.php:977
+msgid ""
+"How to handle consent defaults based on user region. Strict: all denied "
+"everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted"
+" everywhere."
+msgstr ""
+"Com gestionar els permisos per defecte segons la regió de l'usuari. "
+"Estricte: denegat a tot arreu. Mixt: denegat a la UE/EEE, concedit en altres"
+" llocs. Indulgent: concedit a tot arreu."
+
+#: includes/class-pn-cookies-manager-settings.php:1002
+msgid "How to handle consent when user region cannot be detected."
+msgstr ""
+"Com gestionar el consentiment quan no es pot detectar la regió de lusuari."
 
 #. Author URI of the plugin
 msgid "https://padresenlanube.com/"
@@ -1008,65 +1257,76 @@ msgstr "https://padresenlanube.com/"
 msgid "https://padresenlanube.com/plugins/pn-cookies-manager/"
 msgstr "https://padresenlanube.com/plugins/pn-cookies-manager/"
 
-#: includes/class-pn-cookies-manager-scanner.php:459
+#: includes/class-pn-cookies-manager-scanner.php:464
 msgid "HubSpot form tracking cookie to identify visitors."
 msgstr ""
-"Galeta de seguiment de formularis de HubSpot per identificar els visitants."
+"Cookie de seguiment de formularis de HubSpot per identificar els visitants."
 
 #: includes/class-pn-cookies-manager-settings.php:443
 msgid "Icon Position"
 msgstr "Posició de la icona"
 
-#: includes/class-pn-cookies-manager-settings.php:920
+#: includes/class-pn-cookies-manager-settings.php:1059
 msgid ""
 "If you activate this option the plugin will remove all options on "
 "deactivation. Please, be careful. This process cannot be undone."
 msgstr ""
-"Si activeu aquesta opció, el connector eliminarà totes les opcions en "
-"desactivar-les. Aneu amb compte. Aquest procés no es pot desfer."
+"Si activeu aquesta opció, el complement eliminarà totes les opcions en "
+"desactivar-lo. Aneu amb compte. Aquest procés és irreversible."
 
-#: includes/class-pn-cookies-manager-settings.php:1181
+#: includes/class-pn-cookies-manager-settings.php:1327
 msgid "Import settings"
-msgstr "Importa la configuració"
+msgstr "Importar configuració"
 
-#: includes/class-pn-cookies-manager-forms.php:781
-#: includes/admin/class-pn-cookies-manager-admin.php:108
+#: includes/class-pn-cookies-manager-forms.php:798
+#: includes/admin/class-pn-cookies-manager-admin.php:113
 msgid "Import to Registry"
-msgstr "Importa al registre"
+msgstr "Importar al registre"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:107
+#: includes/class-pn-cookies-manager-tutorial.php:200
+msgid "Important:"
+msgstr "Important:"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:112
 msgid "Importing..."
-msgstr "Important..."
+msgstr "Importador..."
 
 #: includes/class-pn-cookies-manager-settings.php:46
 msgid ""
-"Indicates when a user is logged in and who they are, for WordPress interface "
-"customization."
+"Indicates when a user is logged in and who they are, for WordPress interface"
+" customization."
 msgstr ""
-"Indica quan un usuari ha iniciat la sessió i qui és, per a la "
-"personalització de la interfície de WordPress."
+"Indica quan un usuari ha iniciat sessió i qui és per personalitzar la "
+"interfície de WordPress."
 
 #: includes/class-pn-cookies-manager-scanner.php:163
 msgid "Indicates when a user is logged in and who they are."
-msgstr "Indica quan un usuari ha iniciat la sessió i qui és."
+msgstr "Indica quan un usuari ha iniciat sessió i qui és."
 
-#: includes/class-pn-cookies-manager-settings.php:1237
+#: includes/class-pn-cookies-manager-analytics.php:683
+msgid ""
+"Individual consent records for compliance proof. Data is hashed for privacy."
+msgstr ""
+"Registres de consentiment individual com a prova de compliment. Les dades es"
+" xifren per protegir la privadesa."
+
+#: includes/class-pn-cookies-manager-settings.php:1383
 msgid "Install"
-msgstr "Instal·la"
+msgstr "Instal·lar"
 
-#: includes/class-pn-cookies-manager-settings.php:1278
+#: includes/class-pn-cookies-manager-settings.php:1425
 msgid "Installing..."
 msgstr "Instal·lant..."
 
-#: includes/class-pn-cookies-manager-settings.php:1276
+#: includes/class-pn-cookies-manager-settings.php:1423
 msgid "Invalid JSON file."
 msgstr "Fitxer JSON no vàlid."
 
 #: includes/class-pn-cookies-manager-ajax.php:127
 msgid "Invalid role specified."
-msgstr "S'ha especificat un rol no vàlid."
+msgstr "Rol especificat no vàlid."
 
-#: includes/class-pn-cookies-manager-ajax.php:570
+#: includes/class-pn-cookies-manager-ajax.php:580
 msgid "Invalid scan ID."
 msgstr "ID d'escaneig no vàlid."
 
@@ -1082,34 +1342,50 @@ msgstr "Resposta del servidor no vàlida"
 msgid "Invalid server response format"
 msgstr "Format de resposta del servidor no vàlid"
 
-#: includes/class-pn-cookies-manager-analytics.php:454
+#: includes/class-pn-cookies-manager-analytics.php:646
 msgid "Last 30 days"
-msgstr "darrers 30 dies"
+msgstr "Últims 30 dies"
 
-#: includes/class-pn-cookies-manager-analytics.php:453
+#: includes/class-pn-cookies-manager-analytics.php:645
 msgid "Last 7 days"
 msgstr "Últims 7 dies"
 
-#: includes/class-pn-cookies-manager-analytics.php:455
+#: includes/class-pn-cookies-manager-analytics.php:647
 msgid "Last 90 days"
-msgstr "darrers 90 dies"
+msgstr "Últims 90 dies"
 
 #: includes/class-pn-cookies-manager-settings.php:469
 #: includes/class-pn-cookies-manager-settings.php:527
 msgid "Left"
 msgstr "Esquerra"
 
+#: includes/class-pn-cookies-manager-settings.php:982
+msgid "Lenient - all granted"
+msgstr "Indulgent - tot concedit"
+
+#: includes/class-pn-cookies-manager-settings.php:1006
+msgid "Lenient - treat as granted"
+msgstr "Indulgent - tractar com concedit"
+
+#: includes/class-pn-cookies-manager-tutorial.php:92
+msgid ""
+"Let us guide you through the main features of this cookie consent and GDPR "
+"compliance plugin."
+msgstr ""
+"Us guiarem a través de les principals característiques d'aquest plugin de "
+"consentiment de cookies i compliment del RGPD."
+
 #: includes/class-pn-cookies-manager-settings.php:632
 msgid "Link to your privacy policy page."
-msgstr "Enllaç a la pàgina de la teva política de privacitat."
+msgstr "Enllaç a la teva pàgina de política de privadesa."
 
 #: includes/class-pn-cookies-manager-settings.php:162
 msgid ""
 "LinkedIn cookie used for tracking conversions and retargeting from LinkedIn "
 "ad campaigns."
 msgstr ""
-"Galeta de LinkedIn utilitzada per al seguiment de conversions i el "
-"retargeting de campanyes publicitàries de LinkedIn."
+"Cookie de LinkedIn utilitzada per rastrejar conversions i redireccionament "
+"des de campanyes publicitàries de LinkedIn."
 
 #: includes/class-pn-cookies-manager-settings.php:317
 msgid "Login Page"
@@ -1117,115 +1393,117 @@ msgstr "Pàgina d'inici de sessió"
 
 #: includes/class-pn-cookies-manager-settings.php:319
 msgid "Lost Password"
-msgstr "Contrasenya perduda"
+msgstr "Contrasenya oblidada"
 
-#: includes/class-pn-cookies-manager-forms.php:284
+#: includes/class-pn-cookies-manager-forms.php:298
 msgid "Lowercase & Uppercase"
 msgstr "Minúscules i majúscules"
 
-#: includes/class-pn-cookies-manager-scanner.php:470
+#: includes/class-pn-cookies-manager-scanner.php:475
 msgid "Mailchimp form cookie for newsletter subscriptions."
 msgstr ""
-"Cookie de formulari de Mailchimp per a subscripcions a butlletins "
-"informatius."
+"Cookie de formulari de Mailchimp per a subscripcions al butlletí informatiu."
 
-#: includes/class-pn-cookies-manager-settings.php:946
+#: includes/class-pn-cookies-manager-settings.php:1085
 msgid "Main background color"
-msgstr "Color de fons principal"
+msgstr "Fons principal"
 
-#: includes/class-pn-cookies-manager-settings.php:996
+#: includes/class-pn-cookies-manager-settings.php:1135
 msgid "Main blue color"
-msgstr "Color blau principal"
+msgstr "Blau principal"
 
-#: includes/class-pn-cookies-manager-settings.php:956
+#: includes/class-pn-cookies-manager-settings.php:1095
 msgid "Main border color"
-msgstr "Color de la vora principal"
+msgstr "Vora principal"
 
-#: includes/class-pn-cookies-manager-settings.php:936
+#: includes/class-pn-cookies-manager-settings.php:1075
 msgid "Main color"
 msgstr "Color principal"
 
-#: includes/class-pn-cookies-manager-settings.php:1006
+#: includes/class-pn-cookies-manager-settings.php:1145
 msgid "Main grey color"
-msgstr "Color gris principal"
+msgstr "Gris principal"
 
-#. Description of the plugin
-msgid ""
-"Manage cookies on your website. Configure cookie consent banners, categorize "
-"cookies, and ensure compliance with privacy regulations."
-msgstr ""
-"Gestioneu les galetes al vostre lloc web. Configureu bàners de consentiment "
-"per a les galetes, classifiqueu les galetes i assegureu-vos del compliment "
-"de les normatives de privadesa."
-
-#: includes/class-pn-cookies-manager-settings.php:1021
+#: includes/class-pn-cookies-manager-settings.php:1160
 msgid "Manage user role assignments for this plugin."
-msgstr "Gestiona les assignacions de rols d'usuari per a aquest complement."
+msgstr "Gestiona l'assignació de rols d'usuari per a aquest connector."
 
-#: includes/class-pn-cookies-manager-settings.php:948
+#: includes/class-pn-cookies-manager-settings.php:1087
 msgid "Maps to --pn-cookies-manager-bg-color-main"
-msgstr "Correspondència amb --pn-cookies-manager-bg-color-main"
+msgstr "Correspon a --pn-cookies-manager-bg-color-main"
 
-#: includes/class-pn-cookies-manager-settings.php:978
+#: includes/class-pn-cookies-manager-settings.php:1117
 msgid "Maps to --pn-cookies-manager-bg-color-main-alt"
-msgstr "Assigna a --pn-cookies-manager-bg-color-main-alt"
+msgstr "Correspon a --pn-cookies-manager-bg-color-main-alt"
 
-#: includes/class-pn-cookies-manager-settings.php:958
+#: includes/class-pn-cookies-manager-settings.php:1097
 msgid "Maps to --pn-cookies-manager-border-color-main"
-msgstr "Correspondència amb --pn-cookies-manager-border-color-main"
+msgstr "Correspon a --pn-cookies-manager-border-color-main"
 
-#: includes/class-pn-cookies-manager-settings.php:988
+#: includes/class-pn-cookies-manager-settings.php:1127
 msgid "Maps to --pn-cookies-manager-border-color-main-alt"
-msgstr "Assigna a --pn-cookies-manager-border-color-main-alt"
+msgstr "Correspon a --pn-cookies-manager-border-color-main-alt"
 
-#: includes/class-pn-cookies-manager-settings.php:938
+#: includes/class-pn-cookies-manager-settings.php:1077
 msgid "Maps to --pn-cookies-manager-color-main"
-msgstr "Assigna a --pn-cookies-manager-color-main"
+msgstr "Correspon a --pn-cookies-manager-color-main"
 
-#: includes/class-pn-cookies-manager-settings.php:968
+#: includes/class-pn-cookies-manager-settings.php:1107
 msgid "Maps to --pn-cookies-manager-color-main-alt"
-msgstr "Assigna a --pn-cookies-manager-color-main-alt"
+msgstr "Correspon a --pn-cookies-manager-color-main-alt"
 
-#: includes/class-pn-cookies-manager-settings.php:998
+#: includes/class-pn-cookies-manager-settings.php:1137
 msgid "Maps to --pn-cookies-manager-color-main-blue"
-msgstr "Assigna a --pn-cookies-manager-color-main-blue"
+msgstr "Correspon a --pn-cookies-manager-color-main-blue"
 
-#: includes/class-pn-cookies-manager-settings.php:1008
+#: includes/class-pn-cookies-manager-settings.php:1147
 msgid "Maps to --pn-cookies-manager-color-main-grey"
-msgstr "Assigna a --pn-cookies-manager-color-main-grey"
+msgstr "Correspon a --pn-cookies-manager-color-main-grey"
+
+#: includes/class-pn-cookies-manager-tutorial.php:164
+msgid "Marketing and advertising cookies"
+msgstr "Galetes de màrqueting i publicitat"
 
 #: includes/class-pn-cookies-manager-settings.php:168
 msgid ""
 "Microsoft Bing Ads / UET cookie used to track visitors across websites for "
 "ad personalization."
 msgstr ""
-"Galeta de Microsoft Bing Ads / UET que s'utilitza per fer un seguiment dels "
-"visitants a través de llocs web per a la personalització d'anuncis."
+"Cookie de Microsoft Bing Ads/UET utilitzada per rastrejar els visitants als "
+"llocs web per a la personalització d'anuncis."
 
 #: includes/class-pn-cookies-manager-settings.php:136
 msgid ""
 "Microsoft Clarity cookie that connects multiple page views by a user into a "
 "single session recording."
 msgstr ""
-"Galeta de Microsoft Clarity que connecta diverses pàgines vistes per un "
-"usuari en un sol enregistrament de sessió."
+"Cookie de Microsoft Clarity que connecta múltiples vistes de pàgina d'un "
+"usuari en un únic enregistrament de sessió."
 
 #: includes/class-pn-cookies-manager-settings.php:130
 msgid ""
 "Microsoft Clarity cookie that persists the Clarity User ID and preferences."
 msgstr ""
-"Galeta de Microsoft Clarity que conserva l'ID d'usuari i les preferències de "
-"Clarity."
+"Cookie de Microsoft Clarity que conserva l'ID d'usuari i les preferències de"
+" Clarity."
 
-#: includes/class-pn-cookies-manager-forms.php:526
-#: includes/class-pn-cookies-manager-forms.php:561
+#: includes/class-pn-cookies-manager-settings.php:981
+msgid "Mixed - EU denied, rest granted"
+msgstr "Mixt: la UE va denegar la denegació, la resta la va concedir."
+
+#: includes/class-pn-cookies-manager-tutorial.php:228
+msgid "Monitor consent rates and user preferences"
+msgstr "Supervisar les taxes de consentiment i les preferències dels usuaris."
+
+#: includes/class-pn-cookies-manager-forms.php:543
+#: includes/class-pn-cookies-manager-forms.php:578
 msgid "Move down"
-msgstr "Moure cap avall"
+msgstr "Baixar"
 
-#: includes/class-pn-cookies-manager-forms.php:522
-#: includes/class-pn-cookies-manager-forms.php:557
+#: includes/class-pn-cookies-manager-forms.php:539
+#: includes/class-pn-cookies-manager-forms.php:574
 msgid "Move up"
-msgstr "Puja"
+msgstr "Pujar"
 
 #: includes/class-pn-cookies-manager-settings.php:364
 msgid "My Account Page"
@@ -1233,15 +1511,23 @@ msgstr "Pàgina del meu compte"
 
 #: templates/pn-cookies-manager-banner.php:70
 #: includes/class-pn-cookies-manager-settings.php:814
-#: includes/admin/class-pn-cookies-manager-admin.php:67
+#: includes/admin/class-pn-cookies-manager-admin.php:72
 msgid "Necessary"
 msgstr "Necessari"
 
 #: includes/class-pn-cookies-manager-shortcodes.php:96
 msgid "Necessary Cookies"
-msgstr "Galetes necessàries"
+msgstr "Cookies necessàries"
 
-#: includes/class-pn-cookies-manager-forms.php:1043
+#: includes/class-pn-cookies-manager-tutorial.php:233
+msgid "Need help?"
+msgstr "Necessites ajuda?"
+
+#: includes/class-pn-cookies-manager-tutorial.php:285
+msgid "Next"
+msgstr "Següent"
+
+#: includes/class-pn-cookies-manager-forms.php:1092
 msgid "No"
 msgstr "No"
 
@@ -1249,75 +1535,73 @@ msgstr "No"
 msgid "No audio to transcribe"
 msgstr "No hi ha àudio per transcriure"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:101
-#, fuzzy
-#| msgid "Not Cookie found"
+#: includes/admin/class-pn-cookies-manager-admin.php:106
 msgid "No cookies found."
-msgstr "No s'ha trobat cap galeta"
+msgstr "No s'han trobat galetes."
 
 #: templates/pn-cookies-manager-banner.php:228
 #: includes/class-pn-cookies-manager-shortcodes.php:179
-#: includes/admin/class-pn-cookies-manager-admin.php:86
+#: includes/admin/class-pn-cookies-manager-admin.php:91
 msgid "No cookies registered in this category."
-msgstr "No hi ha cap galeta registrada en aquesta categoria."
+msgstr "No hi ha galetes registrades en aquesta categoria."
 
-#: includes/class-pn-cookies-manager-ajax.php:585
+#: includes/class-pn-cookies-manager-ajax.php:595
 msgid "No cookies to import."
 msgstr "No hi ha galetes per importar."
 
-#: includes/class-pn-cookies-manager-ajax.php:281
+#: includes/class-pn-cookies-manager-ajax.php:291
 msgid "No cookies to save."
-msgstr "No hi ha galetes per desar."
+msgstr "No hi ha galetes a desar."
 
-#: includes/class-pn-cookies-manager-analytics.php:370
+#: includes/class-pn-cookies-manager-analytics.php:536
 msgid "No data recorded yet."
-msgstr "Encara no s'han enregistrat dades."
+msgstr "Encara no hi ha dades registrades."
 
 #: includes/class-pn-cookies-manager-shortcodes.php:171
 msgid "No description available"
-msgstr "No hi ha cap descripció disponible"
+msgstr "No hi ha descripció disponible"
 
-#: includes/class-pn-cookies-manager-forms.php:98
+#: includes/class-pn-cookies-manager-forms.php:111
 msgid "No file found"
 msgstr "No s'ha trobat cap fitxer"
 
-#: includes/class-pn-cookies-manager-forms.php:1035
+#: includes/class-pn-cookies-manager-forms.php:1084
 msgid "No file uploaded"
-msgstr "No s'ha carregat cap fitxer"
+msgstr "No s'ha penjat cap fitxer"
 
-#: includes/class-pn-cookies-manager-forms.php:1125
+#: includes/class-pn-cookies-manager-forms.php:1174
 msgid "No images uploaded"
-msgstr "No s'han penjat imatges"
+msgstr "No hi ha imatges carregades"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:102
+#: includes/admin/class-pn-cookies-manager-admin.php:107
 msgid "No scan results to export."
 msgstr "No hi ha resultats d'escaneig per exportar."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:103
+#: includes/admin/class-pn-cookies-manager-admin.php:108
 msgid "No scan results to import. Please run a scan first."
 msgstr ""
-"No hi ha resultats d'escaneig per importar. Primer executeu un escaneig."
+"No hi ha resultats d'escaneig per importar. Executeu un escaneig primer."
 
-#: includes/class-pn-cookies-manager-forms.php:859
-#: includes/admin/class-pn-cookies-manager-admin.php:111
+#: includes/class-pn-cookies-manager-forms.php:876
+#: includes/admin/class-pn-cookies-manager-admin.php:116
 msgid "No scans found. Start your first scan!"
-msgstr "No s'han trobat escanejos. Comença el teu primer escaneig!"
+msgstr "No es van trobar escanejats. Inicia el teu primer escaneig!"
 
 #: includes/class-pn-cookies-manager-common.php:217
 msgid "No transcription received from server"
 msgstr "No s'ha rebut cap transcripció del servidor"
 
-#: includes/class-pn-cookies-manager-ajax.php:253
-#: includes/class-pn-cookies-manager-ajax.php:325
+#: includes/class-pn-cookies-manager-ajax.php:263
+#: includes/class-pn-cookies-manager-ajax.php:335
 msgid "No URLs provided for scanning."
 msgstr "No s'han proporcionat URL per a l'escaneig."
 
-#: includes/class-pn-cookies-manager-forms.php:752
+#: includes/class-pn-cookies-manager-forms.php:769
 #, php-format
 msgid "No users currently have the %s role."
-msgstr "Actualment no hi ha cap usuari que tingui el rol %s."
+msgstr "Actualment cap usuari no té el rol %s."
 
-#: includes/class-pn-cookies-manager-forms.php:288
+#: includes/class-pn-cookies-manager-forms.php:302
 msgid "Number (0-9)"
 msgstr "Número (0-9)"
 
@@ -1325,7 +1609,7 @@ msgstr "Número (0-9)"
 #: includes/class-pn-cookies-manager-validation.php:93
 #, php-format
 msgid "Number must be at least %s."
-msgstr "El número ha de ser com a mínim %s."
+msgstr "El nombre ha de ser com a mínim %s."
 
 #. %s: Maximum allowed number value
 #: includes/class-pn-cookies-manager-validation.php:103
@@ -1333,14 +1617,22 @@ msgstr "El número ha de ser com a mínim %s."
 msgid "Number must be at most %s."
 msgstr "El número ha de ser com a màxim %s."
 
-#: includes/class-pn-cookies-manager-forms.php:519
-#: includes/class-pn-cookies-manager-forms.php:554
+#: includes/class-pn-cookies-manager-forms.php:536
+#: includes/class-pn-cookies-manager-forms.php:571
 msgid "Order element"
-msgstr "Element de comanda"
+msgstr "Ordenar element"
 
 #: includes/class-pn-cookies-manager-common.php:202
 msgid "Ordered element"
 msgstr "Element ordenat"
+
+#: includes/class-pn-cookies-manager-tutorial.php:160
+msgid ""
+"Organize cookies into categories and let users choose which types they want "
+"to accept."
+msgstr ""
+"Organitza les galetes per categories i permet que els usuaris triïn quins "
+"tipus volen acceptar."
 
 #: includes/class-pn-cookies-manager-scanner.php:104
 #: includes/class-pn-cookies-manager-scanner.php:153
@@ -1361,37 +1653,40 @@ msgstr "Pàgina"
 msgid "Pages to scan"
 msgstr "Pàgines per escanejar"
 
-#: includes/class-pn-cookies-manager-forms.php:280
+#: includes/class-pn-cookies-manager-forms.php:294
 msgid "Password strength checker"
-msgstr "Verificador de força de contrasenya"
+msgstr "Comprovador de la fortalesa de la contrasenya"
 
 #: templates/pn-cookies-manager-banner.php:85
-#: includes/class-pn-cookies-manager-analytics.php:306
+#: includes/class-pn-cookies-manager-analytics.php:472
 #: includes/class-pn-cookies-manager-settings.php:826
-#: includes/admin/class-pn-cookies-manager-admin.php:70
+#: includes/admin/class-pn-cookies-manager-admin.php:75
 msgid "Performance"
 msgstr "Rendiment"
 
+#: includes/class-pn-cookies-manager-settings.php:929
+msgid "Performance blocking patterns"
+msgstr "Patrons de bloqueig del rendiment"
+
 #: includes/class-pn-cookies-manager-shortcodes.php:108
 msgid "Performance Cookies"
-msgstr "Galetes de rendiment"
+msgstr "Cookies de rendiment"
 
 #: includes/class-pn-cookies-manager-common.php:221
 msgid "Permission error: Security verification failed"
-msgstr "Error de permisos: ha fallat la verificació de seguretat"
+msgstr "Error de permís: Error a la verificació de seguretat"
 
 #: includes/class-pn-cookies-manager-scanner.php:128
 msgid "Persists the Clarity User ID and preferences."
-msgstr "Persisteix l'ID d'usuari i les preferències de Clarity."
+msgstr "Conserva l'ID d'usuari i les preferències de Clarity."
 
-#: includes/class-pn-cookies-manager-forms.php:622
+#: includes/class-pn-cookies-manager-forms.php:639
 msgid "Play audio"
-msgstr "Reprodueix àudio"
+msgstr "Reproduir àudio"
 
 #: includes/class-pn-cookies-manager-common.php:183
 msgid "Please create a new user or login to save the information."
-msgstr ""
-"Si us plau, crea un usuari nou o inicia la sessió per desar la informació."
+msgstr "Creeu un nou usuari o inicieu sessió per desar la informació."
 
 #: includes/class-pn-cookies-manager-validation.php:139
 msgid "Please enter a valid date."
@@ -1399,7 +1694,7 @@ msgstr "Si us plau, introduïu una data vàlida."
 
 #: includes/class-pn-cookies-manager-validation.php:65
 msgid "Please enter a valid email address."
-msgstr "Si us plau, introduïu una adreça electrònica vàlida."
+msgstr "Si us plau, introduïu una adreça de correu electrònic vàlida."
 
 #: includes/class-pn-cookies-manager-validation.php:84
 msgid "Please enter a valid number."
@@ -1407,179 +1702,224 @@ msgstr "Si us plau, introduïu un número vàlid."
 
 #: includes/class-pn-cookies-manager-validation.php:74
 msgid "Please enter a valid URL."
-msgstr "Si us plau, introduïu una URL vàlida."
+msgstr "Introduïu un URL vàlid."
 
 #: includes/class-pn-cookies-manager-validation.php:148
 msgid "Please select a valid option."
-msgstr "Si us plau, seleccioneu una opció vàlida."
+msgstr "Seleccioneu una opció vàlida."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:98
+#: includes/admin/class-pn-cookies-manager-admin.php:103
 msgid "Please select at least one page to scan."
-msgstr "Seleccioneu com a mínim una pàgina per escanejar."
+msgstr "Seleccioneu almenys una pàgina per escanejar."
 
 #: includes/class-pn-cookies-manager-validation.php:165
 msgid "Please select valid options."
-msgstr "Si us plau, seleccioneu opcions vàlides."
+msgstr "Seleccioneu opcions vàlides."
 
-#: includes/class-pn-cookies-manager-settings.php:1083
-#: includes/class-pn-cookies-manager-settings.php:1084
+#: includes/class-pn-cookies-manager-settings.php:1224
+#: includes/class-pn-cookies-manager-settings.php:1225
 msgid "Plugin main Banner"
 msgstr "Bàner principal del complement"
 
 #. Name of the plugin
 #: includes/class-pn-cookies-manager-ajax.php:132
 #: includes/class-pn-cookies-manager-activator.php:22
-#: includes/class-pn-cookies-manager-forms.php:738
-#: includes/class-pn-cookies-manager-settings.php:1027
-#: includes/class-pn-cookies-manager-settings.php:1029
+#: includes/class-pn-cookies-manager-forms.php:755
+#: includes/class-pn-cookies-manager-settings.php:1166
+#: includes/class-pn-cookies-manager-settings.php:1168
 msgid "PN Cookies Manager"
-msgstr "Gestor de galetes de PN"
+msgstr "Gestor de Cookies PN"
 
-#: includes/class-pn-cookies-manager-settings.php:1086
+#: includes/class-pn-cookies-manager-settings.php:1232
 msgid "PN Cookies Manager Settings"
-msgstr "Configuració del gestor de galetes de PN"
+msgstr "Configuració del PN Cookies Manager"
 
 #: includes/class-pn-cookies-manager-settings.php:66
-msgid "Polylang plugin cookie that stores the language preference of the user."
+msgid ""
+"Polylang plugin cookie that stores the language preference of the user."
 msgstr ""
-"Galeta del complement Polylang que emmagatzema la preferència d'idioma de "
+"Cookie del complement Polylang que emmagatzema la preferència d'idioma de "
 "l'usuari."
 
 #: includes/class-pn-cookies-manager-settings.php:34
 #: includes/class-pn-cookies-manager-scanner.php:107
 msgid "Preserves the user session state across page requests."
 msgstr ""
-"Conserva l'estat de la sessió de l'usuari a través de les sol·licituds de "
+"Conserva l'estat de la sessió de l'usuari a totes les sol·licituds de "
 "pàgina."
 
 #: includes/class-pn-cookies-manager-settings.php:285
 msgid "Preview Banner"
-msgstr "Bàner de previsualització"
+msgstr "Vista prèvia del banner"
+
+#: includes/class-pn-cookies-manager-tutorial.php:226
+msgid "Preview your cookie banner on the frontend"
+msgstr "Previsualitza el teu banner de cookies a la interfície d'usuari."
+
+#: includes/class-pn-cookies-manager-settings.php:954
+msgid "Privacy & Compliance"
+msgstr "Privadesa i compliment"
 
 #: templates/pn-cookies-manager-banner.php:161
-#: includes/admin/class-pn-cookies-manager-admin.php:81
+#: includes/admin/class-pn-cookies-manager-admin.php:86
 msgid "Privacy Policy"
-msgstr "Política de privacitat"
+msgstr "Política de Privadesa"
+
+#: templates/pn-cookies-manager-banner.php:160
+msgid "Privacy Policy (opens in new tab)"
+msgstr "Política de privadesa (s'obre en una pestanya nova)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:194
+msgid "Privacy policy and cookie policy links"
+msgstr "Enllaços a la política de privadesa ia la política de cookies"
 
 #: includes/class-pn-cookies-manager-settings.php:629
 msgid "Privacy policy URL"
 msgstr "URL de la política de privadesa"
 
-#: includes/class-pn-cookies-manager-forms.php:799
-#: includes/class-pn-cookies-manager-scanner.php:584
+#: includes/class-pn-cookies-manager-forms.php:816
+#: includes/class-pn-cookies-manager-scanner.php:589
 msgid "Provider/Domain"
 msgstr "Proveïdor/Domini"
 
-#: includes/class-pn-cookies-manager-forms.php:802
-#: includes/class-pn-cookies-manager-scanner.php:587
-msgid "Purpose"
-msgstr "Propòsit"
+#: includes/class-pn-cookies-manager-analytics.php:697
+msgid "Purge"
+msgstr "Purga"
 
-#: includes/class-pn-cookies-manager-ajax.php:638
-#: includes/class-pn-cookies-manager-scanner.php:290
+#: includes/class-pn-cookies-manager-analytics.php:693
+msgid "Purge entries older than"
+msgstr "Eliminar entrades més antigues que"
+
+#: includes/class-pn-cookies-manager-forms.php:819
+#: includes/class-pn-cookies-manager-scanner.php:592
+msgid "Purpose"
+msgstr "Objectiu"
+
+#: includes/class-pn-cookies-manager-ajax.php:648
+#: includes/class-pn-cookies-manager-scanner.php:295
 msgid "Purpose not identified"
 msgstr "Propòsit no identificat"
 
 #: includes/class-pn-cookies-manager-settings.php:758
 msgid "Re-open button icon color"
-msgstr "Color de la icona del botó de reobertura"
+msgstr "Color de la icona del botó Reobre"
 
-#: includes/class-pn-cookies-manager-forms.php:597
+#: includes/class-pn-cookies-manager-forms.php:614
 #: includes/class-pn-cookies-manager-common.php:208
 msgid "Ready to record"
-msgstr "Llest per gravar"
+msgstr "A punt per gravar"
 
-#: includes/class-pn-cookies-manager-settings.php:1220
+#: includes/class-pn-cookies-manager-settings.php:993
+msgid ""
+"Recognize the GPC browser signal and automatically opt-out of analytics and "
+"advertising cookies for users who have it enabled."
+msgstr ""
+"Reconèixer el senyal GPC del navegador i desactivar automàticament les "
+"cookies danàlisi i publicitat per als usuaris que la tinguin habilitada."
+
+#: includes/class-pn-cookies-manager-settings.php:1366
 msgid "Recommended"
 msgstr "Recomanat"
 
-#: includes/class-pn-cookies-manager-settings.php:1203
+#: includes/class-pn-cookies-manager-settings.php:1349
 msgid "Recommended Plugins"
-msgstr "Complements recomanats"
+msgstr "Plugins recomanats"
 
-#: includes/class-pn-cookies-manager-settings.php:1171
+#: includes/class-pn-cookies-manager-settings.php:1317
 msgid "Recommended plugins"
-msgstr "Complements recomanats"
+msgstr "Plugins recomanats"
 
 #: includes/class-pn-cookies-manager-common.php:211
 msgid "Recording completed. Ready to transcribe."
-msgstr "Gravació completada. Llest per transcriure."
+msgstr "Enregistrament completat. Llista per transcriure."
 
 #: includes/class-pn-cookies-manager-common.php:210
 msgid "Recording stopped. Ready to play or transcribe."
-msgstr "Gravació aturada. Llest per reproduir o transcriure."
+msgstr "Enregistrament detingut. A punt per reproduir o transcriure."
 
 #: includes/class-pn-cookies-manager-common.php:209
 msgid "Recording..."
 msgstr "Enregistrament..."
 
+#: includes/class-pn-cookies-manager-settings.php:976
+msgid "Regional consent defaults"
+msgstr "Consentiment regional predeterminat"
+
 #: includes/class-pn-cookies-manager-settings.php:809
 msgid ""
-"Register each cookie used on your website and assign it to a category. Users "
-"will be able to accept or reject cookies by category."
+"Register each cookie used on your website and assign it to a category. Users"
+" will be able to accept or reject cookies by category."
 msgstr ""
-"Registra cada galeta utilitzada al teu lloc web i assigna-la a una categoria."
-" Els usuaris podran acceptar o rebutjar les galetes per categoria."
+"Registra cada galeta utilitzada al teu lloc web i assigna-la a una "
+"categoria. Els usuaris podran acceptar o rebutjar les galetes per categoria."
 
 #: includes/class-pn-cookies-manager-settings.php:318
 msgid "Registration Page"
 msgstr "Pàgina de registre"
 
-#: includes/class-pn-cookies-manager-analytics.php:320
-#: includes/class-pn-cookies-manager-analytics.php:418
+#: includes/class-pn-cookies-manager-analytics.php:486
+#: includes/class-pn-cookies-manager-analytics.php:584
 msgid "Reject All"
-msgstr "Rebutja-ho tot"
+msgstr "Rebutjar tot"
 
 #: templates/pn-cookies-manager-banner.php:61
 #: includes/class-pn-cookies-manager-settings.php:652
 #: includes/public/class-pn-cookies-manager-public.php:105
-#: includes/admin/class-pn-cookies-manager-admin.php:79
+#: includes/admin/class-pn-cookies-manager-admin.php:84
 msgid "Reject all"
-msgstr "Rebutja-ho tot"
+msgstr "Rebutjar tot"
 
 #: includes/class-pn-cookies-manager-settings.php:722
 msgid "Reject button background"
-msgstr "Fons del botó de rebutjar"
+msgstr "Fons del botó Rebutjar"
 
 #: includes/class-pn-cookies-manager-settings.php:651
 msgid "Reject button text"
-msgstr "Rebutja el text del botó"
+msgstr "Text del botó Rebutjar"
 
 #: includes/class-pn-cookies-manager-settings.php:731
 msgid "Reject button text color"
-msgstr "Color del text del botó de rebutjar"
+msgstr "Color del text del botó Rebutjar"
 
 #. %d: number of "reject all" consent actions
-#: includes/class-pn-cookies-manager-analytics.php:403
+#: includes/class-pn-cookies-manager-analytics.php:569
 msgid "Reject: %d"
-msgstr "Rebutja: %d"
+msgstr "Rebutjar: %d"
 
-#: includes/class-pn-cookies-manager-forms.php:765
+#: includes/class-pn-cookies-manager-tutorial.php:201
+msgid ""
+"Remember to link to your privacy policy and update it with cookie "
+"information."
+msgstr ""
+"Recorda incloure un enllaç a la teva política de privadesa i actualitzar-la "
+"amb la informació sobre les cookies."
+
+#: includes/class-pn-cookies-manager-forms.php:782
 #, php-format
 msgid "Remove %s Role"
-msgstr "Elimina el rol de %s"
+msgstr "Eliminar el rol %s"
 
-#: includes/class-pn-cookies-manager-forms.php:536
-#: includes/class-pn-cookies-manager-forms.php:570
+#: includes/class-pn-cookies-manager-forms.php:553
+#: includes/class-pn-cookies-manager-forms.php:587
 msgid "Remove element"
-msgstr "Elimina l'element"
+msgstr "Eliminar element"
 
-#: includes/class-pn-cookies-manager-settings.php:919
+#: includes/class-pn-cookies-manager-settings.php:1058
 msgid "Remove plugin options on deactivation"
-msgstr "Elimina les opcions del complement en desactivar-lo"
+msgstr "Eliminar les opcions del complement en desactivar-lo"
 
 #: includes/class-pn-cookies-manager-common.php:185
 msgid "Removed successfully"
-msgstr "S'ha eliminat correctament"
+msgstr "Eliminat amb èxit"
 
-#: includes/class-pn-cookies-manager-forms.php:906
-#: includes/class-pn-cookies-manager-forms.php:973
+#: includes/class-pn-cookies-manager-forms.php:939
+#: includes/class-pn-cookies-manager-forms.php:1022
 msgid "Required field"
 msgstr "Camp obligatori"
 
 #: templates/pn-cookies-manager-banner.php:243
 msgid "Reset cookies"
-msgstr "Restableix les galetes"
+msgstr "Restablir cookies"
 
 #: includes/class-pn-cookies-manager-settings.php:470
 #: includes/class-pn-cookies-manager-settings.php:526
@@ -1588,95 +1928,107 @@ msgstr "Dreta"
 
 #: includes/class-pn-cookies-manager-settings.php:574
 msgid "Roundness of the banner and button corners."
-msgstr "Arrodoniment de les cantonades de la pancarta i dels botons."
+msgstr "Redondez dels cantons del banner i del botó."
 
-#: includes/class-pn-cookies-manager-settings.php:1110
-#: includes/class-pn-cookies-manager-settings.php:1191
+#: includes/class-pn-cookies-manager-settings.php:1256
+#: includes/class-pn-cookies-manager-settings.php:1337
 msgid "Save options"
-msgstr "Desa les opcions"
+msgstr "Desar opcions"
 
 #: templates/pn-cookies-manager-banner.php:144
 #: includes/public/class-pn-cookies-manager-public.php:106
-#: includes/admin/class-pn-cookies-manager-admin.php:82
+#: includes/admin/class-pn-cookies-manager-admin.php:87
 msgid "Save preferences"
-msgstr "Desa les preferències"
+msgstr "Desar preferències"
 
 #: includes/class-pn-cookies-manager-common.php:184
 msgid "Saved successfully"
-msgstr "S'ha desat correctament"
+msgstr "Desat amb èxit"
 
 #: includes/class-pn-cookies-manager-settings.php:289
 msgid "Saving..."
 msgstr "Desant..."
 
-#: includes/class-pn-cookies-manager-ajax.php:357
+#: includes/class-pn-cookies-manager-ajax.php:367
 msgid "Scan completed. Found %d cookies on %d pages."
-msgstr "Escaneig completat. S'han trobat %d galetes a %d pàgines."
+msgstr "Escaneig completat. Es van trobar %d cookies a %d pàgines."
 
-#: includes/class-pn-cookies-manager-ajax.php:299
-#: includes/class-pn-cookies-manager-ajax.php:348
+#: includes/class-pn-cookies-manager-ajax.php:309
+#: includes/class-pn-cookies-manager-ajax.php:358
 msgid ""
 "Scan completed. Found %d cookies on %d pages. Warning: Failed to save scan "
 "history."
 msgstr ""
-"Escaneig completat. S'han trobat %d galetes a %d pàgines. Avís: No s'ha "
-"pogut desar l'historial d'escaneig."
+"Escaneig completat. Es van trobar %d cookies a %d pàgines. Advertència: No "
+"s'ha pogut desar l'historial d'escaneig."
 
-#: includes/class-pn-cookies-manager-ajax.php:305
+#: includes/class-pn-cookies-manager-ajax.php:315
 msgid "Scan completed. Found %d unique cookies on %d pages."
-msgstr "Escaneig completat. S'han trobat %d galetes úniques a %d pàgines."
+msgstr "Escaneig completat. Es van trobar %d cookies úniques a %d pàgines."
 
-#: includes/class-pn-cookies-manager-ajax.php:443
+#: includes/class-pn-cookies-manager-ajax.php:453
 msgid "Scan deleted successfully."
-msgstr "L'escaneig s'ha suprimit correctament."
+msgstr "Escaneig eliminat correctament."
 
-#: includes/class-pn-cookies-manager-forms.php:813
+#: includes/class-pn-cookies-manager-forms.php:830
 msgid "Scan History"
 msgstr "Historial d'escaneig"
 
-#: includes/class-pn-cookies-manager-ajax.php:578
+#: includes/class-pn-cookies-manager-ajax.php:588
 msgid "Scan not found."
-msgstr "No s'ha trobat l'escaneig."
+msgstr "Escaneig no trobat."
 
-#: includes/class-pn-cookies-manager-forms.php:793
+#: includes/class-pn-cookies-manager-forms.php:810
 msgid "Scan Results"
 msgstr "Resultats de l'escaneig"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:105
+#: includes/admin/class-pn-cookies-manager-admin.php:110
 msgid "Scan results exported successfully."
-msgstr "Els resultats de l'escaneig s'han exportat correctament."
+msgstr "Resultats de l'escaneig exportats correctament."
 
 #: includes/class-pn-cookies-manager-settings.php:778
 msgid ""
 "Scan your website to detect cookies used in pages, videos, forms, and "
 "external tools."
 msgstr ""
-"Escaneja el teu lloc web per detectar les galetes que s'utilitzen en pàgines,"
-" vídeos, formularis i eines externes."
+"Analitza el teu lloc web per detectar les galetes utilitzades en pàgines, "
+"vídeos, formularis i eines externes."
 
-#: includes/class-pn-cookies-manager-forms.php:788
+#: includes/class-pn-cookies-manager-scanner.php:645
+msgid "Scanning is restricted to the current site host only."
+msgstr "L'escaneig només està restringit al lloc web que l'allotja."
+
+#: includes/class-pn-cookies-manager-forms.php:805
 msgid "Scanning..."
-msgstr "Escanejant..."
+msgstr "Exploració..."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:99
+#: includes/admin/class-pn-cookies-manager-admin.php:104
 msgid "Scanning... %current% of %total% pages"
 msgstr "Escanejant... %current% de %total% pàgines"
 
+#: includes/class-pn-cookies-manager-settings.php:891
+msgid "Script Blocking"
+msgstr "Bloqueig de scripts"
+
+#: includes/class-pn-cookies-manager-tutorial.php:195
+msgid "Secure user preference storage"
+msgstr "Emmagatzematge segur de les preferències de l'usuari"
+
 #: includes/class-pn-cookies-manager-ajax.php:114
 msgid "Security check failed for role assignment."
-msgstr "La comprovació de seguretat ha fallat per a l'assignació de rols."
+msgstr "No s'ha pogut comprovar la seguretat de l'assignació de rols."
 
 #: includes/class-pn-cookies-manager-ajax.php:34
 #: includes/class-pn-cookies-manager-ajax-nopriv.php:33
 msgid "Security check failed: Invalid nonce."
-msgstr "La comprovació de seguretat ha fallat: valor no vàlid."
+msgstr "Error en la comprovació de seguretat: nonce no vàlid."
 
 #: includes/class-pn-cookies-manager-ajax.php:25
 #: includes/class-pn-cookies-manager-ajax-nopriv.php:24
 msgid "Security check failed: Nonce is required."
-msgstr "Fallada la comprovació de seguretat: Cal un valor no necessari."
+msgstr "Error en la comprovació de seguretat: cal Nonce."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:118
+#: includes/admin/class-pn-cookies-manager-admin.php:123
 msgid "Select All"
 msgstr "Selecciona-ho tot"
 
@@ -1686,35 +2038,35 @@ msgstr "Selecciona-ho tot"
 
 #: includes/class-pn-cookies-manager-common.php:196
 msgid "Select audio"
-msgstr "Selecciona l'àudio"
+msgstr "Seleccionar àudio"
 
 #: includes/class-pn-cookies-manager-common.php:197
 msgid "Select audios"
-msgstr "Selecciona àudios"
+msgstr "Seleccionar àudios"
 
 #: includes/class-pn-cookies-manager-common.php:200
 msgid "Select file"
-msgstr "Selecciona un fitxer"
+msgstr "Seleccionar fitxer"
 
 #: includes/class-pn-cookies-manager-common.php:201
 msgid "Select files"
-msgstr "Selecciona fitxers"
+msgstr "Seleccionar fitxers"
 
 #: includes/class-pn-cookies-manager-common.php:188
 msgid "Select image"
-msgstr "Selecciona la imatge"
+msgstr "Seleccionar imatge"
 
 #: includes/class-pn-cookies-manager-common.php:189
 msgid "Select images"
-msgstr "Selecciona imatges"
+msgstr "Seleccionar imatges"
 
 #: includes/class-pn-cookies-manager-settings.php:786
 msgid ""
 "Select one or more pages to scan for cookies. Hold Ctrl (Windows) or Cmd "
 "(Mac) to select multiple pages."
 msgstr ""
-"Seleccioneu una o més pàgines per escanejar si hi ha galetes. Mantingueu "
-"premuda la tecla Ctrl (Windows) o Cmd (Mac) per seleccionar diverses pàgines."
+"Seleccioneu una o més pàgines per cercar galetes. Manteniu premuda la tecla "
+"Ctrl (Windows) o Cmd (Mac) per seleccionar diverses pàgines."
 
 #: includes/class-pn-cookies-manager-common.php:203
 #: includes/class-pn-cookies-manager-settings.php:453
@@ -1722,12 +2074,15 @@ msgstr ""
 #: includes/class-pn-cookies-manager-settings.php:494
 #: includes/class-pn-cookies-manager-settings.php:509
 #: includes/class-pn-cookies-manager-settings.php:524
+#: includes/class-pn-cookies-manager-settings.php:964
+#: includes/class-pn-cookies-manager-settings.php:978
+#: includes/class-pn-cookies-manager-settings.php:1003
 msgid "Select option"
-msgstr "Selecciona l'opció"
+msgstr "Seleccionar opció"
 
 #: includes/class-pn-cookies-manager-common.php:204
 msgid "Select options"
-msgstr "Selecciona opcions"
+msgstr "Seleccionar opcions"
 
 #: includes/class-pn-cookies-manager-settings.php:466
 msgid "Select the horizontal position of the cookie icon."
@@ -1741,21 +2096,21 @@ msgstr "Seleccioneu l'estil de disseny per al bàner."
 msgid "Select the vertical position of the cookie icon."
 msgstr "Seleccioneu la posició vertical de la icona de la galeta."
 
-#: includes/class-pn-cookies-manager-forms.php:755
+#: includes/class-pn-cookies-manager-forms.php:772
 msgid "Select Users"
-msgstr "Selecciona usuaris"
+msgstr "Seleccionar usuaris"
 
 #: includes/class-pn-cookies-manager-common.php:192
 msgid "Select video"
-msgstr "Selecciona el vídeo"
+msgstr "Seleccionar vídeo"
 
 #: includes/class-pn-cookies-manager-common.php:193
 msgid "Select videos"
-msgstr "Selecciona vídeos"
+msgstr "Seleccionar vídeos"
 
 #: includes/class-pn-cookies-manager-settings.php:493
 msgid "Select where the cookie banner will be displayed on the page."
-msgstr "Seleccioneu on es mostrarà el bàner de galetes a la pàgina."
+msgstr "Seleccioneu on es mostrarà el banner de cookies a la pàgina."
 
 #: includes/class-pn-cookies-manager-common.php:222
 msgid "Server error: Internal server problem"
@@ -1775,11 +2130,11 @@ msgstr "Error del servidor: Problema intern del servidor"
 msgid "Session"
 msgstr "Sessió"
 
-#: includes/class-pn-cookies-manager-settings.php:1069
-#: includes/class-pn-cookies-manager-settings.php:1070
-#: includes/class-pn-cookies-manager-settings.php:1424
+#: includes/class-pn-cookies-manager-settings.php:1208
+#: includes/class-pn-cookies-manager-settings.php:1209
+#: includes/class-pn-cookies-manager-settings.php:1576
 msgid "Settings"
-msgstr "Configuració"
+msgstr "Ajustaments"
 
 #: includes/class-pn-cookies-manager-settings.php:740
 msgid "Settings button background"
@@ -1793,10 +2148,9 @@ msgstr "Text del botó de configuració"
 msgid "Settings button text color"
 msgstr "Color del text del botó de configuració"
 
-#: includes/class-pn-cookies-manager-settings.php:1274
+#: includes/class-pn-cookies-manager-settings.php:1421
 msgid "Settings imported successfully. Reloading..."
-msgstr ""
-"La configuració s'ha importat correctament. S'està tornant a carregar..."
+msgstr "Configuració importada correctament. Recarregant..."
 
 #: includes/class-pn-cookies-manager-settings.php:358
 msgid "Shop Page"
@@ -1804,106 +2158,159 @@ msgstr "Pàgina de la botiga"
 
 #: includes/class-pn-cookies-manager-settings.php:551
 msgid "Show background overlay"
-msgstr "Mostra la superposició de fons"
+msgstr "Mostra superposició de fons"
 
-#: includes/class-pn-cookies-manager-analytics.php:364
+#: includes/class-pn-cookies-manager-settings.php:1028
+msgid "Show settings banner image"
+msgstr "Mostra imatge de bàner de configuració"
+
+#: includes/class-pn-cookies-manager-settings.php:1029
+msgid "Show the banner image at the top of the settings page."
+msgstr ""
+"Mostra la imatge del banner a la part superior de la pàgina de configuració."
+
+#: includes/class-pn-cookies-manager-tutorial.php:87
+#: includes/class-pn-cookies-manager-tutorial.php:119
+#: includes/class-pn-cookies-manager-tutorial.php:155
+#: includes/class-pn-cookies-manager-tutorial.php:185
+msgid "Skip tutorial"
+msgstr "Saltar tutorial"
+
+#: includes/class-pn-cookies-manager-analytics.php:530
 msgid "Sort newest first"
-msgstr "Ordenar primer els més nous"
+msgstr "Ordenar per més recents primer"
 
-#: includes/class-pn-cookies-manager-analytics.php:364
+#: includes/class-pn-cookies-manager-analytics.php:530
 msgid "Sort oldest first"
-msgstr "Ordenar primer els més antics"
+msgstr "Ordenar del més antic al més recent."
 
-#: includes/class-pn-cookies-manager-forms.php:292
+#: includes/class-pn-cookies-manager-forms.php:306
 msgid "Special Character (!@#$%^&*)"
 msgstr "Caràcter especial (!@#$%^&*)"
 
-#: includes/class-pn-cookies-manager-forms.php:606
+#: includes/class-pn-cookies-manager-forms.php:623
 msgid "Start recording"
-msgstr "Comença a gravar"
+msgstr "Iniciar enregistrament"
 
-#: includes/class-pn-cookies-manager-forms.php:777
+#: includes/class-pn-cookies-manager-forms.php:794
 msgid "Start Scan"
-msgstr "Inicia l'escaneig"
+msgstr "Iniciar escaneig"
 
-#: includes/class-pn-cookies-manager-forms.php:629
+#: includes/class-pn-cookies-manager-tutorial.php:265
+msgid "Step %d of %d"
+msgstr "Pas %d de %d"
+
+#: includes/class-pn-cookies-manager-forms.php:646
 msgid "Stop audio"
-msgstr "Atura l'àudio"
+msgstr "Aturar l'àudio"
 
-#: includes/class-pn-cookies-manager-forms.php:613
+#: includes/class-pn-cookies-manager-forms.php:630
 msgid "Stop recording"
-msgstr "Atura l'enregistrament"
+msgstr "Aturar l'enregistrament"
 
 #: includes/class-pn-cookies-manager-settings.php:58
 msgid "Stores the cookie consent preferences set by the user."
 msgstr ""
-"Emmagatzema les preferències de consentiment de les galetes establertes per "
+"Emmagatzema les preferències de consentiment de galetes establertes per "
 "l'usuari."
 
 #: includes/class-pn-cookies-manager-settings.php:52
 msgid "Stores the user language preference in WordPress."
-msgstr "Emmagatzema la preferència d'idioma de l'usuari a WordPress."
+msgstr "Emmagatzema la preferència d'idioma de l'usuari al WordPress."
 
 #: includes/class-pn-cookies-manager-scanner.php:170
 msgid "Stores the user language preference."
-msgstr "Emmagatzema la preferència d'idioma de l'usuari."
+msgstr "Emmagatzemeu la preferència d'idioma de l'usuari."
 
-#: includes/class-pn-cookies-manager-settings.php:890
+#: includes/class-pn-cookies-manager-settings.php:980
+msgid "Strict - all denied (default)"
+msgstr "Estricte: tot denegat (predeterminat)"
+
+#: includes/class-pn-cookies-manager-settings.php:1005
+msgid "Strict - treat as denied (default)"
+msgstr "Estricte: tractar com a denegat (predeterminat)"
+
+#: includes/class-pn-cookies-manager-settings.php:1019
 msgid "System"
 msgstr "Sistema"
 
-#: includes/class-pn-cookies-manager-settings.php:1144
+#: includes/class-pn-cookies-manager-settings.php:1290
 msgid "Task boards, assignments, deadlines and team collaboration."
-msgstr "Taulers de tasques, assignacions, terminis i col·laboració en equip."
+msgstr ""
+"Taulers de tasques, assignacions, terminis de lliurament i col·laboració en "
+"equip."
 
 #. %d: Minimum number of characters required
 #: includes/class-pn-cookies-manager-validation.php:118
 msgid "Text must be at least %d characters long."
-msgstr "El text ha de tenir com a mínim %d caràcters de llargada."
+msgstr "El text ha de tenir almenys %d caràcters."
 
 #. %d: Maximum number of characters allowed
 #: includes/class-pn-cookies-manager-validation.php:128
 msgid "Text must be at most %d characters long."
-msgstr "El text ha de tenir com a màxim %d caràcters de llargada."
+msgstr "El text ha de tenir com a màxim %d caràcters."
 
 #: includes/class-pn-cookies-manager-settings.php:599
 msgid "Texts"
 msgstr "Textos"
 
+#: includes/class-pn-cookies-manager-scanner.php:639
+msgid "The URL is not valid or does not contain a host."
+msgstr "La URL no és vàlida o no conté un host."
+
+#: includes/class-pn-cookies-manager-scanner.php:656
+msgid ""
+"The URL resolves to a private or reserved IP address and cannot be scanned."
+msgstr ""
+"L'URL es resol en una adreça IP privada o reservada i no es pot escanejar."
+
+#: includes/class-pn-cookies-manager-script-blocker.php:325
+msgid ""
+"This content is blocked because you have not accepted the required cookies. "
+"Please update your cookie preferences to view this content."
+msgstr ""
+"Aquest contingut està bloquejat perquè no has acceptat les galetes "
+"necessàries. Actualitza les teves preferències de galetes per veure aquest "
+"contingut."
+
 #: includes/class-pn-cookies-manager-validation.php:49
 msgid "This field"
 msgstr "Aquest camp"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:109
+#: includes/admin/class-pn-cookies-manager-admin.php:114
 msgid ""
 "This will add the scanned cookies to the Cookie Registry. Existing cookies "
 "will not be duplicated. Continue?"
 msgstr ""
-"Això afegirà les galetes escanejades al Registre de Galetes. Les galetes "
-"existents no es duplicaran. Voleu continuar?"
+"Això afegirà les galetes escanejades al Registre de galetes. Les galetes "
+"existents no es duplicaran. Vols continuar?"
 
-#: includes/class-pn-cookies-manager-settings.php:1273
+#: includes/class-pn-cookies-manager-settings.php:1420
 msgid "This will overwrite your current settings. Continue?"
-msgstr "Això sobreescriurà la configuració actual. Voleu continuar?"
+msgstr "Això sobreescriurà la configuració actual. Continuar?"
 
 #: includes/class-pn-cookies-manager-settings.php:156
 msgid ""
 "TikTok Pixel cookie used to measure and improve the performance of "
 "advertising campaigns."
 msgstr ""
-"Galeta de TikTok Pixel utilitzada per mesurar i millorar el rendiment de les "
-"campanyes publicitàries."
+"Cookie de TikTok Pixel utilitzada per mesurar i millorar el rendiment de les"
+" campanyes publicitàries."
+
+#: includes/class-pn-cookies-manager-tutorial.php:133
+msgid "Tip:"
+msgstr "Consell:"
 
 #: includes/class-pn-cookies-manager-settings.php:456
 #: includes/class-pn-cookies-manager-settings.php:497
 msgid "Top"
-msgstr "Superior"
+msgstr "Amunt"
 
-#: includes/class-pn-cookies-manager-forms.php:647
+#: includes/class-pn-cookies-manager-forms.php:664
 msgid "Transcribe Audio"
-msgstr "Transcripció d'àudio"
+msgstr "Transcriure àudio"
 
-#: includes/class-pn-cookies-manager-forms.php:668
+#: includes/class-pn-cookies-manager-forms.php:685
 msgid "Transcribed text will appear here..."
 msgstr "El text transcrit apareixerà aquí..."
 
@@ -1911,14 +2318,14 @@ msgstr "El text transcrit apareixerà aquí..."
 msgid "Transcription completed"
 msgstr "Transcripció completada"
 
-#: includes/class-pn-cookies-manager-scanner.php:289
+#: includes/class-pn-cookies-manager-scanner.php:294
 msgid "Uncategorized"
 msgstr "Sense categoria"
 
-#: includes/class-pn-cookies-manager-ajax.php:637
+#: includes/class-pn-cookies-manager-ajax.php:647
 #: includes/class-pn-cookies-manager-shortcodes.php:168
-#: includes/class-pn-cookies-manager-scanner.php:286
-#: includes/class-pn-cookies-manager-scanner.php:288
+#: includes/class-pn-cookies-manager-scanner.php:291
+#: includes/class-pn-cookies-manager-scanner.php:293
 msgid "Unknown"
 msgstr "Desconegut"
 
@@ -1926,44 +2333,52 @@ msgstr "Desconegut"
 msgid "Unknown error"
 msgstr "Error desconegut"
 
-#: includes/class-pn-cookies-manager-scanner.php:309
-msgid "Used for advertising and marketing purposes."
-msgstr "S'utilitza amb finalitats publicitàries i de màrqueting."
+#: includes/class-pn-cookies-manager-tutorial.php:134
+msgid ""
+"Use the live preview to see how your banner will look before publishing."
+msgstr ""
+"Fes servir la vista prèvia en directe per veure com quedarà el teu banner "
+"abans de publicar-lo."
 
 #: includes/class-pn-cookies-manager-scanner.php:314
+msgid "Used for advertising and marketing purposes."
+msgstr "Utilitzat amb finalitats publicitàries i de màrqueting."
+
+#: includes/class-pn-cookies-manager-scanner.php:319
 msgid "Used to collect anonymous statistics about site usage."
 msgstr ""
-"S'utilitza per recopilar estadístiques anònimes sobre l'ús del lloc web."
+"Es fa servir per recopilar estadístiques anònimes sobre l'ús del lloc web."
 
 #: includes/class-pn-cookies-manager-scanner.php:93
 msgid "Used to deliver, measure, and improve the relevance of ads."
 msgstr ""
-"S'utilitza per publicar, mesurar i millorar la rellevància dels anuncis."
+"S'utilitza per oferir, mesurar i millorar la rellevància dels vostres "
+"anuncis."
 
 #: includes/class-pn-cookies-manager-scanner.php:72
 msgid "Used to distinguish users by assigning a randomly generated number."
 msgstr ""
-"S'utilitza per distingir els usuaris assignant un número generat "
+"S'utilitza per distingir els usuaris assignant-los un número generat "
 "aleatòriament."
 
 #: includes/class-pn-cookies-manager-scanner.php:79
 msgid "Used to distinguish users. Expires after 24 hours."
-msgstr "S'utilitza per distingir els usuaris. Caduca al cap de 24 hores."
+msgstr "S'utilitza per distingir els usuaris. Caduca a les 24 hores."
 
 #: includes/class-pn-cookies-manager-scanner.php:149
 msgid "Used to measure and improve the performance of advertising campaigns."
 msgstr ""
-"S'utilitza per mesurar i millorar el rendiment de les campanyes "
+"Es fa servir per mesurar i millorar el rendiment de les campanyes "
 "publicitàries."
 
-#: includes/class-pn-cookies-manager-scanner.php:319
-msgid "Used to monitor and improve website performance."
-msgstr "S'utilitza per monitoritzar i millorar el rendiment del lloc web."
-
 #: includes/class-pn-cookies-manager-scanner.php:324
+msgid "Used to monitor and improve website performance."
+msgstr "Sutilitza per monitoritzar i millorar el rendiment del lloc web."
+
+#: includes/class-pn-cookies-manager-scanner.php:329
 msgid "Used to remember user preferences and settings."
 msgstr ""
-"S'utilitza per recordar les preferències i la configuració de l'usuari."
+"S'utilitza per recordar les preferències i els paràmetres de l'usuari."
 
 #: includes/class-pn-cookies-manager-scanner.php:142
 msgid "Used to store and track conversions."
@@ -1974,23 +2389,28 @@ msgid ""
 "Used to throttle request rate, limiting data collection on high traffic "
 "sites."
 msgstr ""
-"S'utilitza per regular la taxa de sol·licituds, limitant la recopilació de "
-"dades en llocs web amb molt trànsit."
+"S'utilitza per controlar la taxa de sol·licituds, limitant la recopilació de"
+" dades en llocs amb molt de trànsit."
 
 #: includes/class-pn-cookies-manager-scanner.php:100
 msgid "Used to track conversions from Facebook ads."
 msgstr ""
-"S'utilitza per fer un seguiment de les conversions dels anuncis de Facebook."
+"S'utilitza per fer un seguiment de les conversions procedents dels anuncis "
+"de Facebook."
 
-#: includes/class-pn-cookies-manager-settings.php:1137
+#: includes/class-pn-cookies-manager-tutorial.php:97
+msgid "User preference tracking and consent logs"
+msgstr "Registre de preferències de l'usuari i el consentiment"
+
+#: includes/class-pn-cookies-manager-settings.php:1283
 msgid "User profiles, directories, role management and analytics."
-msgstr "Perfils d'usuari, directoris, gestió de rols i anàlisi."
+msgstr "Perfils dusuari, directoris, gestió de rols i anàlisi."
 
-#: includes/class-pn-cookies-manager-settings.php:1020
+#: includes/class-pn-cookies-manager-settings.php:1159
 msgid "User Roles"
 msgstr "Rols d'usuari"
 
-#: includes/class-pn-cookies-manager-forms.php:744
+#: includes/class-pn-cookies-manager-forms.php:761
 #, php-format
 msgid "Users with %s Role"
 msgstr "Usuaris amb el rol %s"
@@ -1999,50 +2419,52 @@ msgstr "Usuaris amb el rol %s"
 msgid "Vertical position"
 msgstr "Posició vertical"
 
-#: includes/class-pn-cookies-manager-forms.php:847
-#: includes/admin/class-pn-cookies-manager-admin.php:112
+#: includes/class-pn-cookies-manager-forms.php:864
+#: includes/admin/class-pn-cookies-manager-admin.php:117
 msgid "View"
-msgstr "Vista"
+msgstr "Veure"
 
-#: includes/class-pn-cookies-manager-scanner.php:421
+#: includes/class-pn-cookies-manager-scanner.php:426
 msgid "Vimeo video player cookie used for analytics."
-msgstr "Galeta del reproductor de vídeo Vimeo utilitzada per a anàlisis."
+msgstr "Cookie del reproductor de vídeo de Vimeo utilitzada per a anàlisi."
 
 #: templates/pn-cookies-manager-banner.php:52
 #: includes/class-pn-cookies-manager-settings.php:609
-#: includes/admin/class-pn-cookies-manager-admin.php:76
+#: includes/admin/class-pn-cookies-manager-admin.php:81
 msgid "We use cookies"
-msgstr "Fem servir galetes"
+msgstr "Utilitzem cookies"
 
 #: templates/pn-cookies-manager-banner.php:55
 #: includes/class-pn-cookies-manager-settings.php:619
-#: includes/admin/class-pn-cookies-manager-admin.php:77
+#: includes/admin/class-pn-cookies-manager-admin.php:82
 msgid ""
 "We use cookies to improve your experience. By continuing to browse, you "
 "accept our use of cookies."
 msgstr ""
-"Fem servir cookies per millorar la teva experiència. Si continues navegant, "
-"acceptes el nostre ús de cookies."
+"Utilitzem galetes per millorar la teva experiència. Si continues navegant, "
+"acceptes el nostre ús de galetes."
+
+#: includes/class-pn-cookies-manager-tutorial.php:86
+msgid "Welcome to PN Cookies Manager"
+msgstr "Benvingut al gestor de galetes de PN"
 
 #: includes/class-pn-cookies-manager-settings.php:78
 msgid "WooCommerce cookie that helps manage the shopping cart contents."
 msgstr ""
-"Cookie de WooCommerce que ajuda a gestionar el contingut del carretó de la "
-"compra."
+"Cookie de WooCommerce que ajuda a administrar el contingut del carret de "
+"compres."
 
 #: includes/class-pn-cookies-manager-settings.php:84
 msgid "WooCommerce cookie that tracks whether there are items in the cart."
-msgstr ""
-"Galeta de WooCommerce que rastreja si hi ha articles a la cistella de la "
-"compra."
+msgstr "Cookie de WooCommerce que rastreja si hi ha articles a la cistella."
 
 #: includes/class-pn-cookies-manager-settings.php:40
 #: includes/class-pn-cookies-manager-scanner.php:156
 msgid ""
 "WordPress authentication cookie used to securely identify a logged-in user."
 msgstr ""
-"Galeta d'autenticació de WordPress que s'utilitza per identificar de manera "
-"segura un usuari que ha iniciat la sessió."
+"Cookie d'autenticació de WordPress utilitzada per identificar de manera "
+"segura un usuari que ha iniciat sessió."
 
 #: includes/class-pn-cookies-manager-settings.php:317
 msgid "wp-login.php"
@@ -2050,7 +2472,7 @@ msgstr "wp-login.php"
 
 #: includes/class-pn-cookies-manager-settings.php:319
 msgid "wp-lostpassword"
-msgstr "wp-lostpassword"
+msgstr "wp-contrasenya perduda"
 
 #: includes/class-pn-cookies-manager-settings.php:318
 msgid "wp-register.php"
@@ -2060,43 +2482,68 @@ msgstr "wp-register.php"
 msgid ""
 "WPML plugin cookie that stores the current language selected by the user."
 msgstr ""
-"Galeta del complement WPML que emmagatzema l'idioma actual seleccionat per "
+"Cookie del complement WPML que emmagatzema l'idioma actual seleccionat per "
 "l'usuari."
 
-#: includes/class-pn-cookies-manager-forms.php:1043
+#: includes/class-pn-cookies-manager-forms.php:1092
 msgid "Yes"
 msgstr "Sí"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:110
+#: includes/admin/class-pn-cookies-manager-admin.php:115
 msgid ""
 "You are about to scan %d pages. This may take several minutes and could "
 "timeout on some servers. We recommend scanning 20 pages or less at a time. "
 "Continue?"
 msgstr ""
-"Esteu a punt d'escanejar %d pàgines. Això pot trigar uns minuts i es pot "
-"exhaurir el temps d'espera en alguns servidors. Us recomanem escanejar 20 "
-"pàgines o menys alhora. Voleu continuar?"
+"Estàs a punt d'escanejar %d pàgines. Això pot trigar uns quants minuts i es "
+"podria esgotar el temps d'espera en alguns servidors. Recomanem escanejar 20"
+" pàgines o menys alhora. Continuar?"
 
-#: includes/class-pn-cookies-manager-ajax.php:563
+#: includes/class-pn-cookies-manager-ajax.php:573
 msgid "You do not have permission to import cookies."
-msgstr "No teniu permís per importar galetes."
+msgstr "No tens permís per importar galetes."
 
 #: includes/class-pn-cookies-manager-ajax.php:105
-#: includes/class-pn-cookies-manager-forms.php:733
+#: includes/class-pn-cookies-manager-forms.php:750
 msgid "You do not have permission to manage user roles."
-msgstr "No teniu permís per gestionar rols d'usuari."
+msgstr "No tens permís per administrar els rols d'usuari."
 
-#: includes/class-pn-cookies-manager-ajax.php:272
+#: includes/class-pn-cookies-manager-ajax.php:282
 msgid "You do not have permission to save scans."
-msgstr "No teniu permís per desar escanejos."
+msgstr "No tens permís per desar escanejats."
 
-#: includes/class-pn-cookies-manager-ajax.php:241
-#: includes/class-pn-cookies-manager-ajax.php:313
+#: includes/class-pn-cookies-manager-ajax.php:251
+#: includes/class-pn-cookies-manager-ajax.php:323
 msgid "You do not have permission to scan cookies."
-msgstr "No teniu permís per escanejar galetes."
+msgstr "No tens permís per escanejar les galetes."
 
-#: includes/class-pn-cookies-manager-scanner.php:409
+#: includes/class-pn-cookies-manager-tutorial.php:224
+msgid ""
+"You now know the basics of PN Cookies Manager. Your website is ready to "
+"comply with cookie consent regulations."
+msgstr ""
+"Ara ja coneixes els aspectes bàsics del PN Cookies Manager. El vostre lloc "
+"web està llest per complir amb la normativa sobre el consentiment de "
+"cookies."
+
+#: includes/class-pn-cookies-manager-tutorial.php:221
+msgid "You're All Set!"
+msgstr "Ja està tot llest!"
+
+#: includes/class-pn-cookies-manager-scanner.php:414
 msgid "YouTube video player cookie used to track video preferences."
 msgstr ""
-"Galeta del reproductor de vídeo de YouTube que s'utilitza per fer un "
-"seguiment de les preferències de vídeo."
+"Cookie del reproductor de vídeo de YouTube utilitzada per rastrejar les "
+"preferències de vídeo."
+
+msgid "Customers Manager"
+msgstr "Gestor de clients"
+
+msgid "Tasks Manager"
+msgstr "Gestor de tasques"
+
+msgid "Learning Manager"
+msgstr "Gestor de formació"
+
+msgid "Cookies Manager Settings"
+msgstr "Configuració del gestor de galetes"

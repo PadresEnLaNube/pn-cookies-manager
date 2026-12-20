@@ -60,6 +60,15 @@ $timestamp = wp_next_scheduled( 'pncm_daily_purge' );
 if ( $timestamp ) {
 	wp_unschedule_event( $timestamp, 'pncm_daily_purge' );
 }
+if ( function_exists( 'wp_unschedule_hook' ) ) {
+	wp_unschedule_hook( 'pncm_weekly_cookie_scan' );
+} else {
+	$timestamp = wp_next_scheduled( 'pncm_weekly_cookie_scan' );
+	while ( $timestamp ) {
+		wp_unschedule_event( $timestamp, 'pncm_weekly_cookie_scan' );
+		$timestamp = wp_next_scheduled( 'pncm_weekly_cookie_scan' );
+	}
+}
 
 // Remove custom role
 remove_role( 'pn_cookies_manager_role_manager' );

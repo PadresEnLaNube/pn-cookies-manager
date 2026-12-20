@@ -10,34 +10,19 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Shortcodes {
 	/**
 	 * Manage the shortcodes in the platform.
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_test($atts) {
-    $a = extract(shortcode_atts([
-      'user_id' => 0,
-      'post_id' => 0,
-    ], $atts));
-
-    ob_start();
-    ?>
-      <div class="pn-cookies-manager-shortcode-example">
-      	Shortcode example
-      	<p>User id: <?php echo intval($user_id); ?></p>
-      	<p>Post id: <?php echo intval($post_id); ?></p>
-      </div>
-    <?php
-    $pn_cookies_manager_return_string = ob_get_contents(); 
-    ob_end_clean(); 
-    return $pn_cookies_manager_return_string;
-	}
-
   public function pn_cookies_manager_call_to_action($atts) {
     // echo do_shortcode('[pn-cookies-manager-call-to-action pn_cookies_manager_call_to_action_icon="error_outline" pn_cookies_manager_call_to_action_title="' . esc_html(__('Default title', 'pn-cookies-manager')) . '" pn_cookies_manager_call_to_action_content="' . esc_html(__('Default content', 'pn-cookies-manager')) . '" pn_cookies_manager_call_to_action_button_link="#" pn_cookies_manager_call_to_action_button_text="' . esc_html(__('Button text', 'pn-cookies-manager')) . '" pn_cookies_manager_call_to_action_button_class="pn-cookies-manager-class"]');
-    $a = extract(shortcode_atts(array(
+    $pn_cookies_manager_atts = shortcode_atts(array(
       'pn_cookies_manager_call_to_action_class' => '',
       'pn_cookies_manager_call_to_action_icon' => '',
       'pn_cookies_manager_call_to_action_title' => '',
@@ -48,7 +33,17 @@ class PN_COOKIES_MANAGER_Shortcodes {
       'pn_cookies_manager_call_to_action_button_data_key' => '',
       'pn_cookies_manager_call_to_action_button_data_value' => '',
       'pn_cookies_manager_call_to_action_button_blank' => 0,
-    ), $atts));
+    ), $atts);
+    $pn_cookies_manager_call_to_action_class = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_class'];
+    $pn_cookies_manager_call_to_action_icon = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_icon'];
+    $pn_cookies_manager_call_to_action_title = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_title'];
+    $pn_cookies_manager_call_to_action_content = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_content'];
+    $pn_cookies_manager_call_to_action_button_link = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_link'];
+    $pn_cookies_manager_call_to_action_button_text = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_text'];
+    $pn_cookies_manager_call_to_action_button_class = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_class'];
+    $pn_cookies_manager_call_to_action_button_data_key = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_data_key'];
+    $pn_cookies_manager_call_to_action_button_data_value = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_data_value'];
+    $pn_cookies_manager_call_to_action_button_blank = $pn_cookies_manager_atts['pn_cookies_manager_call_to_action_button_blank'];
 
     ob_start();
     ?>
@@ -65,7 +60,7 @@ class PN_COOKIES_MANAGER_Shortcodes {
 
         <?php if (!empty($pn_cookies_manager_call_to_action_button_text)): ?>
           <div class="pn-cookies-manager-text-align-center pn-cookies-manager-mt-20">
-            <a class="pn-cookies-manager-btn pn-cookies-manager-btn-transparent pn-cookies-manager-margin-auto <?php echo esc_attr($pn_cookies_manager_call_to_action_button_class); ?>" <?php echo ($pn_cookies_manager_call_to_action_button_blank) ? 'target="_blank"' : ''; ?> href="<?php echo esc_url($pn_cookies_manager_call_to_action_button_link); ?>" <?php echo (!empty($pn_cookies_manager_call_to_action_button_data_key) && !empty($pn_cookies_manager_call_to_action_button_data_value)) ? esc_attr($pn_cookies_manager_call_to_action_button_data_key) . '="' . esc_attr($pn_cookies_manager_call_to_action_button_data_value) . '"' : ''; ?>><?php echo esc_html($pn_cookies_manager_call_to_action_button_text); ?></a>
+            <a class="pn-cookies-manager-btn pn-cookies-manager-btn-transparent pn-cookies-manager-margin-auto <?php echo esc_attr($pn_cookies_manager_call_to_action_button_class); ?>" <?php if ($pn_cookies_manager_call_to_action_button_blank) { echo 'target="_blank" rel="noopener noreferrer"'; } ?> href="<?php echo esc_url($pn_cookies_manager_call_to_action_button_link); ?>" <?php echo (!empty($pn_cookies_manager_call_to_action_button_data_key) && !empty($pn_cookies_manager_call_to_action_button_data_value)) ? esc_attr($pn_cookies_manager_call_to_action_button_data_key) . '="' . esc_attr($pn_cookies_manager_call_to_action_button_data_value) . '"' : ''; ?>><?php echo esc_html($pn_cookies_manager_call_to_action_button_text); ?></a>
           </div>
         <?php endif ?>
       </div>
@@ -84,12 +79,16 @@ class PN_COOKIES_MANAGER_Shortcodes {
    * @since 1.0.35
    */
   public function pn_cookies_manager_cookies_list($atts) {
-    $a = extract(shortcode_atts([
+    $pn_cookies_manager_atts = shortcode_atts([
       'category' => '', // Empty = all categories, or: necessary, functional, analytics, performance, advertising
       'show_title' => 'yes', // Show section titles
       'title' => '', // Custom main title
       'show_empty' => 'no', // Show categories with no cookies
-    ], $atts));
+    ], $atts);
+    $category = $pn_cookies_manager_atts['category'];
+    $show_title = $pn_cookies_manager_atts['show_title'];
+    $title = $pn_cookies_manager_atts['title'];
+    $show_empty = $pn_cookies_manager_atts['show_empty'];
 
     $cookie_categories = [
       'necessary' => [

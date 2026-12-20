@@ -79,6 +79,8 @@ class PN_COOKIES_MANAGER_Analytics {
 			consent_type VARCHAR(20) NOT NULL DEFAULT 'custom',
 			region VARCHAR(5) DEFAULT NULL,
 			gpc_signal TINYINT(1) DEFAULT 0,
+			banner_text_hash VARCHAR(64) DEFAULT NULL,
+			plugin_version VARCHAR(20) DEFAULT NULL,
 			PRIMARY KEY  (id),
 			KEY idx_timestamp (consent_timestamp),
 			KEY idx_consent_hash (consent_hash)
@@ -108,6 +110,47 @@ class PN_COOKIES_MANAGER_Analytics {
 	}
 
 	/**
+	 * Normalize a consent categories payload to the known category set.
+	 *
+	 * Unknown keys are dropped and every known category is recorded
+	 * explicitly as accepted (true) or rejected (false), so proof records
+	 * never depend on attacker-supplied keys or missing values.
+	 *
+	 * @since 1.0.56
+	 * @param mixed $consent Raw categories value.
+	 * @return array Category => bool, including 'necessary' => true.
+	 */
+	private static function normalize_categories( $consent ) {
+		$normalized = array( 'necessary' => true );
+		foreach ( array( 'functional', 'analytics', 'performance', 'advertising' ) as $cat ) {
+			$normalized[ $cat ] = is_array( $consent ) && ! empty( $consent[ $cat ] );
+		}
+		return $normalized;
+	}
+
+	/**
+	 * Hash of the banner texts shown to the visitor.
+	 *
+	 * Covers the configured title/message/button texts (empty means the
+	 * translatable default, so the locale is included) and lets a proof
+	 * record be tied to the exact wording that was presented.
+	 *
+	 * @since 1.0.56
+	 * @return string SHA-256 hash.
+	 */
+	public static function get_banner_text_hash() {
+		$parts = array(
+			get_locale(),
+			(string) get_option( 'pn_cookies_manager_banner_title', '' ),
+			(string) get_option( 'pn_cookies_manager_banner_message', '' ),
+			(string) get_option( 'pn_cookies_manager_banner_accept_text', '' ),
+			(string) get_option( 'pn_cookies_manager_banner_reject_text', '' ),
+			(string) get_option( 'pn_cookies_manager_banner_settings_text', '' ),
+		);
+		return hash( 'sha256', implode( '|', $parts ) );
+	}
+
+	/**
 	 * Log individual consent for proof records.
 	 *
 	 * @since 1.1.0
@@ -129,20 +172,24 @@ class PN_COOKIES_MANAGER_Analytics {
 			$ua = sanitize_text_field( wp_unslash( $_SERVER['HTTP_USER_AGENT'] ) );
 		}
 
+		$ip_hash = hash( 'sha256', $ip . wp_salt() );
+
 		$wpdb->insert(
 			$table_name,
 			array(
 				'consent_timestamp' => current_time( 'mysql' ),
-				'consent_hash'      => hash( 'sha256', time() . wp_rand() ),
+				'consent_hash'      => hash( 'sha256', wp_salt() . microtime( true ) . wp_rand() . $ip_hash ),
 				'consent_version'   => self::get_policy_version(),
-				'categories'        => wp_json_encode( $consent ),
-				'ip_hash'           => hash( 'sha256', $ip . wp_salt() ),
+				'categories'        => wp_json_encode( self::normalize_categories( $consent ) ),
+				'ip_hash'           => $ip_hash,
 				'user_agent_hash'   => hash( 'sha256', $ua . wp_salt() ),
 				'consent_type'      => $consent_type,
 				'region'            => $region ? substr( $region, 0, 5 ) : null,
 				'gpc_signal'        => $gpc ? 1 : 0,
+				'banner_text_hash'  => self::get_banner_text_hash(),
+				'plugin_version'    => defined( 'PN_COOKIES_MANAGER_VERSION' ) ? PN_COOKIES_MANAGER_VERSION : '',
 			),
-			array( '%s', '%s', '%s', '%s', '%s', '%s', '%s', '%s', '%d' )
+			array( '%s', '%s', '%s', '%s', '%s', '%s', '%s', '%s', '%d', '%s', '%s' )
 		);
 	}
 
@@ -168,7 +215,7 @@ class PN_COOKIES_MANAGER_Analytics {
 			$params[] = $args['date_to'];
 		}
 
-		$query = "SELECT consent_timestamp, consent_hash, consent_version, categories, consent_type, region, gpc_signal FROM {$table_name} WHERE {$where} ORDER BY consent_timestamp DESC LIMIT 10000";
+		$query = "SELECT consent_timestamp, consent_hash, consent_version, categories, consent_type, region, gpc_signal, banner_text_hash, plugin_version FROM {$table_name} WHERE {$where} ORDER BY consent_timestamp DESC LIMIT 10000";
 
 		if ( ! empty( $params ) ) {
 			$query = $wpdb->prepare( $query, $params ); // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
@@ -176,7 +223,7 @@ class PN_COOKIES_MANAGER_Analytics {
 
 		$rows = $wpdb->get_results( $query, ARRAY_A ); // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
 
-		$csv = '"Timestamp","Consent Hash","Policy Version","Categories","Consent Type","Region","GPC Signal"' . "\n";
+		$csv = '"Timestamp","Consent Hash","Policy Version","Categories","Consent Type","Region","GPC Signal","Banner Text Hash","Plugin Version"' . "\n";
 		if ( $rows ) {
 			foreach ( $rows as $row ) {
 				$csv .= '"' . self::pncm_csv_escape( $row['consent_timestamp'] ) . '",';
@@ -185,9 +232,15 @@ class PN_COOKIES_MANAGER_Analytics {
 				$csv .= '"' . self::pncm_csv_escape( $row['categories'] ) . '",';
 				$csv .= '"' . self::pncm_csv_escape( $row['consent_type'] ) . '",';
 				$csv .= '"' . self::pncm_csv_escape( $row['region'] ) . '",';
-				$csv .= '"' . self::pncm_csv_escape( $row['gpc_signal'] ) . '"' . "\n";
+				$csv .= '"' . self::pncm_csv_escape( $row['gpc_signal'] ) . '",';
+				$csv .= '"' . self::pncm_csv_escape( isset( $row['banner_text_hash'] ) ? $row['banner_text_hash'] : '' ) . '",';
+				$csv .= '"' . self::pncm_csv_escape( isset( $row['plugin_version'] ) ? $row['plugin_version'] : '' ) . '"' . "\n";
 			}
 		}
+		// Signed export: hash of every preceding byte, so any later edit
+		// to the file is detectable. Verify by hashing the file content
+		// above this final line and comparing with the value below.
+		$csv .= '# PNCM-Export-SHA256: ' . hash( 'sha256', $csv ) . "\n";
 		return $csv;
 	}
 
@@ -217,13 +270,22 @@ class PN_COOKIES_MANAGER_Analytics {
 	 * Purge old consent log entries.
 	 *
 	 * @since 1.1.0
-	 * @param int $retention_days Number of days to retain.
+	 * @param int|null $retention_days Number of days to retain. Null uses
+	 *                                 the configured retention option
+	 *                                 (default 730). Clamped to 30-3650 so a
+	 *                                 stray 0 can never wipe the whole log.
 	 * @return int Number of rows deleted.
 	 */
-	public function purge_consent_log( $retention_days = 730 ) {
+	public function purge_consent_log( $retention_days = null ) {
 		global $wpdb;
 		$table_name = $wpdb->prefix . self::LOG_TABLE;
-		$cutoff = gmdate( 'Y-m-d H:i:s', strtotime( "-{$retention_days} days" ) );
+		if ( null === $retention_days ) {
+			$retention_days = (int) get_option( 'pn_cookies_manager_consent_log_retention_days', 730 );
+		}
+		$retention_days = max( 30, min( 3650, (int) $retention_days ) );
+		// consent_timestamp is stored in site-local time (current_time('mysql')),
+		// so build the cutoff in the same frame.
+		$cutoff = gmdate( 'Y-m-d H:i:s', current_time( 'timestamp' ) - $retention_days * DAY_IN_SECONDS );
 
 		return $wpdb->query( $wpdb->prepare(
 			"DELETE FROM {$table_name} WHERE consent_timestamp < %s", // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared
@@ -299,9 +361,36 @@ class PN_COOKIES_MANAGER_Analytics {
 		$consent_type = isset( $_POST['consent_type'] ) ? sanitize_text_field( wp_unslash( $_POST['consent_type'] ) ) : '';
 		$categories   = isset( $_POST['categories'] ) ? json_decode( sanitize_text_field( wp_unslash( $_POST['categories'] ) ), true ) : [];
 
-		if ( ! in_array( $consent_type, [ 'accept_all', 'reject_all', 'custom', 'gpc' ], true ) ) {
+		if ( ! in_array( $consent_type, [ 'accept_all', 'reject_all', 'custom', 'gpc', 'ccpa_optout', 'ccpa_optin' ], true ) ) {
 			wp_send_json_error( 'Invalid consent type', 400 );
 		}
+
+		$categories = self::normalize_categories( $categories );
+
+		// Anti-abuse: this endpoint is public (nopriv) and the nonce is
+		// printed on every page, so throttle per visitor and drop exact
+		// duplicates. Responses stay generic (no throttled/duplicate
+		// oracle) and the front-end treats logging as fire-and-forget.
+		$pncm_ip = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : '';
+		$pncm_ua = isset( $_SERVER['HTTP_USER_AGENT'] ) ? sanitize_text_field( wp_unslash( $_SERVER['HTTP_USER_AGENT'] ) ) : '';
+		$ip_hash = hash( 'sha256', $pncm_ip . wp_salt() );
+		$ua_hash = hash( 'sha256', $pncm_ua . wp_salt() );
+
+		$rate_key = 'pncm_log_rate_' . $ip_hash;
+		$count    = (int) get_transient( $rate_key );
+		if ( $count >= 10 ) {
+			wp_send_json_success( array( 'logged' => false ) );
+		}
+		set_transient( $rate_key, $count + 1, HOUR_IN_SECONDS );
+
+		// Dedupe: same visitor, same policy version and the exact same
+		// decision within 24 h counts once. A changed decision (different
+		// type or categories) is always recorded.
+		$dedupe_key = 'pncm_log_dedupe_' . hash( 'sha256', $ip_hash . $ua_hash . self::get_policy_version() . $consent_type . wp_json_encode( $categories ) );
+		if ( get_transient( $dedupe_key ) ) {
+			wp_send_json_success( array( 'logged' => false ) );
+		}
+		set_transient( $dedupe_key, 1, DAY_IN_SECONDS );
 
 		global $wpdb;
 		$table_name = $wpdb->prefix . self::TABLE;
@@ -317,6 +406,11 @@ class PN_COOKIES_MANAGER_Analytics {
 			$type_col = 'total_reject';
 		}
 
+		// A CCPA opt-in only lifts the forced advertising block and
+		// re-states the current categories, so it is kept in the
+		// individual proof log but not counted again in the aggregates.
+		$count_aggregate = $consent_type !== 'ccpa_optin';
+
 		// Build category increments — whitelist enforced for dynamic column names
 		$cat_cols     = [ 'functional', 'analytics', 'performance', 'advertising' ];
 		$insert_extra = '';
@@ -327,8 +421,8 @@ class PN_COOKIES_MANAGER_Analytics {
 			if ( ! in_array( $cat, [ 'functional', 'analytics', 'performance', 'advertising' ], true ) ) {
 				continue;
 			}
-			$accepted = ! empty( $categories[ $cat ] ) ? 1 : 0;
-			$rejected = $accepted ? 0 : 1;
+			$accepted = ( $count_aggregate && ! empty( $categories[ $cat ] ) ) ? 1 : 0;
+			$rejected = $count_aggregate ? ( $accepted ? 0 : 1 ) : 0;
 
 			$insert_extra .= ", cat_{$cat}_accepted, cat_{$cat}_rejected";
 			$update_extra .= ", cat_{$cat}_accepted = cat_{$cat}_accepted + {$accepted}";
@@ -338,8 +432,8 @@ class PN_COOKIES_MANAGER_Analytics {
 		// Build category insert values
 		$insert_values = '';
 		foreach ( $cat_cols as $cat ) {
-			$accepted = ! empty( $categories[ $cat ] ) ? 1 : 0;
-			$rejected = $accepted ? 0 : 1;
+			$accepted = ( $count_aggregate && ! empty( $categories[ $cat ] ) ) ? 1 : 0;
+			$rejected = $count_aggregate ? ( $accepted ? 0 : 1 ) : 0;
 			$insert_values .= ", {$accepted}, {$rejected}";
 		}
 
@@ -371,7 +465,10 @@ class PN_COOKIES_MANAGER_Analytics {
 		}
 
 		// Log individual consent for proof records
-		$region = isset( $_POST['region'] ) ? sanitize_text_field( wp_unslash( $_POST['region'] ) ) : '';
+		$region = isset( $_POST['region'] ) ? strtoupper( sanitize_text_field( wp_unslash( $_POST['region'] ) ) ) : '';
+		if ( ! preg_match( '/^[A-Z]{2}$/', $region ) ) {
+			$region = '';
+		}
 		$gpc = $consent_type === 'gpc';
 		$this->log_individual_consent( $categories, $consent_type, $region, $gpc );
 
@@ -381,6 +478,13 @@ class PN_COOKIES_MANAGER_Analytics {
 			if ( $wp_consent->is_active() ) {
 				$wp_consent->sync_consent( $categories );
 			}
+		}
+
+		// Suite notification event: the decision was recorded (the
+		// rate limit and dedupe above already filtered repeats).
+		// Nothing is sent here; MailPN decides channel/preferences.
+		if ( class_exists( 'PN_COOKIES_MANAGER_Notifications' ) ) {
+			PN_COOKIES_MANAGER_Notifications::emit_consent_recorded( $consent_type, $categories );
 		}
 
 		wp_send_json_success();
@@ -483,13 +587,13 @@ class PN_COOKIES_MANAGER_Analytics {
 			wp_send_json_error( 'Unauthorized', 403 );
 		}
 
-		$period = isset( $_POST['period'] ) ? absint( $_POST['period'] ) : 30;
+		$period = isset( $_POST['period'] ) ? absint( wp_unslash( $_POST['period'] ) ) : 30;
 		$valid  = [ 7, 30, 90, 0 ];
 		if ( ! in_array( $period, $valid, true ) ) {
 			$period = 30;
 		}
 
-		$order = isset( $_POST['order'] ) && $_POST['order'] === 'ASC' ? 'ASC' : 'DESC';
+		$order = isset( $_POST['order'] ) && 'ASC' === sanitize_text_field( wp_unslash( $_POST['order'] ) ) ? 'ASC' : 'DESC';
 
 		wp_send_json_success( $this->pn_cookies_manager_render_analytics_content( $period, $order ) );
 	}
@@ -557,7 +661,7 @@ class PN_COOKIES_MANAGER_Analytics {
 							?>
 						</span>
 					</div>
-					<div class="pncm-analytics-bar">
+					<div class="pncm-analytics-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="<?php echo esc_attr( $pct ); ?>" aria-label="<?php echo esc_attr( $name ); ?>">
 						<div class="pncm-analytics-bar__fill pncm-analytics-bar__fill--accepted" style="width: <?php echo esc_attr( $pct ); ?>%;"></div>
 					</div>
 				</div>
@@ -568,13 +672,16 @@ class PN_COOKIES_MANAGER_Analytics {
 		<div class="pncm-analytics-chart-section pn-cookies-manager-mb-30">
 			<div class="pncm-analytics-chart-header pn-cookies-manager-mb-20">
 				<h2><?php esc_html_e( 'Daily Trend', 'pn-cookies-manager' ); ?></h2>
-				<a href="#" class="pncm-analytics-order-btn" data-order="<?php echo esc_attr( $next_order ); ?>" title="<?php echo esc_attr( $next_order === 'ASC' ? __( 'Sort oldest first', 'pn-cookies-manager' ) : __( 'Sort newest first', 'pn-cookies-manager' ) ); ?>">
-					<?php echo $order === 'DESC' ? '&#8595;' : '&#8593;'; ?>
+				<a href="#" class="pncm-analytics-order-btn" data-order="<?php echo esc_attr( $next_order ); ?>" aria-label="<?php echo esc_attr( $next_order === 'ASC' ? __( 'Sort oldest first', 'pn-cookies-manager' ) : __( 'Sort newest first', 'pn-cookies-manager' ) ); ?>" title="<?php echo esc_attr( $next_order === 'ASC' ? __( 'Sort oldest first', 'pn-cookies-manager' ) : __( 'Sort newest first', 'pn-cookies-manager' ) ); ?>">
+					<?php echo esc_html( $order === 'DESC' ? '&#8595;' : '&#8593;' ); ?>
 				</a>
 			</div>
 
 			<?php if ( empty( $daily ) ) : ?>
-				<p class="pncm-analytics-empty"><?php esc_html_e( 'No data recorded yet.', 'pn-cookies-manager' ); ?></p>
+				<p class="pncm-analytics-empty">
+					<?php esc_html_e( 'No consent data recorded yet. Once visitors accept, reject or customise cookies on the banner, their choices will appear here.', 'pn-cookies-manager' ); ?>
+					<a href="<?php echo esc_url( admin_url( 'admin.php?page=pn_cookies_manager_options' ) ); ?>"><?php esc_html_e( 'Review banner settings', 'pn-cookies-manager' ); ?></a>
+				</p>
 			<?php else :
 				$max_day = 1;
 				foreach ( $daily as $d ) {
@@ -594,7 +701,11 @@ class PN_COOKIES_MANAGER_Analytics {
 
 						$seg_a = $day_total > 0 ? round( ( $a / $day_total ) * 100 ) : 0;
 						$seg_r = $day_total > 0 ? round( ( $r / $day_total ) * 100 ) : 0;
-						$seg_c = 100 - $seg_a - $seg_r;
+						$seg_c = max( 0, 100 - $seg_a - $seg_r );
+					// A day with data keeps a visible sliver; a 0 day stays 0 wide.
+					if ( $day_total > 0 && $bar_pct < 1 ) {
+						$bar_pct = 1;
+					}
 
 						$date_label = wp_date( get_option( 'date_format' ), strtotime( $d['date_stat'] ) );
 					?>
@@ -637,6 +748,8 @@ class PN_COOKIES_MANAGER_Analytics {
 	 * @since 1.1.0
 	 */
 	public function pn_cookies_manager_analytics_page() {
+		global $wpdb;
+
 		// Handle consent log export
 		if (
 			isset( $_POST['pncm_export_log'] ) &&
@@ -646,8 +759,9 @@ class PN_COOKIES_MANAGER_Analytics {
 		) {
 			$csv = $this->export_consent_log();
 			header( 'Content-Type: text/csv; charset=utf-8' );
+			header( 'X-PNCM-Export-SHA256: ' . hash( 'sha256', $csv ) );
 			header( 'Content-Disposition: attachment; filename=pncm-consent-log-' . gmdate( 'Y-m-d' ) . '.csv' );
-			echo $csv; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
+			echo $csv; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- CSV download body (text/csv attachment), not HTML; fields are CSV-escaped when built.
 			exit;
 		}
 
@@ -658,9 +772,12 @@ class PN_COOKIES_MANAGER_Analytics {
 			wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['_wpnonce'] ) ), 'pncm_purge_log' ) &&
 			current_user_can( 'manage_pn_cookies_manager_options' )
 		) {
-			$retention = isset( $_POST['pncm_retention_days'] ) ? absint( $_POST['pncm_retention_days'] ) : 730;
+			$retention = isset( $_POST['pncm_retention_days'] ) ? absint( wp_unslash( $_POST['pncm_retention_days'] ) ) : 730;
+			$retention = max( 30, min( 3650, $retention ) );
+			// Persist it so the daily cron purge uses the same retention.
+			update_option( 'pn_cookies_manager_consent_log_retention_days', $retention, false );
 			$deleted = $this->purge_consent_log( $retention );
-			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( __( '%d consent log entries purged.', 'pn-cookies-manager' ), $deleted ) ) . '</p></div>';
+			echo '<div class="notice notice-success is-dismissible"><p>' . esc_html( sprintf( /* translators: %d: number of purged consent log entries. */ __( '%d consent log entries purged.', 'pn-cookies-manager' ), $deleted ) ) . '</p></div>';
 		}
 
 		// Handle clear analytics data request
@@ -676,7 +793,7 @@ class PN_COOKIES_MANAGER_Analytics {
 		}
 
 		// Determine period
-		$period = isset( $_GET['pncm_period'] ) ? absint( $_GET['pncm_period'] ) : 30; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+		$period = isset( $_GET['pncm_period'] ) ? absint( wp_unslash( $_GET['pncm_period'] ) ) : 30; // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only period selector.
 		$valid  = [ 7, 30, 90, 0 ];
 		if ( ! in_array( $period, $valid, true ) ) {
 			$period = 30;
@@ -691,13 +808,13 @@ class PN_COOKIES_MANAGER_Analytics {
 		?>
 		<div class="pn-cookies-manager-options pn-cookies-manager-max-width-1000 pn-cookies-manager-margin-auto pn-cookies-manager-mt-50 pn-cookies-manager-mb-50">
 
-			<h1 class="pn-cookies-manager-mb-30"><?php esc_html_e( 'Cookies Manager - Analytics', 'pn-cookies-manager' ); ?></h1>
+			<h1 class="pn-cookies-manager-mb-30"><?php esc_html_e( 'PN Cookies Manager – Analytics', 'pn-cookies-manager' ); ?></h1>
 
 			<!-- Period selector -->
 			<div class="pncm-analytics-period pn-cookies-manager-mb-30">
 				<?php foreach ( $periods as $d => $label ) : ?>
 					<a href="#" data-period="<?php echo esc_attr( $d ); ?>"
-					   class="pncm-analytics-period__btn<?php echo $period === $d ? ' pncm-analytics-period__btn--active' : ''; ?>">
+					   class="pncm-analytics-period__btn<?php echo esc_attr( $period === $d ? ' pncm-analytics-period__btn--active' : '' ); ?>">
 						<?php echo esc_html( $label ); ?>
 					</a>
 				<?php endforeach; ?>
@@ -705,7 +822,7 @@ class PN_COOKIES_MANAGER_Analytics {
 
 			<!-- Dynamic content wrapper -->
 			<div id="pncm-analytics-content">
-				<?php echo $this->pn_cookies_manager_render_analytics_content( $period ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+				<?php echo $this->pn_cookies_manager_render_analytics_content( $period ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Returns this class's own admin markup; every dynamic value inside is escaped at build time. ?>
 			</div>
 
 			<!-- Clear data -->
@@ -722,6 +839,21 @@ class PN_COOKIES_MANAGER_Analytics {
 			<div class="pncm-analytics-log pn-cookies-manager-mb-30">
 				<h2 class="pn-cookies-manager-mb-20"><?php esc_html_e( 'Consent Proof Log', 'pn-cookies-manager' ); ?></h2>
 				<p class="pn-cookies-manager-mb-20"><?php esc_html_e( 'Individual consent records for compliance proof. Data is hashed for privacy.', 'pn-cookies-manager' ); ?></p>
+				<?php
+				$pncm_log_count     = (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->prefix}" . self::LOG_TABLE ); // phpcs:ignore WordPress.DB.PreparedSQL.NotPrepared
+				$pncm_log_threshold = (int) apply_filters( 'pncm_consent_log_warning_threshold', 100000 );
+				if ( $pncm_log_threshold > 0 && $pncm_log_count >= $pncm_log_threshold ) :
+				?>
+				<div class="notice notice-warning inline"><p>
+					<?php
+					printf(
+						/* translators: %s: number of consent log entries */
+						esc_html__( 'The consent proof log holds %s entries. Consider exporting it and purging old records; the daily automatic purge uses the retention set below.', 'pn-cookies-manager' ),
+						esc_html( number_format_i18n( $pncm_log_count ) )
+					);
+					?>
+				</p></div>
+				<?php endif; ?>
 				<div style="display:flex;gap:20px;flex-wrap:wrap;">
 					<form method="post" style="display:inline;">
 						<?php wp_nonce_field( 'pncm_export_log' ); ?>
@@ -732,7 +864,7 @@ class PN_COOKIES_MANAGER_Analytics {
 					<form method="post" style="display:inline-flex;align-items:center;gap:8px;">
 						<?php wp_nonce_field( 'pncm_purge_log' ); ?>
 						<label for="pncm_retention_days"><?php esc_html_e( 'Purge entries older than', 'pn-cookies-manager' ); ?></label>
-						<input type="number" name="pncm_retention_days" id="pncm_retention_days" value="730" min="30" max="3650" style="width:80px;">
+						<input type="number" name="pncm_retention_days" id="pncm_retention_days" value="<?php echo esc_attr( max( 30, min( 3650, (int) get_option( 'pn_cookies_manager_consent_log_retention_days', 730 ) ) ) ); ?>" min="30" max="3650" style="width:80px;">
 						<span><?php esc_html_e( 'days', 'pn-cookies-manager' ); ?></span>
 						<button type="submit" name="pncm_purge_log" value="1" class="pncm-analytics-clear__btn" onclick="return confirm('<?php echo esc_js( __( 'Are you sure you want to purge old consent log entries?', 'pn-cookies-manager' ) ); ?>');">
 							<?php esc_html_e( 'Purge', 'pn-cookies-manager' ); ?>

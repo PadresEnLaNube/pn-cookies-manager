@@ -608,3 +608,53 @@
 .pncm-iframe-placeholder p{
   margin:0;
 }
+
+/* Utilities used by the banner template. Copied from the main
+   stylesheet so the banner stays identical now that the common
+   bundle only loads on pages with plugin shortcodes/blocks/forms. */
+.pn-cookies-manager-pt-20{
+  padding-top:20px;
+}
+.pn-cookies-manager-text-decoration-none{
+  text-decoration:none;
+}
+
+/* PN mobile/tablet usability pass (360/768/1024) */
+/* Stronger focus ring than the previous light blue (contrast on white). */
+.pn-cookies-manager-banner-btn:focus-visible, .pn-cookies-manager-settings-panel-close:focus-visible,
+.pn-cookies-manager-reopen-btn:focus-visible, .pn-cookies-manager-settings-reset:focus-visible,
+.pn-cookies-manager-category-header:focus-visible {
+  outline: 3px solid #005fcc; outline-offset: 2px;
+}
+@media (max-width: 1024px) {
+  .pn-cookies-manager-banner-btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; touch-action: manipulation; }
+  .pn-cookies-manager-banner { max-height: calc(100dvh - 20px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
+  .pn-cookies-manager-banner--bottom { padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .pn-cookies-manager-banner-message { font-size: 15px; line-height: 1.6; overflow-wrap: anywhere; }
+  .pn-cookies-manager-banner-privacy a { display: inline-flex; align-items: center; min-height: 44px; }
+  .pn-cookies-manager-settings-panel { width: min(520px, 100vw); height: 100dvh; }
+  .pn-cookies-manager-settings-panel-close { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; opacity: 1; }
+  .pn-cookies-manager-category-header { min-height: 56px; gap: 12px; }
+  .pn-cookies-manager-category-toggle::after { content: ""; position: absolute; inset: -10px -4px; }
+  .pn-cookies-manager-category-cookies { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .pn-cookies-manager-cookie-table { min-width: 480px; font-size: 14px; }
+  .pn-cookies-manager-settings-panel-footer { padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .pn-cookies-manager-settings-reset { display: inline-flex; align-items: center; min-height: 44px; }
+  .pncm-iframe-placeholder { color: #444; }
+}
+@media (max-width: 768px) {
+  .pn-cookies-manager-settings-panel-footer .pn-cookies-manager-banner-btn { flex: 1 1 160px; }
+  .pn-cookies-manager-category-desc { font-size: 14px; line-height: 1.55; }
+}
+@media (max-width: 480px) {
+  .pn-cookies-manager-banner-message { font-size: 15px; }
+  .pn-cookies-manager-banner-title { font-size: 18px; line-height: 1.35; }
+  .pn-cookies-manager-settings-panel-footer { flex-direction: column; align-items: stretch; }
+  .pn-cookies-manager-settings-panel-footer .pn-cookies-manager-banner-btn { width: 100%; }
+  .pn-cookies-manager-category-header { padding: 12px; }
+  .pn-cookies-manager-reopen-btn--bottom { bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 360px) {
+  .pn-cookies-manager-banner { padding: 16px; }
+  .pn-cookies-manager-banner-btn { padding: 12px 16px; font-size: 15px; }
+}

@@ -10,11 +10,11 @@
  * @package           PN_COOKIES_MANAGER
  *
  * @wordpress-plugin
- * Plugin Name:       PN Cookies Manager
+ * Plugin Name:       PN Cookies Manager – GDPR Cookie Consent
  * Plugin URI:        https://padresenlanube.com/plugins/pn-cookies-manager/
- * Description:       Comprehensive cookie consent management with automated scanner, smart registry, preventive script blocking, Google Consent Mode v2, GPC support, WP Consent API integration, individual consent proof logging, cookie policy generator, one-click auto-configuration, and GDPR/CCPA compliance.
- * Version:           1.0.55
- * Requires at least: 3.5
+ * Description:       GDPR and CCPA cookie consent for WordPress: automatic cookie scan, customizable banner and consent logs that prove compliance.
+ * Version:           1.0.80
+ * Requires at least: 6.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
  * Author URI:        https://padresenlanube.com/
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('PN_COOKIES_MANAGER_VERSION', '1.0.55');
+define('PN_COOKIES_MANAGER_VERSION', '1.0.80');
 define('PN_COOKIES_MANAGER_DIR', plugin_dir_path(__FILE__));
 define('PN_COOKIES_MANAGER_URL', plugin_dir_url(__FILE__));
 /**
@@ -205,6 +205,10 @@ function pn_cookies_manager_activation_hook()
 	if ( ! wp_next_scheduled( 'pncm_daily_purge' ) ) {
 		wp_schedule_event( time(), 'daily', 'pncm_daily_purge' );
 	}
+
+	// Schedule the weekly cookie scan (first run in about an hour)
+	require_once plugin_dir_path(__FILE__) . 'includes/class-pn-cookies-manager-scheduled-scan.php';
+	PN_COOKIES_MANAGER_Scheduled_Scan::activate();
 }
 
 // Register activation hook
@@ -223,6 +227,10 @@ function pn_cookies_manager_deactivation_cleanup()
 	if ( $timestamp ) {
 		wp_unschedule_event( $timestamp, 'pncm_daily_purge' );
 	}
+
+	// Unschedule the weekly cookie scan
+	require_once plugin_dir_path(__FILE__) . 'includes/class-pn-cookies-manager-scheduled-scan.php';
+	PN_COOKIES_MANAGER_Scheduled_Scan::deactivate();
 }
 register_deactivation_hook(__FILE__, 'pn_cookies_manager_deactivation_cleanup');
 
@@ -238,6 +246,28 @@ function pncm_execute_daily_purge() {
 	}
 }
 add_action( 'pncm_daily_purge', 'pncm_execute_daily_purge' );
+
+/**
+ * Upgrade routine for existing installs.
+ *
+ * Activation hooks do not run on plugin update, so make sure the daily
+ * consent-log purge stays scheduled and the consent log table schema is
+ * current (dbDelta adds any missing columns) after an update.
+ *
+ * @since 1.0.56
+ */
+function pncm_maybe_upgrade() {
+	if ( ! wp_next_scheduled( 'pncm_daily_purge' ) ) {
+		wp_schedule_event( time() + HOUR_IN_SECONDS, 'daily', 'pncm_daily_purge' );
+	}
+
+	if ( get_option( 'pn_cookies_manager_db_version' ) !== PN_COOKIES_MANAGER_VERSION ) {
+		require_once plugin_dir_path( __FILE__ ) . 'includes/class-pn-cookies-manager-analytics.php';
+		PN_COOKIES_MANAGER_Analytics::pn_cookies_manager_create_consent_log_table();
+		update_option( 'pn_cookies_manager_db_version', PN_COOKIES_MANAGER_VERSION );
+	}
+}
+add_action( 'init', 'pncm_maybe_upgrade' );
 
 /**
  * The core plugin class that is used to define internationalization, admin-specific hooks, and public-facing site hooks.
@@ -258,4 +288,16 @@ function pn_cookies_manager_run()
 }
 
 // Initialize the plugin on init hook instead of plugins_loaded
+// Register the AI layer at plugin load: this plugin boots on init 0,
+// after wp_abilities_api_init has already fired, so hooking the
+// Abilities API from the constructor would miss it entirely.
+require_once plugin_dir_path(__FILE__) . 'includes/class-pn-cookies-manager-ai.php';
+PN_COOKIES_MANAGER_AI::register();
+
+// Suite notification events (pn_notification_catalog /
+// pn_notification_event): consent_recorded and scan_alert.
+// Nothing is sent here; MailPN decides channel and preferences.
+require_once plugin_dir_path(__FILE__) . 'includes/class-pn-cookies-manager-notifications.php';
+PN_COOKIES_MANAGER_Notifications::register();
+
 add_action('init', 'pn_cookies_manager_run', 0);

@@ -10,6 +10,10 @@
  * @subpackage pn-cookies-manager/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Tutorial
 {
   /**
@@ -19,7 +23,13 @@ class PN_COOKIES_MANAGER_Tutorial
    */
   public static function should_display()
   {
-    return !get_option('pn_cookies_manager_tutorial_completed', false);
+    // Migrate legacy installs: if the old completion flag exists but the new
+    // setting has never been saved, initialise it so the tutorial stays off.
+    if (get_option('pn_cookies_manager_tutorial_completed', false) && get_option('pn_cookies_manager_show_tutorial', null) === null) {
+      update_option('pn_cookies_manager_show_tutorial', '');
+    }
+
+    return get_option('pn_cookies_manager_show_tutorial', 'on') === 'on';
   }
 
   /**
@@ -94,7 +104,8 @@ class PN_COOKIES_MANAGER_Tutorial
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Customizable cookie consent banner', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Cookie categorization and management', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('GDPR and privacy regulation compliance', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('User preference tracking and consent logs', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('One-click auto-configuration with recommended defaults', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Cookie policy page generator', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
       <div class="pn-cookies-manager-tutorial-footer">
@@ -124,7 +135,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <p><?php esc_html_e('Configure the appearance and behavior of your cookie consent banner to match your website design.', 'pn-cookies-manager'); ?></p>
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">palette</i> <?php esc_html_e('Customize colors, fonts and styles', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">position</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">space_dashboard</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">text_fields</i> <?php esc_html_e('Edit consent messages and button labels', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
@@ -161,7 +172,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">shield</i> <?php esc_html_e('Essential cookies (always active)', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Analytics and performance cookies', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">ads</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">campaign</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">settings</i> <?php esc_html_e('Functional and preference cookies', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
@@ -224,7 +235,8 @@ class PN_COOKIES_MANAGER_Tutorial
         <p><?php esc_html_e('You now know the basics of PN Cookies Manager. Your website is ready to comply with cookie consent regulations.', 'pn-cookies-manager'); ?></p>
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">visibility</i> <?php esc_html_e('Preview your cookie banner on the frontend', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">tune</i> <?php esc_html_e('Fine-tune settings as needed', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">bolt</i> <?php esc_html_e('Use Auto-Configure to apply recommended defaults instantly', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">description</i> <?php esc_html_e('Generate a cookie policy page from the Cookie Policy menu', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">assessment</i> <?php esc_html_e('Monitor consent rates and user preferences', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
@@ -262,7 +274,7 @@ class PN_COOKIES_MANAGER_Tutorial
     ?>
     <div class="pn-cookies-manager-tutorial-progress">
       <span class="pn-cookies-manager-tutorial-progress-text">
-        <?php echo esc_html(sprintf(__('Step %d of %d', 'pn-cookies-manager'), $current, $total)); ?>
+        <?php echo esc_html(sprintf(/* translators: 1: current step, 2: total steps. */ __('Step %1$d of %2$d', 'pn-cookies-manager'), $current, $total)); ?>
       </span>
       <div class="pn-cookies-manager-tutorial-progress-bar">
         <div class="pn-cookies-manager-tutorial-progress-fill" style="width: <?php echo esc_attr($percentage); ?>%;"></div>

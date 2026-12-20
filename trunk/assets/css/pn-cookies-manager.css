@@ -831,6 +831,10 @@ input:checked + .pn-cookies-manager-slider:before{
   color:var(--pn-cookies-manager-color-main);
   border:1px solid var(--pn-cookies-manager-color-main);
 }
+.pn-cookies-manager-btn-transparent:hover,.pn-cookies-manager-btn-transparent:focus-visible{
+  background-color:var(--pn-cookies-manager-color-main);
+  color:#fff;
+}
 .pn-cookies-manager-cursor-pointer{
   cursor:pointer!important;
 }
@@ -1552,7 +1556,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     border:0!important;
   }
   .pn-cookies-manager-input-range:focus{
-    outline:none;
+    outline:2px solid currentColor;outline-offset:2px;
   }
   .pn-cookies-manager-input-range::-webkit-slider-runnable-track{
     width:100%;
@@ -2114,7 +2118,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .pn-cookies-manager-no-file {
-    color: #999;
+    color: #767676;
     font-style: italic;
   }
 
@@ -2187,7 +2191,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .pn-cookies-manager-text-value.pn-cookies-manager-empty-value {
-      color: #999;
+      color: #767676;
       font-style: italic;
   }
 
@@ -2200,7 +2204,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .pn-cookies-manager-select-empty {
-    color: #999;
+    color: #767676;
     font-style: italic;
   }
 
@@ -2238,7 +2242,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .pn-cookies-manager-no-image {
-    color: #999;
+    color: #767676;
     font-style: italic;
   }
 
@@ -2305,7 +2309,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 
   .pn-cookies-manager-cpt-search-input::placeholder {
-    color: #999;
+    color: #767676;
     font-style: italic;
   }
 
@@ -2437,7 +2441,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     color:#666;
   }
   .pn-cookies-manager-preset-item-added{
-    color:#999;
+    color:#767676;
     font-style:italic;
     margin-left:2px;
   }
@@ -2558,7 +2562,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
 .pn-cookies-manager-no-cookies {
   margin: 15px 0 0 0;
-  color: #999;
+  color: #767676;
   font-style: italic;
   font-size: 14px;
 }
@@ -2638,3 +2642,41 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
   }
 }
 /* END COOKIES LIST SHORTCODE */
+
+/* PN mobile/tablet usability pass (360/768/1024) */
+/* Visible keyboard focus (scoped to this plugin's controls). */
+.pn-cookies-manager-btn:focus-visible, .pn-cookies-manager-btn-mini:focus-visible,
+.pn-cookies-manager-tabs a:focus-visible, .pn-cookies-manager-tabs button:focus-visible,
+.pn-cookies-manager-navigation a:focus-visible, .pn-cookies-manager-input:focus-visible,
+.pn-cookies-manager-cpt-search-input:focus-visible {
+  outline: 3px solid #005fcc; outline-offset: 2px;
+}
+@media (max-width: 1024px) {
+  .pn-cookies-manager-btn, .pn-cookies-manager-btn-mini, .pn-cookies-manager-tabs a, .pn-cookies-manager-tabs button,
+  .pn-cookies-manager-navigation a {
+    min-height: 44px; display: inline-flex; align-items: center;
+    justify-content: center; box-sizing: border-box; touch-action: manipulation;
+  }
+  .pn-cookies-manager-input, .pn-cookies-manager-cpt-search-input, .pn-cookies-manager-tags-input {
+    min-height: 44px; font-size: 16px; max-width: 100%; box-sizing: border-box;
+  }
+  .pn-cookies-manager-tabs, .pn-cookies-manager-navigation {
+    display: flex; flex-wrap: nowrap; overflow-x: auto; overflow-y: hidden;
+    -webkit-overflow-scrolling: touch; scrollbar-width: thin; max-width: 100%;
+  }
+  .pn-cookies-manager-tabs > *, .pn-cookies-manager-navigation > * { flex: 0 0 auto; }
+}
+@media (max-width: 768px) {
+  .pn-cookies-manager-btn { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pn-cookies-manager-btn, .pn-cookies-manager-tabs a, .pn-cookies-manager-navigation a { transition: none !important; animation: none !important; }
+}
+
+@media (max-width: 1024px) {
+  .pn-cookies-manager-cookies-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+}
+@media (max-width: 768px) {
+  .pn-cookies-manager-input-wrapper { max-width: 100%; box-sizing: border-box; }
+  .pn-cookies-manager-input-star { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+}

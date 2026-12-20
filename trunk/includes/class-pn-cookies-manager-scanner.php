@@ -198,7 +198,7 @@ class PN_COOKIES_MANAGER_Scanner {
       $scanned++;
 
       // Allow script to continue running
-      @set_time_limit(30);
+      @set_time_limit(30); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_set_time_limit -- Best effort for long scans on shared hosting.
 
       $page_cookies = $this->scan_single_url($url);
 
@@ -223,34 +223,279 @@ class PN_COOKIES_MANAGER_Scanner {
   }
 
   /**
+   * Scan multiple URLs and also collect pre-consent signals per page:
+   * names of cookies set by the response itself (Set-Cookie headers,
+   * names only - values are discarded immediately) and third-party
+   * script/iframe hosts present in the HTML, distinguishing live tags
+   * from ones neutralised by the script blocker (type="text/plain"
+   * scripts / data-src iframes). The fetch is anonymous (no consent
+   * cookie is sent), so anything live here loads before consent.
+   *
+   * Used by the scheduled weekly scan; scan_urls() behaviour is
+   * unchanged for the manual scanner.
+   *
+   * @since 1.0.59
+   * @param array $urls URLs to scan (same-host, validated per hop).
+   * @return array {cookies, errors, urls_scanned, pages[]}
+   */
+  public function scan_urls_detailed($urls) {
+    $results = [
+      'cookies' => [],
+      'errors' => [],
+      'urls_scanned' => 0,
+      'pages' => [],
+    ];
+
+    foreach ($urls as $url) {
+      $url = trim($url);
+      if (empty($url)) {
+        continue;
+      }
+      @set_time_limit(30);
+
+      $page = $this->fetch_validated_page($url);
+      if (is_wp_error($page)) {
+        $results['errors'][] = [
+          'url' => $url,
+          'message' => $page->get_error_message(),
+        ];
+        continue;
+      }
+
+      $results['urls_scanned']++;
+      // Oversized bodies are not analysed (same limit as scan_urls()).
+      $body = strlen($page['body']) > 2097152 ? '' : $page['body'];
+      if ('' !== $body) {
+        $results['cookies'] = array_merge(
+          $results['cookies'],
+          $this->detect_cookies_in_body($body, $page['final_url'])
+        );
+      }
+      $results['pages'][] = [
+        'url' => $page['final_url'],
+        'set_cookie_names' => $page['set_cookie_names'],
+        'third_party' => '' !== $body ? $this->extract_third_party_tags($body) : [],
+      ];
+    }
+
+    $results['cookies'] = $this->remove_duplicate_cookies($results['cookies']);
+    return $results;
+  }
+
+  /**
    * Scan a single URL for cookies
    *
    * @param string $url URL to scan
    * @return array|WP_Error Array of cookies found or WP_Error on failure
    */
   private function scan_single_url($url) {
-    // Validate URL before making the request
-    $validation = $this->validate_scan_url($url);
-    if (is_wp_error($validation)) {
-      return $validation;
+    $page = $this->fetch_validated_page($url);
+    if (is_wp_error($page)) {
+      return $page;
     }
-
-    $response = wp_remote_get($url, [
-      'timeout' => 15, // Reduced from 30 to 15 seconds
-      'sslverify' => true,
-      'redirection' => 0, // Do not follow redirects
-    ]);
-
-    if (is_wp_error($response)) {
-      return $response;
-    }
-
-    $body = wp_remote_retrieve_body($response);
 
     // Skip if body is too large (> 2MB)
-    if (strlen($body) > 2097152) {
+    if (strlen($page['body']) > 2097152) {
       return [];
     }
+
+    return $this->detect_cookies_in_body($page['body'], $page['final_url']);
+  }
+
+  /**
+   * Fetch one same-host page with the scanner anti-SSRF rules.
+   *
+   * Follows redirects manually (max 3 hops) and revalidates every hop,
+   * so a redirect can never bounce the scanner to an external host or
+   * a private/reserved address (SSRF / DNS-rebinding hardening). The
+   * whole chain shares one total timeout budget. No cookies are sent,
+   * so the response is what a first-time visitor without consent gets.
+   *
+   * @since 1.0.59
+   * @param string $url URL to fetch.
+   * @return array|WP_Error {body, final_url, set_cookie_names} or error.
+   */
+  private function fetch_validated_page($url) {
+    $deadline = time() + 20;
+    $response = null;
+
+    for ($hop = 0; $hop <= 3; $hop++) {
+      $validation = $this->validate_scan_url($url);
+      if (is_wp_error($validation)) {
+        return $validation;
+      }
+
+      $remaining = $deadline - time();
+      if ($remaining < 1) {
+        return new WP_Error('scan_timeout', __('The scan timed out.', 'pn-cookies-manager'));
+      }
+
+      $response = wp_remote_get($url, [
+        'timeout' => min(10, $remaining),
+        'sslverify' => true,
+        'redirection' => 0, // Redirects are handled (and revalidated) above
+        'limit_response_size' => 2097153, // 2 MB + 1 byte to detect overflow
+      ]);
+
+      if (is_wp_error($response)) {
+        return $response;
+      }
+
+      $status = (int) wp_remote_retrieve_response_code($response);
+      if (!in_array($status, [301, 302, 303, 307, 308], true)) {
+        break;
+      }
+
+      $location = wp_remote_retrieve_header($response, 'location');
+      if (empty($location)) {
+        break;
+      }
+      if ($hop === 3) {
+        return new WP_Error('too_many_redirects', __('The URL redirected too many times.', 'pn-cookies-manager'));
+      }
+      $url = WP_Http::make_absolute_url($location, $url);
+    }
+
+    return [
+      'body' => wp_remote_retrieve_body($response),
+      'final_url' => $url,
+      'set_cookie_names' => $this->extract_set_cookie_names($response),
+    ];
+  }
+
+  /**
+   * Names (never values) of cookies set by a response.
+   *
+   * @since 1.0.59
+   * @param array $response wp_remote_get() response.
+   * @return string[] Cookie names, deduplicated, capped at 50.
+   */
+  private function extract_set_cookie_names($response) {
+    $headers = wp_remote_retrieve_headers($response);
+    $raw = null;
+    if (is_array($headers)) {
+      foreach ($headers as $key => $value) {
+        if ('set-cookie' === strtolower((string) $key)) {
+          $raw = $value;
+          break;
+        }
+      }
+    } elseif ($headers instanceof ArrayAccess) {
+      $raw = isset($headers['set-cookie']) ? $headers['set-cookie'] : null;
+    }
+    if (empty($raw)) {
+      return [];
+    }
+    if (!is_array($raw)) {
+      $raw = [$raw];
+    }
+
+    $names = [];
+    foreach ($raw as $header) {
+      if (!is_string($header)) {
+        continue;
+      }
+      // Only the name before the first '=' is kept; the value and the
+      // attributes are discarded here and never stored or reported.
+      $pair = explode(';', $header, 2);
+      $eq = strpos($pair[0], '=');
+      $name = trim(false === $eq ? $pair[0] : substr($pair[0], 0, $eq));
+      if ('' !== $name && preg_match('/^[!#$%&\'*+\-.^_`|~0-9A-Za-z]+$/', $name)) {
+        $names[strtolower($name)] = $name;
+      }
+      if (count($names) >= 50) {
+        break;
+      }
+    }
+    return array_values($names);
+  }
+
+  /**
+   * Third-party script/iframe hosts present in a page, live or blocked.
+   *
+   * A tag counts as blocked when the script blocker (or an equivalent
+   * consent tool) has neutralised it: type="text/plain" scripts and
+   * iframes without a live src (data-src only). Everything else with an
+   * external src loads before consent on this anonymous fetch.
+   *
+   * @since 1.0.59
+   * @param string $html Page HTML.
+   * @return array[] {host, kind: script|iframe, blocked: bool, category}
+   */
+  private function extract_third_party_tags($html) {
+    $site_host = strtolower((string) wp_parse_url(site_url(), PHP_URL_HOST));
+    $found = [];
+
+    $collect = function ($attrs, $kind) use (&$found, $site_host) {
+      $src = null;
+      $blocked = false;
+      $category = '';
+      if (preg_match('/\bdata-consent-category\s*=\s*["\']([^"\']*)["\']/i', $attrs, $m)) {
+        $category = strtolower(trim($m[1]));
+      }
+      if ('script' === $kind && preg_match('/\btype\s*=\s*["\']text\/plain["\']/i', $attrs)) {
+        $blocked = true;
+      }
+      // (?<![-\w]) so data-src (blocked iframe) is not read as a live src.
+      if (preg_match('/(?<![-\w])src\s*=\s*["\']([^"\']+)["\']/i', $attrs, $m)) {
+        $src = trim(html_entity_decode($m[1], ENT_QUOTES, 'UTF-8'));
+        if ('iframe' === $kind && ('' === $src || 'about:blank' === strtolower($src))) {
+          $src = null;
+          $blocked = true;
+        }
+      }
+      if (null === $src && preg_match('/\bdata-src\s*=\s*["\']([^"\']+)["\']/i', $attrs, $m)) {
+        $src = trim(html_entity_decode($m[1], ENT_QUOTES, 'UTF-8'));
+        $blocked = true;
+      }
+      if (empty($src)) {
+        return;
+      }
+      if (0 === strpos($src, '//')) {
+        $src = 'https:' . $src;
+      }
+      $host = wp_parse_url($src, PHP_URL_HOST);
+      if (empty($host)) {
+        return; // Relative URL: same host.
+      }
+      $host = strtolower($host);
+      if ($host === $site_host || substr($host, -strlen('.' . $site_host)) === '.' . $site_host) {
+        return; // Own host or subdomain: first party.
+      }
+      $key = $kind . '|' . $host . '|' . ($blocked ? '1' : '0');
+      if (!isset($found[$key]) && count($found) < 100) {
+        $found[$key] = [
+          'host' => $host,
+          'kind' => $kind,
+          'blocked' => $blocked,
+          'category' => $category,
+        ];
+      }
+    };
+
+    if (preg_match_all('/<script\b([^>]*)>/i', $html, $matches)) {
+      foreach ($matches[1] as $attrs) {
+        $collect($attrs, 'script');
+      }
+    }
+    if (preg_match_all('/<iframe\b([^>]*)>/i', $html, $matches)) {
+      foreach ($matches[1] as $attrs) {
+        $collect($attrs, 'iframe');
+      }
+    }
+
+    return array_values($found);
+  }
+
+  /**
+   * Detect cookies in an already fetched page body.
+   *
+   * @since 1.0.59
+   * @param string $body Page HTML.
+   * @param string $url Final URL the body came from.
+   * @return array Cookies found.
+   */
+  private function detect_cookies_in_body($body, $url) {
     $cookies = [];
 
     // Scan for cookie patterns in JavaScript code
@@ -289,7 +534,7 @@ class PN_COOKIES_MANAGER_Scanner {
     $cookie_info = [
       'name' => $cookie_name,
       'provider' => __('Unknown', 'pn-cookies-manager'),
-      'domain' => parse_url($source_url, PHP_URL_HOST),
+      'domain' => wp_parse_url($source_url, PHP_URL_HOST),
       'duration' => __('Unknown', 'pn-cookies-manager'),
       'category' => __('Uncategorized', 'pn-cookies-manager'),
       'purpose' => __('Purpose not identified', 'pn-cookies-manager'),
@@ -401,7 +646,7 @@ class PN_COOKIES_MANAGER_Scanner {
 
     if (!empty($matches[1])) {
       foreach ($matches[1] as $iframe_src) {
-        $domain = parse_url($iframe_src, PHP_URL_HOST);
+        $domain = (string) wp_parse_url($iframe_src, PHP_URL_HOST);
 
         // YouTube
         if (strpos($domain, 'youtube.com') !== false || strpos($domain, 'youtu.be') !== false) {
@@ -526,11 +771,16 @@ class PN_COOKIES_MANAGER_Scanner {
     );
 
     if ($inserted !== false) {
+      // Invalidate the cached pn/cookie-scan-report ability response.
+      delete_transient('pncm_ai_cookie_scan_report_0');
+      delete_transient('pncm_ai_cookie_scan_report_1');
       return $wpdb->insert_id;
     }
 
     // Log error for debugging
-    error_log('PN Cookies Manager - Failed to save scan: ' . $wpdb->last_error);
+    if (defined('WP_DEBUG') && WP_DEBUG) {
+      error_log('PN Cookies Manager - Failed to save scan: ' . $wpdb->last_error); // phpcs:ignore WordPress.PHP.DevelopmentFunctions.error_log_error_log -- Debug-only logging.
+    }
     return false;
   }
 
@@ -560,7 +810,13 @@ class PN_COOKIES_MANAGER_Scanner {
     global $wpdb;
     $table_name = $wpdb->prefix . 'pn_cookies_manager_scans';
 
-    return $wpdb->delete($table_name, ['id' => $scan_id], ['%d']) !== false;
+    $deleted = $wpdb->delete($table_name, ['id' => $scan_id], ['%d']) !== false;
+    if ($deleted) {
+      // Invalidate the cached pn/cookie-scan-report ability response.
+      delete_transient('pncm_ai_cookie_scan_report_0');
+      delete_transient('pncm_ai_cookie_scan_report_1');
+    }
+    return $deleted;
   }
 
   /**
@@ -637,6 +893,25 @@ class PN_COOKIES_MANAGER_Scanner {
 
     if (empty($parsed['host'])) {
       return new WP_Error('invalid_url', __('The URL is not valid or does not contain a host.', 'pn-cookies-manager'));
+    }
+
+    // WordPress core validation (scheme, host form, local/private hosts)
+    // on top of the checks below.
+    if (false === wp_http_validate_url($url)) {
+      return new WP_Error('invalid_url', __('The URL is not valid or does not contain a host.', 'pn-cookies-manager'));
+    }
+
+    if (!in_array(strtolower(isset($parsed['scheme']) ? $parsed['scheme'] : ''), ['http', 'https'], true)) {
+      return new WP_Error('invalid_scheme', __('Only http and https URLs can be scanned.', 'pn-cookies-manager'));
+    }
+
+    // No credentials and no non-standard ports: the scanner must never be
+    // usable to probe other services on the site host.
+    if (!empty($parsed['user']) || !empty($parsed['pass'])) {
+      return new WP_Error('invalid_url', __('The URL is not valid or does not contain a host.', 'pn-cookies-manager'));
+    }
+    if (!empty($parsed['port']) && !in_array((int) $parsed['port'], [80, 443], true)) {
+      return new WP_Error('invalid_port', __('Scanning is restricted to the standard http/https ports.', 'pn-cookies-manager'));
     }
 
     $site_parsed = wp_parse_url(site_url());

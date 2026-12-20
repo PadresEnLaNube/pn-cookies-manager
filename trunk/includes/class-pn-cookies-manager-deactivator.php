@@ -9,6 +9,9 @@
  * @package    PN_COOKIES_MANAGER
  * @subpackage PN_COOKIES_MANAGER/includes
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
 
 /**
  * Fired during plugin deactivation.

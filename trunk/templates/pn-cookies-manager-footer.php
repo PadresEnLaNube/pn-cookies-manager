@@ -17,7 +17,7 @@
   if (!isset($GLOBALS['pn_cookies_manager_data'])) {
     $GLOBALS['pn_cookies_manager_data'] = array(
       'user_id' => get_current_user_id(),
-      'post_id' => is_admin() ? (!empty($GLOBALS['_REQUEST']['post']) ? $GLOBALS['_REQUEST']['post'] : 0) : get_the_ID()
+      'post_id' => is_admin() ? (!empty($GLOBALS['_REQUEST']['post']) ? absint(wp_unslash($GLOBALS['_REQUEST']['post'])) : 0) : get_the_ID()
     );
   }
 

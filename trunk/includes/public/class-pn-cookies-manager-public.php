@@ -35,6 +35,9 @@ class PN_COOKIES_MANAGER_Public {
 	 */
 	private $version;
 
+	/** Singleton used by the late (shortcode/block render) enqueue. */
+	private static $instance = null;
+
 	/**
 	 * Initialize the class and set its properties.
 	 *
@@ -45,6 +48,36 @@ class PN_COOKIES_MANAGER_Public {
 	public function __construct($plugin_name, $version) {
 		$this->plugin_name = $plugin_name;
 		$this->version = $version;
+		self::$instance = $this;
+		if (!is_admin()) {
+			// Registered after the Common class filters, so the common
+			// bundle (Owl etc.) is enqueued before the public script.
+			add_filter('do_shortcode_tag', [__CLASS__, 'pn_cookies_manager_maybe_enqueue_on_shortcode'], 10, 2);
+			add_filter('render_block', [__CLASS__, 'pn_cookies_manager_maybe_enqueue_on_block'], 10, 2);
+		}
+	}
+
+	/**
+	 * Late-enqueue the conditional public script when a plugin
+	 * shortcode/block is rendered somewhere the enqueue-time check
+	 * could not see. The banner assets always load and are not
+	 * affected. Tag/block lists mirror the Common class check.
+	 *
+	 * @since 1.0.66
+	 */
+	public static function pn_cookies_manager_maybe_enqueue_on_shortcode($output, $tag) {
+		$tags = ['pn-cookies-manager-call-to-action', 'pn-cookies-manager-cookies-list', 'pn-cookies-manager-do-not-sell', 'pn-cookies-manager-ccpa-opt-out'];
+		if (!is_admin() && null !== self::$instance && in_array($tag, $tags, true)) {
+			self::$instance->pn_cookies_manager_enqueue_scripts(true);
+		}
+		return $output;
+	}
+
+	public static function pn_cookies_manager_maybe_enqueue_on_block($block_content, $block) {
+		if (!is_admin() && null !== self::$instance && isset($block['blockName']) && is_string($block['blockName']) && 0 === strpos($block['blockName'], 'pn-cookies-manager/')) {
+			self::$instance->pn_cookies_manager_enqueue_scripts(true);
+		}
+		return $block_content;
 	}
 
 	/**
@@ -102,6 +135,14 @@ class PN_COOKIES_MANAGER_Public {
 	 * @since    1.0.0
 	 */
 	public function pn_cookies_manager_enqueue_styles() {
+		// Banner icon font: the banner markup uses Material icons, and
+		// since 1.0.66 the common bundle (which used to provide this
+		// handle on every page) only loads where a plugin
+		// shortcode/block/form is present, so the banner enqueues it
+		// itself. Same handle as the rest of the PN suite: deduplicated.
+		if (!wp_style_is('wph-material-icons-outlined', 'enqueued')) {
+			wp_enqueue_style('wph-material-icons-outlined', PN_COOKIES_MANAGER_URL . 'assets/css/material-icons-outlined.min.css', [], $this->version, 'all');
+		}
 		wp_enqueue_style($this->plugin_name . '-public', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-public.css', [], $this->version, 'all');
 		wp_enqueue_style($this->plugin_name . '-banner', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-banner.css', [], $this->version, 'all');
 
@@ -138,8 +179,16 @@ class PN_COOKIES_MANAGER_Public {
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_enqueue_scripts() {
-		wp_enqueue_script($this->plugin_name . '-public', PN_COOKIES_MANAGER_URL . 'assets/js/public/pn-cookies-manager-public.js', ['jquery'], $this->version, ['in_footer' => true, 'strategy' => 'defer']);
+	public function pn_cookies_manager_enqueue_scripts($force = false) {
+		// The public script (carousel/player) calls Owl Carousel, which
+		// lives in the conditional common bundle, so it only loads
+		// where that bundle does (plugin shortcode/block/form, the
+		// pn_cookies_manager_force_front_assets filter, or late at
+		// render time with $force === true). The banner script below
+		// is self-contained and always loads.
+		if (true === $force || !class_exists('PN_COOKIES_MANAGER_Common') || PN_COOKIES_MANAGER_Common::pn_cookies_manager_front_assets_needed()) {
+			wp_enqueue_script($this->plugin_name . '-public', PN_COOKIES_MANAGER_URL . 'assets/js/public/pn-cookies-manager-public.js', ['jquery'], $this->version, ['in_footer' => true, 'strategy' => 'defer']);
+		}
 
 		wp_enqueue_script($this->plugin_name . '-banner', PN_COOKIES_MANAGER_URL . 'assets/js/public/pn-cookies-manager-banner.js', ['jquery'], $this->version, ['in_footer' => true, 'strategy' => 'defer']);
 
@@ -164,7 +213,16 @@ class PN_COOKIES_MANAGER_Public {
 		}
 
 		$banner_config['gpc_enabled'] = $opts['pn_cookies_manager_gpc_enabled'] ? '1' : '';
-		$banner_config['user_region'] = $this->detect_user_region();
+		$banner_config['user_region'] = self::detect_user_region();
+
+		// Regional privacy extras (off by default): validated parent
+		// cookie domain for cross-subdomain consent and the CCPA/CPRA
+		// opt-out switch. The domain is re-validated server-side on
+		// every request and again in the browser before use.
+		$banner_config['cookie_domain'] = class_exists('PN_COOKIES_MANAGER_Privacy_Extras')
+			? PN_COOKIES_MANAGER_Privacy_Extras::cookie_domain()
+			: '';
+		$banner_config['ccpa_enabled'] = (class_exists('PN_COOKIES_MANAGER_Privacy_Extras') && PN_COOKIES_MANAGER_Privacy_Extras::ccpa_enabled()) ? '1' : '';
 
 		// Block patterns for MutationObserver
 		$block_patterns = array();
@@ -183,6 +241,34 @@ class PN_COOKIES_MANAGER_Public {
 
 		wp_localize_script($this->plugin_name . '-banner', 'pncm_banner_config', $banner_config);
 
+		// Experimental TCF v2.2 stub (off by default, not IAB-certified).
+		// Loaded in the head without defer, like real CMP stubs, so ad
+		// tags that look for window.__tcfapi early can find it; it only
+		// reads the consent cookie and listens for banner changes.
+		if (class_exists('PN_COOKIES_MANAGER_Privacy_Extras') && PN_COOKIES_MANAGER_Privacy_Extras::tcf_enabled()) {
+			wp_enqueue_script($this->plugin_name . '-tcf', PN_COOKIES_MANAGER_URL . 'assets/js/public/pn-cookies-manager-tcf.js', [], $this->version, false);
+			$region = self::detect_user_region();
+			$eu_countries = array(
+				'AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR',
+				'DE', 'GR', 'HU', 'IE', 'IT', 'LV', 'LT', 'LU', 'MT', 'NL',
+				'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE',
+				'IS', 'LI', 'NO', 'GB',
+			);
+			$language = strtolower(substr(get_locale(), 0, 2));
+			wp_localize_script($this->plugin_name . '-tcf', 'pncm_tcf_config', [
+				'cmp_id'        => PN_COOKIES_MANAGER_Privacy_Extras::tcf_cmp_id(),
+				'cmp_version'   => 1,
+				'publisher_cc'  => PN_COOKIES_MANAGER_Privacy_Extras::tcf_publisher_cc(),
+				'language'      => preg_match('/^[a-z]{2}$/', $language) ? $language : 'en',
+				'vendors'       => PN_COOKIES_MANAGER_Privacy_Extras::tcf_vendors(),
+				'gdpr_applies'  => ($region === null || in_array($region, $eu_countries, true)) ? '1' : '',
+				'cookie_name'   => 'pncm_consent',
+				'cookie_expiry' => intval($opts['pn_cookies_manager_cookie_expiry']),
+				'cookie_domain' => $banner_config['cookie_domain'],
+				'gcm_enabled'   => $gcm_enabled ? '1' : '',
+			]);
+		}
+
 		// Google Consent Mode v2 default — non-OB fallback path.
 		// When the output buffer is active it injects earlier (right after <head>),
 		// so we only add the inline script here when OB is not running.
@@ -199,13 +285,22 @@ class PN_COOKIES_MANAGER_Public {
 	 * @since 1.1.0
 	 * @return string|null ISO 2-letter country code or null.
 	 */
-	private function detect_user_region() {
-		$headers = array(
-			'HTTP_CF_IPCOUNTRY',
-			'HTTP_X_COUNTRY',
-			'HTTP_X_VERCEL_IP_COUNTRY',
-			'GEOIP_COUNTRY_CODE',
+	public static function detect_user_region() {
+		// Geolocation headers are trivially spoofable by any visitor who
+		// can reach the origin directly, so only trust the header that
+		// matches the proxy the admin explicitly configured. Without a
+		// trusted proxy the region stays unknown and the configured
+		// geolocation fallback (strict by default) applies.
+		$proxy = get_option( 'pn_cookies_manager_trusted_proxy', '' );
+		$proxy_headers = array(
+			'cloudflare' => array( 'HTTP_CF_IPCOUNTRY' ),
+			'vercel'     => array( 'HTTP_X_VERCEL_IP_COUNTRY' ),
+			'other'      => array( 'HTTP_X_COUNTRY', 'GEOIP_COUNTRY_CODE' ),
 		);
+		if ( ! isset( $proxy_headers[ $proxy ] ) ) {
+			return null;
+		}
+		$headers = $proxy_headers[ $proxy ];
 		foreach ( $headers as $header ) {
 			if ( ! empty( $_SERVER[ $header ] ) ) {
 				$code = strtoupper( sanitize_text_field( wp_unslash( $_SERVER[ $header ] ) ) );
@@ -273,17 +368,29 @@ class PN_COOKIES_MANAGER_Public {
 			}
 		}
 
-		$region = $this->detect_user_region();
+		$region = self::detect_user_region();
 		$default_state = $this->get_regional_default( $region );
+
+		// A persistent CCPA/CPRA opt-out always wins over a stored
+		// advertising consent in the Google signals, even before the
+		// banner script runs.
+		$ccpa_opted_out = class_exists('PN_COOKIES_MANAGER_Privacy_Extras')
+			&& PN_COOKIES_MANAGER_Privacy_Extras::ccpa_enabled()
+			&& PN_COOKIES_MANAGER_Privacy_Extras::ccpa_opted_out();
 
 		$g = function($val) {
 			return $val ? 'granted' : 'denied';
 		};
 
+		$advertising = $consent ? !empty($consent['advertising']) : ($default_state === 'granted');
+		if ($ccpa_opted_out) {
+			$advertising = false;
+		}
+
 		$values = [
-			'ad_storage'              => $consent ? $g(!empty($consent['advertising'])) : $default_state,
-			'ad_user_data'            => $consent ? $g(!empty($consent['advertising'])) : $default_state,
-			'ad_personalization'      => $consent ? $g(!empty($consent['advertising'])) : $default_state,
+			'ad_storage'              => $g($advertising),
+			'ad_user_data'            => $g($advertising),
+			'ad_personalization'      => $g($advertising),
 			'analytics_storage'       => $consent ? $g(!empty($consent['analytics']))   : $default_state,
 			'functionality_storage'   => $consent ? $g(!empty($consent['functional']))  : $default_state,
 			'personalization_storage' => $consent ? $g(!empty($consent['functional']))  : $default_state,

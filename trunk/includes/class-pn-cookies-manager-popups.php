@@ -3,6 +3,10 @@
  * Class PN_COOKIES_MANAGER_Popups
  * Handles popup functionality for the PN_COOKIES_MANAGER plugin
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Popups {
     /**
      * The single instance of the class
@@ -24,7 +28,7 @@ class PN_COOKIES_MANAGER_Popups {
      */
     public static function open($content, $options = array()) {
         $defaults = array(
-            'id' => uniqid('pn-cookies-manager-popup-'),
+            'id' => wp_unique_id('pn-cookies-manager-popup-'),
             'class' => '',
             'closeButton' => true,
             'overlayClose' => true,

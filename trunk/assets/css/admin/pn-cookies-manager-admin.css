@@ -81,3 +81,24 @@ body.folded .pn-cookies-manager-settings-footer{left:36px}
 .pncm-auto-configure-desc{font-size:13px;color:#787c82}
 .pncm-auto-configure-action{flex-shrink:0}
 @media screen and (max-width:600px){.pncm-auto-configure{flex-wrap:wrap;gap:12px}.pncm-auto-configure-action{width:100%;text-align:right}}
+
+/* Labelled Recommended plugins button in the settings footer */
+.pn-cookies-manager-settings-footer-icon-btn.pn-cookies-manager-rp-btn{width:auto;padding:0 10px;gap:4px}
+.pn-cookies-manager-rp-btn-label{font-size:12px;font-weight:600;white-space:nowrap}
+@media screen and (max-width:782px){.pn-cookies-manager-rp-btn-label{display:none}.pn-cookies-manager-settings-footer-icon-btn.pn-cookies-manager-rp-btn{width:34px;padding:0}}
+/* Documentation / support links under the settings title */
+.pncm-settings-help-links{margin:-14px 0 24px;font-size:13px;color:#787c82}
+.pncm-settings-help-links a{text-decoration:none}
+.pncm-settings-help-links a:hover{text-decoration:underline}
+/* Quick Setup inline feedback */
+.pncm-auto-configure-links{margin-top:8px}
+.pncm-auto-configure-links a{text-decoration:none}
+.pncm-auto-configure-links a:hover{text-decoration:underline}
+.pncm-auto-configure-notice{margin:14px 0 0}
+.pncm-auto-configure-notice ul{margin:6px 0 10px 18px;list-style:disc}
+
+/* Visible keyboard focus on plugin admin screens. */
+.wrap :is(a, button, input, select, textarea, [tabindex]):focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}

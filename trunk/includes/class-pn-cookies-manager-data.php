@@ -10,6 +10,10 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Data {
 	/**
 	 * The main data array.
@@ -29,7 +33,7 @@ class PN_COOKIES_MANAGER_Data {
 		$this->data['user_id'] = get_current_user_id();
 
 		if (is_admin()) {
-			$this->data['post_id'] = !empty($GLOBALS['_REQUEST']['post']) ? absint($GLOBALS['_REQUEST']['post']) : 0;
+			$this->data['post_id'] = !empty($GLOBALS['_REQUEST']['post']) ? absint(wp_unslash($GLOBALS['_REQUEST']['post'])) : 0;
 		} else {
 			$this->data['post_id'] = get_the_ID();
 		}
@@ -56,7 +60,7 @@ class PN_COOKIES_MANAGER_Data {
 	 */
 	public static function pn_cookies_manager_loader($display = false) {
 		?>
-			<div class="pn-cookies-manager-waiting <?php echo ($display) ? 'pn-cookies-manager-display-block' : 'pn-cookies-manager-display-none'; ?>">
+			<div class="pn-cookies-manager-waiting <?php echo esc_attr( $display ? 'pn-cookies-manager-display-block' : 'pn-cookies-manager-display-none' ); ?>">
 				<div class="pn-cookies-manager-loader-circle-waiting"><div></div><div></div><div></div><div></div></div>
 			</div>
 		<?php

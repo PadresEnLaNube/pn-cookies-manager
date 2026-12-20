@@ -10,6 +10,10 @@
  * @subpackage pn-cookies-manager/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Functions_User {
   public static function pn_cookies_manager_user_is_admin($user_id) {
     // PN_COOKIES_MANAGER_Functions_User::pn_cookies_manager_user_is_admin($user_id)

@@ -10,6 +10,10 @@
  * @subpackage PN_COOKIES_MANAGER/admin
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Admin {
 
 	/**
@@ -47,13 +51,17 @@ class PN_COOKIES_MANAGER_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_enqueue_styles() {
+	public function pn_cookies_manager_enqueue_styles($hook_suffix = '') {
+		if (!PN_COOKIES_MANAGER_Common::pn_cookies_manager_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+			return;
+		}
 		wp_enqueue_style($this->plugin_name . '-admin', PN_COOKIES_MANAGER_URL . 'assets/css/admin/pn-cookies-manager-admin.css', [], $this->version, 'all');
 		wp_enqueue_style($this->plugin_name . '-banner', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-banner.css', [], $this->version, 'all');
 		wp_enqueue_style($this->plugin_name . '-scanner', PN_COOKIES_MANAGER_URL . 'assets/css/admin/pn-cookies-manager-scanner.css', [], $this->version, 'all');
 
 		// Load tutorial styles on settings page
-		if (isset($_GET['page']) && $_GET['page'] === 'pn_cookies_manager_options') {
+		// phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check for asset loading.
+		if (isset($_GET['page']) && sanitize_text_field(wp_unslash($_GET['page'])) === 'pn_cookies_manager_options') {
 			PN_COOKIES_MANAGER_Tutorial::enqueue_assets();
 		}
 	}
@@ -63,7 +71,10 @@ class PN_COOKIES_MANAGER_Admin {
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_enqueue_scripts() {
+	public function pn_cookies_manager_enqueue_scripts($hook_suffix = '') {
+		if (!PN_COOKIES_MANAGER_Common::pn_cookies_manager_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+			return;
+		}
 		wp_enqueue_script($this->plugin_name . '-admin', PN_COOKIES_MANAGER_URL . 'assets/js/admin/pn-cookies-manager-admin.js', ['jquery'], $this->version, ['in_footer' => true, 'strategy' => 'defer']);
 
 		wp_enqueue_script($this->plugin_name . '-banner-preview', PN_COOKIES_MANAGER_URL . 'assets/js/admin/pn-cookies-manager-banner-preview.js', ['jquery'], $this->version, ['in_footer' => true, 'strategy' => 'defer']);
@@ -79,7 +90,7 @@ class PN_COOKIES_MANAGER_Admin {
 		wp_localize_script($this->plugin_name . '-banner-preview', 'pncm_preview_config', [
 			'categories'      => $pncm_preview_categories,
 			'default_title'   => __('We use cookies', 'pn-cookies-manager'),
-			'default_message' => __('We use cookies to improve your experience. By continuing to browse, you accept our use of cookies.', 'pn-cookies-manager'),
+			'default_message' => __('We use cookies to improve your experience. Choose which categories you accept; you can change your choice at any time.', 'pn-cookies-manager'),
 			'default_accept'  => __('Accept all', 'pn-cookies-manager'),
 			'default_reject'  => __('Reject all', 'pn-cookies-manager'),
 			'default_settings' => __('Cookie settings', 'pn-cookies-manager'),
@@ -101,7 +112,7 @@ class PN_COOKIES_MANAGER_Admin {
 			'nonce'   => wp_create_nonce('pn-cookies-manager-nonce'),
 			'i18n'    => [
 				'noUrls'             => __('Please select at least one page to scan.', 'pn-cookies-manager'),
-				'scanning'           => __('Scanning... %current% of %total% pages', 'pn-cookies-manager'),
+				'scanning'           => /* translators: %current% and %total% are replaced with page numbers in JavaScript. */ __('Scanning... %current% of %total% pages', 'pn-cookies-manager'),
 				'scanError'          => __('An error occurred during the scan.', 'pn-cookies-manager'),
 				'noCookiesFound'     => __('No cookies found.', 'pn-cookies-manager'),
 				'noScanToExport'     => __('No scan results to export.', 'pn-cookies-manager'),
@@ -112,14 +123,14 @@ class PN_COOKIES_MANAGER_Admin {
 				'importing'          => __('Importing...', 'pn-cookies-manager'),
 				'importButton'       => __('Import to Registry', 'pn-cookies-manager'),
 				'confirmImport'      => __('This will add the scanned cookies to the Cookie Registry. Existing cookies will not be duplicated. Continue?', 'pn-cookies-manager'),
-				'largeScamWarning'   => __('You are about to scan %d pages. This may take several minutes and could timeout on some servers. We recommend scanning 20 pages or less at a time. Continue?', 'pn-cookies-manager'),
-				'noScans'            => __('No scans found. Start your first scan!', 'pn-cookies-manager'),
+				'largeScamWarning'   => /* translators: %d: number of pages to scan. */ __('You are about to scan %d pages. This may take several minutes and could timeout on some servers. We recommend scanning 20 pages or less at a time. Continue?', 'pn-cookies-manager'),
+				'noScans'            => __('No scans yet. Select the pages to check above and click Start Scan to find the cookies your site sets.', 'pn-cookies-manager'),
 				'view'               => __('View', 'pn-cookies-manager'),
 				'delete'             => __('Delete', 'pn-cookies-manager'),
 				'confirmDelete'      => __('Are you sure you want to delete this scan?', 'pn-cookies-manager'),
 				'deleteError'        => __('Error deleting scan.', 'pn-cookies-manager'),
 				'viewError'          => __('Error loading scan results.', 'pn-cookies-manager'),
-				'pagesSelected'      => __('%d pages selected', 'pn-cookies-manager'),
+				'pagesSelected'      => /* translators: %d: number of selected pages. */ __('%d pages selected', 'pn-cookies-manager'),
 				'selectAll'          => __('Select All', 'pn-cookies-manager'),
 				'clearSelection'     => __('Clear Selection', 'pn-cookies-manager'),
 			],

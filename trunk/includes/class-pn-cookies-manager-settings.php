@@ -616,7 +616,7 @@ class PN_COOKIES_MANAGER_Settings
       'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
       'input' => 'textarea',
       'label' => __('Banner message', 'pn-cookies-manager'),
-      'placeholder' => __('We use cookies to improve your experience. By continuing to browse, you accept our use of cookies.', 'pn-cookies-manager'),
+      'placeholder' => __('We use cookies to improve your experience. Choose which categories you accept; you can change your choice at any time.', 'pn-cookies-manager'),
       'value' => '',
       'description' => __('Default: "We use cookies to improve your experience..." (translatable).', 'pn-cookies-manager'),
     ];
@@ -793,6 +793,112 @@ class PN_COOKIES_MANAGER_Settings
       'id' => 'pn_cookies_manager_scanner_interface',
       'input' => 'cookie_scanner',
       'label' => __('Cookie Scanner', 'pn-cookies-manager'),
+      'format' => 'full',
+    ];
+
+    // Scheduled weekly scan (change report + email alerts)
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_enabled'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Scheduled weekly scan', 'pn-cookies-manager'),
+      'description' => __('Once a week, scan the home page and a sample of key pages (anonymously, before consent) and compare with the previous scan. New cookies, cookies set before consent that are not registered as Necessary, and third-party scripts loading before consent are highlighted in the report below. On by default; the first run only creates a baseline.', 'pn-cookies-manager'),
+      'value' => 'on',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_max_urls'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_max_urls',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'number',
+      'label' => __('Pages per scheduled scan', 'pn-cookies-manager'),
+      'value' => '6',
+      'min' => '1',
+      'max' => '20',
+      'step' => '1',
+      'description' => __('How many pages each weekly scan samples, home page included (blog page, latest posts and recently modified pages fill the sample). Default: 6, maximum: 20.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email_enabled'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_email_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Email alerts on changes', 'pn-cookies-manager'),
+      'description' => __('Send an email only when a weekly scan finds relevant changes (new cookies or new pre-consent cookies/scripts). No email is sent when nothing changes, and never for the first baseline scan.', 'pn-cookies-manager'),
+      'value' => 'on',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_email',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'email',
+      'label' => __('Alert email address', 'pn-cookies-manager'),
+      'placeholder' => __('Site admin email', 'pn-cookies-manager'),
+      // Pre-fill with the site admin email while no address is stored
+      // (or an empty one was saved); alert_email() keeps the same
+      // fallback at send time.
+      'default_when_empty' => get_option('admin_email', ''),
+      'description' => __('Where change alerts are sent. Pre-filled with the site admin email address; change it to send alerts to a different address.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_report'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_report',
+      'input' => 'scheduled_scan_report',
+      'label' => __('Scheduled scan report', 'pn-cookies-manager'),
+      'format' => 'full',
+    ];
+
+    // Scheduled weekly scan (change report + email alerts)
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_enabled'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Scheduled weekly scan', 'pn-cookies-manager'),
+      'description' => __('Once a week, scan the home page and a sample of key pages (anonymously, before consent) and compare with the previous scan. New cookies, cookies set before consent that are not registered as Necessary, and third-party scripts loading before consent are highlighted in the report below. On by default; the first run only creates a baseline.', 'pn-cookies-manager'),
+      'value' => 'on',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_max_urls'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_max_urls',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'number',
+      'label' => __('Pages per scheduled scan', 'pn-cookies-manager'),
+      'value' => '6',
+      'min' => '1',
+      'max' => '20',
+      'step' => '1',
+      'description' => __('How many pages each weekly scan samples, home page included (blog page, latest posts and recently modified pages fill the sample). Default: 6, maximum: 20.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email_enabled'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_email_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Email alerts on changes', 'pn-cookies-manager'),
+      'description' => __('Send an email only when a weekly scan finds relevant changes (new cookies or new pre-consent cookies/scripts). No email is sent when nothing changes, and never for the first baseline scan.', 'pn-cookies-manager'),
+      'value' => 'on',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_email',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'email',
+      'label' => __('Alert email address', 'pn-cookies-manager'),
+      'placeholder' => __('Site admin email', 'pn-cookies-manager'),
+      'description' => __('Where change alerts are sent. Leave empty to use the site admin email address.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_report'] = [
+      'id' => 'pn_cookies_manager_scheduled_scan_report',
+      'input' => 'scheduled_scan_report',
+      'label' => __('Scheduled scan report', 'pn-cookies-manager'),
       'format' => 'full',
     ];
 
@@ -1008,8 +1114,157 @@ class PN_COOKIES_MANAGER_Settings
       'value' => 'strict',
     ];
 
+    $pn_cookies_manager_options['pn_cookies_manager_trusted_proxy'] = [
+      'id' => 'pn_cookies_manager_trusted_proxy',
+      'class' => 'pn-cookies-manager-select pn-cookies-manager-width-100-percent',
+      'input' => 'select',
+      'label' => __('Trusted proxy for geolocation', 'pn-cookies-manager'),
+      'description' => __('Regional consent defaults only trust geolocation headers from the proxy selected here. Leave empty unless this site really sits behind that proxy: otherwise any visitor could spoof the header and change their regional defaults. With no trusted proxy, the geolocation fallback above applies.', 'pn-cookies-manager'),
+      'placeholder' => __('None - do not trust proxy headers (default)', 'pn-cookies-manager'),
+      'options' => [
+        'cloudflare' => __('Cloudflare (CF-IPCountry)', 'pn-cookies-manager'),
+        'vercel' => __('Vercel (X-Vercel-IP-Country)', 'pn-cookies-manager'),
+        'other' => __('Other / server (X-Country, GeoIP)', 'pn-cookies-manager'),
+      ],
+      'value' => '',
+    ];
+
     $pn_cookies_manager_options['pn_cookies_manager_privacy_section_end'] = [
       'id' => 'pn_cookies_manager_privacy_section_end',
+      'section' => 'end',
+    ];
+
+    // Regional privacy (CCPA/CPRA), experimental TCF and cross-subdomain
+    // consent. Everything here is off by default.
+    $pn_cookies_manager_options['pn_cookies_manager_regional_section_start'] = [
+      'id' => 'pn_cookies_manager_regional_section_start',
+      'section' => 'start',
+      'label' => __('Regional Privacy & Cross-Subdomain', 'pn-cookies-manager'),
+      'description' => __('Optional, off by default: CCPA/CPRA "Do Not Sell or Share" opt-out for California/US visitors, experimental (non-certified) IAB TCF v2.2 basics for programmatic advertising, and sharing one consent across your subdomains. Nothing here changes the banner, Google Consent Mode v2 or the consent log until you turn it on.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ccpa_enabled'] = [
+      'id' => 'pn_cookies_manager_ccpa_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('CCPA/CPRA opt-out (Do Not Sell or Share)', 'pn-cookies-manager'),
+      'description' => __('Enable the "Do Not Sell or Share My Personal Information" opt-out. Place the link with the [pn-cookies-manager-do-not-sell] shortcode (footer or menu) and the opt-out control with [pn-cookies-manager-ccpa-opt-out] on your Do Not Sell page, or use the automatic footer link below. Opting out stores a persistent pncm_ccpa_optout cookie, forces the Advertising category off (including in Google Consent Mode) until the visitor opts back in on that page, and is recorded in the consent log. The GPC browser signal is honored as an opt-out too when GPC is enabled above. Off by default.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ccpa_mode'] = [
+      'id' => 'pn_cookies_manager_ccpa_mode',
+      'class' => 'pn-cookies-manager-select pn-cookies-manager-width-100-percent',
+      'input' => 'select',
+      'label' => __('Show the Do Not Sell link to', 'pn-cookies-manager'),
+      'description' => __('Everyone: the link is always visible (simplest, and what most sites do). US visitors only: the link appears only when the trusted-proxy geolocation above reports the US; with no trusted proxy the region is unknown and the link stays hidden. State-level detection (e.g. California only) is not available, because the geolocation headers used here carry the country only.', 'pn-cookies-manager'),
+      'placeholder' => __('Select option', 'pn-cookies-manager'),
+      'options' => [
+        'all' => __('Everyone (default)', 'pn-cookies-manager'),
+        'us' => __('US visitors only (needs trusted proxy)', 'pn-cookies-manager'),
+      ],
+      'value' => 'all',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ccpa_page_url'] = [
+      'id' => 'pn_cookies_manager_ccpa_page_url',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'text',
+      'label' => __('Do Not Sell page URL', 'pn-cookies-manager'),
+      'placeholder' => 'https://example.com/do-not-sell',
+      'value' => '',
+      'description' => __('Optional. Create a page containing the [pn-cookies-manager-ccpa-opt-out] shortcode and paste its URL here: the Do Not Sell link will point to that page. Leave empty and clicking the link opts the visitor out directly, with no page in between. Only http(s) URLs or paths starting with / are accepted.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ccpa_footer_link'] = [
+      'id' => 'pn_cookies_manager_ccpa_footer_link',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Automatic footer link', 'pn-cookies-manager'),
+      'description' => __('Add the Do Not Sell link at the end of every page automatically, instead of placing the shortcode yourself. Check your theme footer layout after enabling. Off by default.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_tcf_enabled'] = [
+      'id' => 'pn_cookies_manager_tcf_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('IAB TCF v2.2 (experimental, not certified)', 'pn-cookies-manager'),
+      'description' => __('EXPERIMENTAL: this plugin is not a registered IAB CMP and this feature is not IAB-certified, so do not present its output as certified TCF consent and do not rely on it where a registered CMP is contractually required. When on, it provides a basic window.__tcfapi stub (ping, getTCData, addEventListener, removeEventListener, getVendorList), generates a simplified TC core string from the banner categories and the vendor list below, stores it in the euconsent-v2 cookie, and pushes it to the dataLayer alongside the existing Google Consent Mode signals. Purpose mapping: 1 = any non-necessary category, 2/3/4/7 = Advertising, 5/9 = Analytics, 6 = Functional, 8 = Analytics or Performance, 10 = Performance or Analytics; legitimate-interest purposes are always off. Off by default.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_tcf_cmp_id'] = [
+      'id' => 'pn_cookies_manager_tcf_cmp_id',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'number',
+      'label' => __('TCF CMP ID', 'pn-cookies-manager'),
+      'value' => '0',
+      'min' => '0',
+      'max' => '4095',
+      'step' => '1',
+      'description' => __('Your registered IAB CMP ID, if you have one. 0 (default) means unregistered placeholder: vendors that validate the CMP ID will reject the TC string. Only use an ID that is registered to you.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_tcf_vendors'] = [
+      'id' => 'pn_cookies_manager_tcf_vendors',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'textarea',
+      'label' => __('TCF vendor list (minimal, local)', 'pn-cookies-manager'),
+      'placeholder' => '755:Google Advertising Products:1,2,3,4,7; 284:Example Vendor:1,2,7',
+      'value' => '',
+      'description' => __('One line, entries separated by semicolons: id:name:purposes. The ID is the IAB Global Vendor List ID (1-4095), the name is optional, and purposes are TCF purpose IDs 1-10. Example: 755:Google Advertising Products:1,2,3,4,7. A vendor receives consent only when every purpose it declares is granted by the banner categories. This is a local list you maintain: nothing is fetched from IAB, vendor purposes are not verified against the Global Vendor List, and at most 200 vendors are kept. Invalid entries are dropped when saving.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_tcf_publisher_cc'] = [
+      'id' => 'pn_cookies_manager_tcf_publisher_cc',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'text',
+      'label' => __('TCF publisher country code', 'pn-cookies-manager'),
+      'placeholder' => 'ES',
+      'value' => '',
+      'description' => __('Two-letter country code of the publisher establishment encoded in the TC string (publisherCC). Leave empty for ES.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_cookie_domain'] = [
+      'id' => 'pn_cookies_manager_cookie_domain',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'text',
+      'label' => __('Cross-subdomain consent cookie domain', 'pn-cookies-manager'),
+      'placeholder' => 'example.com',
+      'value' => '',
+      'description' => __('Optional. Set your registrable parent domain (e.g. example.com for www.example.com, shop.example.com and blog.example.com) and the consent cookie, the CCPA opt-out cookie and the euconsent-v2 cookie are written for that domain, so one choice is shared by every subdomain. Requirements: the same plugin and the same value must be configured on every subdomain, all subdomains must be under the same registrable domain, and HTTPS is strongly recommended. The value is validated against this site host and rejected (cookies stay host-only) when it is not a parent domain of this site, is a public suffix such as co.uk, or is an IP/localhost. Leave empty for the default host-only cookies. Changing this later does not migrate existing host-only cookies; visitors choose again once.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_regional_section_end'] = [
+      'id' => 'pn_cookies_manager_regional_section_end',
+      'section' => 'end',
+    ];
+
+    // AI integrations section
+    $pn_cookies_manager_options['pn_cookies_manager_ai_section_start'] = [
+      'id' => 'pn_cookies_manager_ai_section_start',
+      'section' => 'start',
+      'label' => __('AI integrations', 'pn-cookies-manager'),
+      'description' => __('Let AI search engines and user agents discover and safely use this site: WordPress Abilities (pn/consent-status, pn/cookie-scan-report), REST discovery at /wp-json/pn/v1/abilities and /wp-json/pn/v1/openapi.json, and a virtual /llms.txt with a privacy and consent summary. Admin operations require an administrator account (for example via an Application Password); no personal data is exposed to anonymous callers. AI crawlers (GPTBot, ClaudeBot, Google-Extended and similar) are not blocked by default. To opt out of AI crawling, add rules to your robots.txt file, for example: User-agent: GPTBot / Disallow: / (repeat per crawler), or return true from the pn_cookies_manager_ai_block_ai_crawlers filter and this plugin will append those rules to the virtual robots.txt. Nothing is written to robots.txt automatically.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ai_integrations_enabled'] = [
+      'id' => 'pn_cookies_manager_ai_integrations_enabled',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('AI integrations', 'pn-cookies-manager'),
+      'description' => __('Enable the AI layer: abilities, REST discovery and llms.txt. Public read is on by default; turning this off removes this plugin\'s abilities, routes and llms.txt section (other PN plugins keep theirs).', 'pn-cookies-manager'),
+      'value' => 'on',
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_ai_section_end'] = [
+      'id' => 'pn_cookies_manager_ai_section_end',
       'section' => 'end',
     ];
 
@@ -1018,6 +1273,16 @@ class PN_COOKIES_MANAGER_Settings
       'section' => 'start',
       'label' => __('System', 'pn-cookies-manager'),
       'description' => __('Configure the system settings.', 'pn-cookies-manager'),
+    ];
+
+    $pn_cookies_manager_options['pn_cookies_manager_show_tutorial'] = [
+      'id' => 'pn_cookies_manager_show_tutorial',
+      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
+      'input' => 'input',
+      'type' => 'checkbox',
+      'label' => __('Show tutorial on settings page load', 'pn-cookies-manager'),
+      'description' => __('Show the interactive onboarding tutorial when loading the plugin settings page.', 'pn-cookies-manager'),
+      'default' => 'on',
     ];
 
     $pn_cookies_manager_options['pn_cookies_manager_show_banner'] = [
@@ -1194,6 +1459,9 @@ class PN_COOKIES_MANAGER_Settings
    */
   public function pn_cookies_manager_admin_menu()
   {
+    // PN suite menu block (keep consecutive in every PN plugin):
+    // 80.1 PN Customers Manager, 80.2 MailPN, 80.3 UsersPN,
+    // 80.4 PN Tasks Manager, 80.5 PN Cookies Manager, 80.6 PN Learning Manager.
     add_menu_page(
       esc_html__('Cookies Manager', 'pn-cookies-manager'),
       esc_html__('Cookies Manager', 'pn-cookies-manager'),
@@ -1201,6 +1469,7 @@ class PN_COOKIES_MANAGER_Settings
       'pn_cookies_manager_options',
       [$this, 'pn_cookies_manager_options'],
       esc_url(PN_COOKIES_MANAGER_URL . 'assets/media/pn-cookies-manager-menu-icon.svg'),
+      80.5
     );
 
     add_submenu_page(
@@ -1215,55 +1484,14 @@ class PN_COOKIES_MANAGER_Settings
     add_submenu_page(
       'pn_cookies_manager_options',
       esc_html__('Cookie Policy Generator', 'pn-cookies-manager'),
-      esc_html__('Policy Generator', 'pn-cookies-manager'),
+      esc_html__('Cookie Policy Generator', 'pn-cookies-manager'),
       'manage_options',
       'pn-cookies-manager-policy-generator',
       ['PN_COOKIES_MANAGER_Cookie_Policy_Generator', 'render_generator_page'],
     );
 
-    add_submenu_page(
-      'pn_cookies_manager_options',
-      esc_html__('Tests', 'pn-cookies-manager'),
-      esc_html__('Tests', 'pn-cookies-manager'),
-      'administrator',
-      'pn-cookies-manager-tests',
-      [$this, 'pn_cookies_manager_tests_page'],
-    );
   }
 
-  /**
-   * Tests page renderer.
-   *
-   * @since 1.1.0
-   */
-  public function pn_cookies_manager_tests_page()
-  {
-    if ( ! current_user_can( 'administrator' ) ) {
-      wp_die( esc_html__( 'You do not have permission to access this page.', 'pn-cookies-manager' ) );
-    }
-
-    $test_runner_file = PN_COOKIES_MANAGER_DIR . 'includes/tests/run-tests.php';
-
-    echo '<div class="wrap">';
-    echo '<h1>' . esc_html__( 'PN Cookies Manager — Tests', 'pn-cookies-manager' ) . '</h1>';
-
-    if ( ! file_exists( $test_runner_file ) ) {
-      echo '<div class="notice notice-error"><p>' . esc_html__( 'Test runner file not found.', 'pn-cookies-manager' ) . '</p></div>';
-      echo '</div>';
-      return;
-    }
-
-    if ( ! defined( 'PNCM_RUNNING_TESTS' ) ) {
-      define( 'PNCM_RUNNING_TESTS', true );
-    }
-
-    require_once $test_runner_file;
-
-    $runner = pncm_run_all_tests( true );
-    echo $runner->render_html();
-
-    echo '</div>';
-  }
 
   /**
    * Render configuration summary blocks at the top of the settings page.
@@ -1329,6 +1557,11 @@ class PN_COOKIES_MANAGER_Settings
             <span class="pncm-config-block-label"><?php esc_html_e('Analytics:', 'pn-cookies-manager'); ?></span>
             <span class="pncm-config-block-value"><?php echo esc_html($cat_counts['analytics']); ?></span>
           </div>
+          <?php if ($total_cookies === 0): ?>
+          <div class="pncm-config-block-item">
+            <span class="pncm-config-block-value"><?php esc_html_e('No cookies registered yet. Run Quick Setup below to add the presets, or add cookies manually in the Cookie Registry section.', 'pn-cookies-manager'); ?></span>
+          </div>
+          <?php endif; ?>
         </div>
       </div>
 
@@ -1403,7 +1636,13 @@ class PN_COOKIES_MANAGER_Settings
       </div>
       <div class="pncm-auto-configure-info">
         <div class="pncm-auto-configure-title"><?php esc_html_e('Quick Setup', 'pn-cookies-manager'); ?></div>
-        <div class="pncm-auto-configure-desc"><?php esc_html_e('Apply recommended defaults: populate cookie presets, enable script blocking, strict privacy mode, GCM advanced, GPC, and analytics.', 'pn-cookies-manager'); ?></div>
+        <div class="pncm-auto-configure-desc"><?php esc_html_e('One click applies the recommended GDPR defaults and saves them: cookie presets in the registry, script blocking before consent, Google Consent Mode v2 (advanced), strict regional defaults, GPC and consent analytics. You can review and change every setting afterwards.', 'pn-cookies-manager'); ?></div>
+        <div class="pncm-auto-configure-desc pncm-auto-configure-links">
+          <a href="<?php echo esc_url('https://padresenlanube.com/plugins/pn-cookies-manager/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Documentation', 'pn-cookies-manager'); ?></a>
+          <span aria-hidden="true">·</span>
+          <a href="<?php echo esc_url('https://wordpress.org/support/plugin/pn-cookies-manager/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Support', 'pn-cookies-manager'); ?></a>
+        </div>
+        <div id="pncm-auto-configure-notice" class="pncm-auto-configure-notice" role="status" aria-live="polite" hidden></div>
       </div>
       <div class="pncm-auto-configure-action">
         <button type="button" id="pncm-auto-configure-btn" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-btn-transparent">
@@ -1411,6 +1650,48 @@ class PN_COOKIES_MANAGER_Settings
         </button>
       </div>
     </div>
+    <?php
+  }
+
+  /**
+   * Render the "Suite Pro" section at the bottom of the settings screen.
+   *
+   * Upsell only, on this plugin's own settings screen: no locked or
+   * time/quota-limited features, no Pro code, no tracking, and this
+   * plugin never downloads, installs or updates Pro (WordPress.org
+   * guidelines 5, 8 and 11). When the separate PN Suite Pro add-on is
+   * active it defines PN_SUITE_PRO_VERSION / PN_SUITE_PRO_ACTIVE or the
+   * PN_Suite_Pro class, and this section just reports "Pro active".
+   *
+   * @since 1.0.64
+   */
+  private function pn_cookies_manager_render_suite_pro_section()
+  {
+    if (!current_user_can('manage_options')) {
+      return;
+    }
+    $pn_cookies_manager_suite_pro_active = (defined('PN_SUITE_PRO_VERSION') && PN_SUITE_PRO_VERSION)
+      || (defined('PN_SUITE_PRO_ACTIVE') && PN_SUITE_PRO_ACTIVE)
+      || class_exists('PN_Suite_Pro', false);
+    ?>
+    <section class="pn-cookies-manager-suite-pro" style="background:#fff;border:1px solid #dcdcde;border-radius:8px;padding:20px 24px;margin:0 0 30px;">
+      <h2 style="margin:0 0 8px;"><?php esc_html_e('Suite Pro', 'pn-cookies-manager'); ?></h2>
+      <?php if ($pn_cookies_manager_suite_pro_active): ?>
+        <p><strong><?php esc_html_e('Pro active', 'pn-cookies-manager'); ?></strong></p>
+        <p><?php esc_html_e('PN Suite Pro is active on this site, so there is nothing to upgrade here.', 'pn-cookies-manager'); ?></p>
+      <?php else: ?>
+        <p><?php esc_html_e('PN Suite Pro is a separate add-on for the whole PN suite, sold and installed outside WordPress.org. For PN Cookies Manager it adds:', 'pn-cookies-manager'); ?></p>
+        <ul style="list-style:disc;padding-left:20px;">
+          <li><?php esc_html_e('White-label cookie banner with your agency logo and colours (stored free settings untouched)', 'pn-cookies-manager'); ?></li>
+          <li><?php esc_html_e('Agency reports with cookie-consent aggregates and proof-record totals, branded and printable (Print to PDF)', 'pn-cookies-manager'); ?></li>
+          <li><?php esc_html_e('Conditional CRM automations and generic OIDC single sign-on across the suite', 'pn-cookies-manager'); ?></li>
+          <li><?php esc_html_e('One licence for the whole suite (1, 5 or unlimited sites), plus priority support', 'pn-cookies-manager'); ?></li>
+        </ul>
+        <p><a class="button button-secondary" href="<?php echo esc_url('https://padresenlanube.com/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('See PN Suite Pro at padresenlanube.com', 'pn-cookies-manager'); ?></a></p>
+        <p><em><?php esc_html_e('Pricing placeholder: plans and pricing will be published at padresenlanube.com.', 'pn-cookies-manager'); ?></em></p>
+      <?php endif; ?>
+      <p><?php esc_html_e('PN Cookies Manager free stays complete: every current feature keeps working without Pro, with nothing locked, time-limited or quota-limited.', 'pn-cookies-manager'); ?></p>
+    </section>
     <?php
   }
 
@@ -1422,15 +1703,31 @@ class PN_COOKIES_MANAGER_Settings
       <?php if (get_option('pn_cookies_manager_show_banner', 'on') === 'on'): ?>
       <div class="pn-cookies-manager-banner-wrapper">
         <img src="<?php echo esc_url(PN_COOKIES_MANAGER_URL . 'assets/media/banner-1544x500.png'); ?>"
-          alt="<?php esc_html_e('Plugin main Banner', 'pn-cookies-manager'); ?>"
-          title="<?php esc_html_e('Plugin main Banner', 'pn-cookies-manager'); ?>"
+          alt="<?php esc_attr_e('Plugin main Banner', 'pn-cookies-manager'); ?>"
+          title="<?php esc_attr_e('Plugin main Banner', 'pn-cookies-manager'); ?>"
           class="pn-cookies-manager-width-100-percent pn-cookies-manager-border-radius-20 pn-cookies-manager-mb-30">
-        <button type="button" id="pn-cookies-manager-banner-hide-btn" class="pn-cookies-manager-banner-hide-btn pn-cookies-manager-tooltip" title="<?php esc_attr_e('Hide image', 'pn-cookies-manager'); ?>">
+        <button type="button" id="pn-cookies-manager-banner-hide-btn" class="pn-cookies-manager-banner-hide-btn pn-cookies-manager-tooltip" title="<?php esc_attr_e('Hide image', 'pn-cookies-manager'); ?>" aria-label="<?php esc_attr_e('Hide image', 'pn-cookies-manager'); ?>">
           <i class="material-icons-outlined">close</i>
         </button>
       </div>
       <?php endif; ?>
-      <h1 class="pn-cookies-manager-mb-30"><?php esc_html_e('PN Cookies Manager Settings', 'pn-cookies-manager'); ?></h1>
+      <h1 class="pn-cookies-manager-mb-30"><?php esc_html_e('Cookies Manager Settings', 'pn-cookies-manager'); ?></h1>
+      <p class="pncm-settings-help-links">
+        <a href="<?php echo esc_url('https://padresenlanube.com/plugins/pn-cookies-manager/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Documentation', 'pn-cookies-manager'); ?></a>
+        <span aria-hidden="true">·</span>
+        <a href="<?php echo esc_url('https://wordpress.org/support/plugin/pn-cookies-manager/'); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Support', 'pn-cookies-manager'); ?></a>
+        <span aria-hidden="true">·</span>
+        <a href="<?php echo esc_url(admin_url('admin.php?page=pn-cookies-manager-policy-generator')); ?>"><?php esc_html_e('Cookie Policy Generator', 'pn-cookies-manager'); ?></a>
+      </p>
+      <?php
+      // One-time confirmation left by Auto-configure, so the result is still
+      // visible after the settings page reloads with the applied values.
+      $pncm_auto_notice = get_transient('pn_cookies_manager_auto_configure_notice_' . get_current_user_id());
+      if ($pncm_auto_notice) {
+        delete_transient('pn_cookies_manager_auto_configure_notice_' . get_current_user_id());
+        echo '<div class="notice notice-success is-dismissible"><p>' . esc_html($pncm_auto_notice) . '</p></div>';
+      }
+      ?>
       <?php self::pn_cookies_manager_render_config_blocks(); ?>
       <?php self::pn_cookies_manager_render_auto_configure_card(); ?>
       <div class="pn-cookies-manager-options-fields pn-cookies-manager-mb-30 pn-cookies-manager-settings-pb-80">
@@ -1459,27 +1756,9 @@ class PN_COOKIES_MANAGER_Settings
             value="<?php esc_attr_e('Save options', 'pn-cookies-manager'); ?>">
         </form>
       </div>
+      <?php $this->pn_cookies_manager_render_suite_pro_section(); ?>
     </div>
 
-    <?php if ( current_user_can( 'administrator' ) ) : ?>
-    <div class="pn-cookies-manager-max-width-1000 pn-cookies-manager-margin-auto" style="margin-top:5px;">
-      <div class="pncm-auto-configure">
-        <div class="pncm-auto-configure-icon" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">
-          <span class="material-icons-outlined">science</span>
-        </div>
-        <div class="pncm-auto-configure-info">
-          <div class="pncm-auto-configure-title"><?php esc_html_e('Run Tests', 'pn-cookies-manager'); ?></div>
-          <div class="pncm-auto-configure-desc"><?php esc_html_e('Run the built-in test suite to verify that cookie scanning, consent signals, GCM integration and consent logging are working correctly.', 'pn-cookies-manager'); ?></div>
-        </div>
-        <div class="pncm-auto-configure-action">
-          <a href="<?php echo esc_url( admin_url( 'admin.php?page=pn-cookies-manager-tests' ) ); ?>"
-             class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-btn-transparent">
-            <?php esc_html_e( 'Run Tests', 'pn-cookies-manager' ); ?>
-          </a>
-        </div>
-      </div>
-    </div>
-    <?php endif; ?>
 
     <?php
     /* ── Recommended companion plugins ─────────────────────────── */
@@ -1515,8 +1794,28 @@ class PN_COOKIES_MANAGER_Settings
         'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m438-240 226-226-58-58-169 169-84-84-57 57 142 142ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520ZM240-800v200-200 640-640Z" fill="#552200"/></svg>',
         'settings' => 'admin.php?page=pn_tasks_manager_options',
       ],
+      'pn-cookies-manager' => [
+        'name' => 'PN Cookies Manager',
+        'desc' => __('GDPR/CCPA cookie consent banner, cookie scanner and consent logs.', 'pn-cookies-manager'),
+        'file' => 'pn-cookies-manager/pn-cookies-manager.php',
+        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960"><circle cx="480" cy="480" r="360" fill="#b45309"/><circle cx="350" cy="370" r="55" fill="#fff7ed"/><circle cx="590" cy="330" r="45" fill="#fff7ed"/><circle cx="520" cy="570" r="60" fill="#fff7ed"/><circle cx="330" cy="610" r="40" fill="#fff7ed"/></svg>',
+        'settings' => 'admin.php?page=pn_cookies_manager_options',
+      ],
+      'pn-learning-manager' => [
+        'name' => 'PN Learning Manager',
+        'desc' => __('Online courses, lessons, quizzes and verifiable certificates (LMS).', 'pn-cookies-manager'),
+        'file' => 'pn-learning-manager/pn-learning-manager.php',
+        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960"><path d="M480 240C380 150 240 130 120 160v560c120-30 260-10 360 80 100-90 240-110 360-80V160c-120-30-260-10-360 80z" fill="#0e7490"/><path d="M480 240v560" stroke="#ecfeff" stroke-width="36"/></svg>',
+        'settings' => 'admin.php?page=pn-learning-manager-options',
+      ],
     ];
-    $pn_recommended = ['mailpn', 'userspn'];
+    $pn_recommended = ['mailpn', 'userspn', 'pn-learning-manager'];
+    // Allowlist for the hardcoded companion-plugin SVG icons below.
+    $pncm_svg_kses = [
+      'svg' => ['xmlns' => [], 'viewBox' => []],
+      'path' => ['d' => [], 'fill' => []],
+      'circle' => ['cx' => [], 'cy' => [], 'r' => [], 'fill' => []],
+    ];
     $installed = get_plugins();
     $rp_badge_count = 0;
     foreach ($pn_recommended as $rp_slug) {
@@ -1537,8 +1836,10 @@ class PN_COOKIES_MANAGER_Settings
         <div class="pn-cookies-manager-settings-footer-right">
           <button type="button" id="pn-cookies-manager-settings-recommended"
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-rp-btn pn-cookies-manager-tooltip"
-            title="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>">
-            <span class="material-icons-outlined">add</span>
+            title="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>"
+            aria-label="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>">
+            <span class="material-icons-outlined" aria-hidden="true">add</span>
+            <span class="pn-cookies-manager-rp-btn-label"><?php esc_html_e('Recommended plugins', 'pn-cookies-manager'); ?></span>
             <?php if ($rp_badge_count > 0): ?>
               <span class="pn-cookies-manager-rp-badge"><?php echo (int) $rp_badge_count; ?></span>
             <?php endif; ?>
@@ -1580,7 +1881,7 @@ class PN_COOKIES_MANAGER_Settings
             $is_recommended = in_array($slug, $pn_recommended, true);
             ?>
             <div class="pn-cookies-manager-rp-card">
-              <div class="pn-cookies-manager-rp-icon"><?php echo $plugin['icon']; ?></div>
+              <div class="pn-cookies-manager-rp-icon"><?php echo wp_kses($plugin['icon'], $pncm_svg_kses); ?></div>
               <div class="pn-cookies-manager-rp-info">
                 <div class="pn-cookies-manager-rp-name">
                   <?php echo esc_html($plugin['name']); ?>
@@ -1654,6 +1955,9 @@ class PN_COOKIES_MANAGER_Settings
         'confirmAutoConfigure' => __('Apply recommended defaults? This will populate cookie presets and enable privacy features.', 'pn-cookies-manager'),
         'configuring' => __('Configuring…', 'pn-cookies-manager'),
         'autoConfigure' => __('Auto-configure', 'pn-cookies-manager'),
+        'configured' => __('Configured', 'pn-cookies-manager'),
+        'autoConfigureError' => __('Auto-configure failed. No settings were changed; please try again.', 'pn-cookies-manager'),
+        'autoConfigureReloading' => __('Reloading to show the applied settings…', 'pn-cookies-manager'),
       ],
     ]);
     ?>
@@ -1803,5 +2107,54 @@ class PN_COOKIES_MANAGER_Settings
     $links[] = $settings_link;
 
     return $links;
+  }
+
+  /**
+   * Migration notice for the trusted-proxy change (1.0.56).
+   *
+   * Before 1.0.56 geolocation headers were trusted unconditionally. If a
+   * proxy header is present but no trusted proxy is configured, tell the
+   * admin on plugin screens instead of silently ignoring the header, so
+   * sites genuinely behind Cloudflare/Vercel can opt in explicitly.
+   *
+   * @since 1.0.56
+   */
+  public function pn_cookies_manager_trusted_proxy_notice()
+  {
+    if (!current_user_can('manage_options')) {
+      return;
+    }
+
+    if (!empty(get_option('pn_cookies_manager_trusted_proxy', ''))) {
+      return;
+    }
+
+    // Only nag on this plugin's own screens.
+    $page = isset($_GET['page']) ? sanitize_text_field(wp_unslash($_GET['page'])) : ''; // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+    if (strpos($page, 'pn_cookies_manager') === false && strpos($page, 'pn-cookies-manager') === false) {
+      return;
+    }
+
+    $detected = '';
+    if (!empty($_SERVER['HTTP_CF_IPCOUNTRY'])) {
+      $detected = 'Cloudflare';
+    } elseif (!empty($_SERVER['HTTP_X_VERCEL_IP_COUNTRY'])) {
+      $detected = 'Vercel';
+    }
+    if ('' === $detected) {
+      return;
+    }
+
+    echo '<div class="notice notice-warning"><p>';
+    printf(
+      wp_kses(
+        /* translators: 1: detected proxy name, 2: settings page URL */
+        __('PN Cookies Manager: this site looks like it is behind %1$s, but no trusted proxy is configured, so geolocation headers are ignored and regional consent defaults use the geolocation fallback. If the site really is behind %1$s, enable it under Privacy &amp; Compliance &gt; Trusted proxy for geolocation in the <a href="%2$s">plugin settings</a>.', 'pn-cookies-manager'),
+        array( 'a' => array( 'href' => array() ) )
+      ),
+      esc_html($detected),
+      esc_url(admin_url('admin.php?page=pn_cookies_manager_options'))
+    );
+    echo '</p></div>';
   }
 }

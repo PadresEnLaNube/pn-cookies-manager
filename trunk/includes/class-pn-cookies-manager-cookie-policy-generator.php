@@ -133,7 +133,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 		$site_name = !empty($options['site_name']) ? $options['site_name'] : get_bloginfo('name');
 		$site_url = !empty($options['site_url']) ? $options['site_url'] : home_url('/');
 		$contact_email = !empty($options['contact_email']) ? $options['contact_email'] : get_option('admin_email');
-		$date = date_i18n('F Y');
+		$date = wp_date('F Y');
 		$cookies = self::get_registered_cookies();
 		$labels = self::get_category_labels();
 		$descriptions = self::get_category_descriptions();
@@ -186,7 +186,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 
 		$html .= '<h2>' . esc_html__('7. Updates', 'pn-cookies-manager') . '</h2>';
 		$html .= '<p>' . esc_html__('This Cookie Policy may be updated periodically to reflect changes in the cookies we use or due to legislative changes. We recommend reviewing this page regularly.', 'pn-cookies-manager') . '</p>';
-		$html .= '<p><em>' . sprintf(esc_html__('Last updated: %s', 'pn-cookies-manager'), $date) . '</em></p>';
+		$html .= '<p><em>' . esc_html(sprintf(/* translators: %s: date the cookie policy was last updated. */ __('Last updated: %s', 'pn-cookies-manager'), $date)) . '</em></p>';
 
 		return $html;
 	}
@@ -253,7 +253,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 				</div>
 				<?php foreach ($cookies as $cat => $cat_cookies): if (empty($cat_cookies)) continue; ?>
 				<div style="flex:1;min-width:140px;background:#f7f7f7;border-radius:12px;padding:20px;text-align:center;">
-					<span style="font-size:28px;font-weight:800;color:#0B2D59;display:block;"><?php echo count($cat_cookies); ?></span>
+					<span style="font-size:28px;font-weight:800;color:#0B2D59;display:block;"><?php echo (int) count($cat_cookies); ?></span>
 					<span style="font-size:12px;color:#888;text-transform:uppercase;letter-spacing:1px;"><?php echo esc_html(ucfirst($cat)); ?></span>
 				</div>
 				<?php endforeach; ?>

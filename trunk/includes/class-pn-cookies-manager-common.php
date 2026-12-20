@@ -10,6 +10,10 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Common {
 
 	/**
@@ -40,14 +44,277 @@ class PN_COOKIES_MANAGER_Common {
 	public function __construct($plugin_name, $version) {
 		$this->plugin_name = $plugin_name;
 		$this->version = $version;
+		self::$instance = $this;
+		if (!is_admin()) {
+			add_filter('do_shortcode_tag', [__CLASS__, 'pn_cookies_manager_maybe_enqueue_on_shortcode'], 10, 2);
+			add_filter('render_block', [__CLASS__, 'pn_cookies_manager_maybe_enqueue_on_block'], 10, 2);
+		}
 	}
+
+	/** Singleton used by the late (shortcode/block render) enqueue. */
+	private static $instance = null;
+
+	/** Cached front-end asset decision for this request (null = undecided). */
+	private static $front_assets_needed = null;
+
+	/**
+	 * Whether this wp-admin screen belongs to PN Cookies Manager.
+	 *
+	 * Since 1.0.68 the common/admin/selector assets load only here:
+	 * the plugin menu pages (settings, analytics, policy generator)
+	 * and the widgets screen (cookies-list block). Other wp-admin
+	 * screens no longer pay for the bundle; admin notices use core
+	 * notice markup. The consent banner assets live in the Public
+	 * class and are unaffected. Force the assets on another screen
+	 * with the pn_cookies_manager_force_admin_assets filter
+	 * (receives the decision and the hook suffix).
+	 *
+	 * @param string $hook_suffix admin_enqueue_scripts hook suffix.
+	 * @return bool
+	 */
+	public static function pn_cookies_manager_is_own_admin_screen($hook_suffix = '') {
+		$pages = ['pn_cookies_manager_options', 'pn-cookies-manager-analytics', 'pn-cookies-manager-policy-generator'];
+		$needed = false;
+		if (is_string($hook_suffix) && '' !== $hook_suffix) {
+			foreach ($pages as $page) {
+				if (false !== strpos($hook_suffix, $page)) {
+					$needed = true;
+					break;
+				}
+			}
+			if ('widgets.php' === $hook_suffix) {
+				$needed = true;
+			}
+		}
+		if (!$needed && isset($_GET['page']) && is_string($_GET['page']) && in_array(sanitize_text_field(wp_unslash($_GET['page'])), $pages, true)) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Read-only routing check.
+			$needed = true;
+		}
+		return (bool) apply_filters('pn_cookies_manager_force_admin_assets', $needed, $hook_suffix);
+	}
+
+	/** Front-end shortcodes whose output needs the common assets. */
+	private static function pn_cookies_manager_front_shortcode_tags()
+	{
+		return [
+			'pn-cookies-manager-call-to-action',
+			'pn-cookies-manager-cookies-list',
+			'pn-cookies-manager-do-not-sell',
+			'pn-cookies-manager-ccpa-opt-out',
+		];
+	}
+
+	/**
+	 * Whether the common assets are needed on this front-end request.
+	 *
+	 * The common bundle (popups, selector, tooltips, Trumbowyg, Owl,
+	 * forms/ajax and the main stylesheet) is an admin/form toolkit, so
+	 * since 1.0.66 it is no longer enqueued for every visitor. On the
+	 * front end it loads only when the page actually contains one of
+	 * this plugin's shortcodes/blocks/forms (post content, loop posts,
+	 * active widgets or page-builder data), when a plugin action/notice
+	 * is present in the URL, in the Customizer preview, or when forced
+	 * with the filter below. If a shortcode/block is rendered somewhere
+	 * this check cannot see (theme template, FSE template part, another
+	 * plugin), the assets are enqueued late at render time instead, so
+	 * existing forms keep working (styles then print in the footer).
+	 * In wp-admin they load only on plugin screens (see
+	 * pn_cookies_manager_is_own_admin_screen()).
+	 *
+	 * Force the assets on every front-end page (e.g. a form hardcoded
+	 * in the theme that must be styled in the head):
+	 *
+	 *     add_filter( 'pn_cookies_manager_force_front_assets', '__return_true' );
+	 *
+	 * @since 1.0.66
+	 * @return bool
+	 */
+	public static function pn_cookies_manager_front_assets_needed()
+	{
+		if (is_admin()) {
+			return true;
+		}
+		if (null !== self::$front_assets_needed) {
+			return self::$front_assets_needed;
+		}
+
+		$needed = (bool) apply_filters('pn_cookies_manager_force_front_assets', false);
+
+		if (!$needed && function_exists('is_customize_preview') && is_customize_preview()) {
+			$needed = true;
+		}
+
+		if (!$needed) {
+			foreach (['pn_cookies_manager_action', 'pn_cookies_manager_popup', 'pn_cookies_manager_btn_id', 'pn_cookies_manager_tab'] as $param) {
+				// Presence only; the value is sanitized where it is used.
+				if (isset($_GET[$param])) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended
+					$needed = true;
+					break;
+				}
+			}
+		}
+
+		if (!$needed) {
+			$needed = self::pn_cookies_manager_page_content_needs_assets();
+		}
+
+		self::$front_assets_needed = $needed;
+		return $needed;
+	}
+
+	/** Scan queried/loop posts, builder data and active widgets. */
+	private static function pn_cookies_manager_page_content_needs_assets()
+	{
+		$contents = [];
+		$post_ids = [];
+
+		$queried = function_exists('get_queried_object') ? get_queried_object() : null;
+		if ($queried instanceof WP_Post) {
+			$contents[] = $queried->post_content;
+			$post_ids[] = (int) $queried->ID;
+		}
+
+		global $wp_query;
+		if (isset($wp_query->posts) && is_array($wp_query->posts)) {
+			foreach ($wp_query->posts as $post) {
+				if ($post instanceof WP_Post) {
+					$contents[] = $post->post_content;
+					$post_ids[] = (int) $post->ID;
+				}
+			}
+		}
+
+		foreach ($contents as $content) {
+			if (self::pn_cookies_manager_content_needs_assets($content)) {
+				return true;
+			}
+		}
+
+		// Page builders keep the form/shortcode outside post_content.
+		$builder_keys = ['_elementor_data', '_fl_builder_data', '_bricks_page_content_2'];
+		foreach (array_slice(array_unique($post_ids), 0, 20) as $post_id) {
+			foreach ($builder_keys as $key) {
+				$value = get_post_meta($post_id, $key, true);
+				if (!empty($value) && self::pn_cookies_manager_value_needs_assets($value)) {
+					return true;
+				}
+			}
+		}
+
+		// Active widgets (text/block/custom HTML with a shortcode, etc.).
+		$sidebars = get_option('sidebars_widgets', []);
+		if (is_array($sidebars)) {
+			$checked = [];
+			foreach ($sidebars as $sidebar_id => $widgets) {
+				if ('wp_inactive_widgets' === $sidebar_id || 'array_version' === $sidebar_id || !is_array($widgets)) {
+					continue;
+				}
+				foreach ($widgets as $widget_id) {
+					if (!is_string($widget_id)) {
+						continue;
+					}
+					$base = preg_replace('/-\d+$/', '', $widget_id);
+					if (isset($checked[$base])) {
+						continue;
+					}
+					$checked[$base] = true;
+					$value = get_option('widget_' . $base, []);
+					if (!empty($value) && self::pn_cookies_manager_value_needs_assets($value)) {
+						return true;
+					}
+				}
+			}
+		}
+
+		return false;
+	}
+
+	private static function pn_cookies_manager_content_needs_assets($content)
+	{
+		if (!is_string($content) || '' === $content) {
+			return false;
+		}
+		foreach (self::pn_cookies_manager_front_shortcode_tags() as $tag) {
+			if (function_exists('has_shortcode') && has_shortcode($content, $tag)) {
+				return true;
+			}
+		}
+		return self::pn_cookies_manager_value_needs_assets($content);
+	}
+
+	/** Shortcode/block/class markers inside a string, array or object. */
+	private static function pn_cookies_manager_value_needs_assets($value)
+	{
+		if (is_array($value) || is_object($value)) {
+			$value = function_exists('wp_json_encode') ? wp_json_encode($value) : '';
+		}
+		if (!is_string($value) || '' === $value) {
+			return false;
+		}
+		foreach (self::pn_cookies_manager_front_shortcode_tags() as $tag) {
+			if (false !== strpos($value, '[' . $tag)) {
+				return true;
+			}
+		}
+		if (false !== strpos($value, '<!-- wp:pn-cookies-manager/')) {
+			return true;
+		}
+		return (bool) preg_match('/(pn-cookies-manager-(cookies-list|call-to-action|form|popup)[\s"\x27]|data-pn-cookies-manager-)/', $value);
+	}
+
+	/**
+	 * Enqueue the common assets at render time. Safety net for a
+	 * shortcode/block the enqueue-time check could not see (theme or
+	 * FSE template, another plugin's output): WordPress prints the
+	 * late styles/scripts in the footer, so the form still works.
+	 */
+	public static function pn_cookies_manager_enqueue_front_assets_late()
+	{
+		if (is_admin() || null === self::$instance) {
+			return;
+		}
+		if (wp_style_is(self::$instance->plugin_name, 'enqueued') && wp_script_is(self::$instance->plugin_name, 'enqueued')) {
+			return;
+		}
+		self::$front_assets_needed = true;
+		self::$instance->pn_cookies_manager_enqueue_styles(true);
+		self::$instance->pn_cookies_manager_enqueue_scripts(true);
+	}
+
+	/** do_shortcode_tag filter: late-enqueue for our shortcodes. */
+	public static function pn_cookies_manager_maybe_enqueue_on_shortcode($output, $tag)
+	{
+		if (!is_admin() && in_array($tag, self::pn_cookies_manager_front_shortcode_tags(), true)) {
+			self::pn_cookies_manager_enqueue_front_assets_late();
+		}
+		return $output;
+	}
+
+	/** render_block filter: late-enqueue for our blocks. */
+	public static function pn_cookies_manager_maybe_enqueue_on_block($block_content, $block)
+	{
+		if (!is_admin() && isset($block['blockName']) && is_string($block['blockName']) && 0 === strpos($block['blockName'], 'pn-cookies-manager/')) {
+			self::pn_cookies_manager_enqueue_front_assets_late();
+		}
+		return $block_content;
+	}
+
 
 	/**
 	 * Register the stylesheets.
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_enqueue_styles() {
+	public function pn_cookies_manager_enqueue_styles($force = false) {
+		// Front end: the consent banner does not need this admin/form
+		// bundle (its assets live in the Public class and always load);
+		// here only pages with a plugin shortcode/block/form, or the
+		// pn_cookies_manager_force_front_assets filter, load it.
+		// $force === true is the late render-time enqueue; in wp-admin
+		// $force is the hook suffix and assets load only on plugin
+		// screens (pn_cookies_manager_is_own_admin_screen()).
+		if (true !== $force && ((is_admin() && !self::pn_cookies_manager_is_own_admin_screen(is_string($force) ? $force : '')) || (!is_admin() && !self::pn_cookies_manager_front_assets_needed()))) {
+			return;
+		}
 		if (!wp_style_is('wph-material-icons-outlined', 'enqueued')) {
 			wp_enqueue_style('wph-material-icons-outlined', PN_COOKIES_MANAGER_URL . 'assets/css/material-icons-outlined.min.css', [], $this->version, 'all');
     }
@@ -104,7 +371,10 @@ class PN_COOKIES_MANAGER_Common {
 	 *
 	 * @since    1.0.0
 	 */
-	public function pn_cookies_manager_enqueue_scripts() {
+	public function pn_cookies_manager_enqueue_scripts($force = false) {
+		if (true !== $force && ((is_admin() && !self::pn_cookies_manager_is_own_admin_screen(is_string($force) ? $force : '')) || (!is_admin() && !self::pn_cookies_manager_front_assets_needed()))) {
+			return;
+		}
     if(!wp_script_is('jquery-ui-sortable', 'enqueued')) {
 			wp_enqueue_script('jquery-ui-sortable');
     }

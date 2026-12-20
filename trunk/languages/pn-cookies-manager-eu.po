@@ -1,81 +1,85 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: PN Cookies Manager\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-02-11 10:13+0000\n"
-"PO-Revision-Date: 2026-07-03 13:45+0000\n"
-"Last-Translator: Relatia.es\n"
-"Language-Team: Basque\n"
+"POT-Creation-Date: 2025-12-26 08:36+0000\n"
+"PO-Revision-Date: 2026-12-19 19:01+0100\n"
+"Last-Translator: Padres en la Nube (machine-assisted, informal address)\n"
+"Language-Team: Euskara\n"
 "Language: eu\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Loco https://localise.biz/\n"
-"X-Loco-Version: 2.8.1; wp-6.9.1; php-8.3.28\n"
-"X-Domain: pn-cookies-manager"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: pn-cookies-manager\n"
+"X-Generator: PN i18n (machine-assisted from es_ES)\n"
 
 #. 1: accepted count, 2: rejected count, 3: acceptance percentage
-#: includes/class-pn-cookies-manager-analytics.php:345
+#: includes/class-pn-cookies-manager-analytics.php:511
 #, php-format
 msgid "%1$s accepted / %2$s rejected (%3$s%%)"
 msgstr "%1$s onartua / %2$s baztertua (%3$s%%)"
 
-#: includes/class-pn-cookies-manager-ajax.php:652
+#: includes/class-pn-cookies-manager-analytics.php:622
+msgid "%d consent log entries purged."
+msgstr "%d baimen-erregistroko sarrerak kendu dira."
+
+#: includes/class-pn-cookies-manager-ajax.php:662
 msgid "%d cookies imported successfully, %d skipped (already exist)."
 msgstr ""
-"%d cookie arrakastaz inportatu dira, %d saltatu dira (dagoeneko existitzen "
-"dira)."
+"%d cookieak behar bezala inportatu dira, %d saltatu egin da (dagoeneko "
+"existitzen da)."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:117
+#: includes/admin/class-pn-cookies-manager-admin.php:122
 msgid "%d pages selected"
-msgstr "%d orrialde hautatu dira"
+msgstr "%d hautatutako orriak"
 
 #. %s: Field label or default text
 #: includes/class-pn-cookies-manager-validation.php:48
 #, php-format
 msgid "%s is required."
-msgstr "%s beharrezkoa da."
+msgstr "%s behar da."
 
 #: includes/class-pn-cookies-manager-ajax.php:153
 #, php-format
 msgid "%s role assigned to %d user(s) successfully."
-msgstr "%s rola %d erabiltzaileri behar bezala esleitu zaio."
+msgstr "%s rola behar bezala esleitu zaio %d erabiltzaileari."
 
 #: includes/class-pn-cookies-manager-ajax.php:155
 #, php-format
 msgid "%s role removed from %d user(s) successfully."
-msgstr "%s rola %d erabiltzaileri behar bezala kendu zaio."
+msgstr "%s rola behar bezala kendu da %d erabiltzaileetatik."
 
 #: includes/class-pn-cookies-manager-settings.php:266
 msgid "+ Add selected"
-msgstr "+ Gehitu hautatutakoak"
+msgstr "+ Gehitu hautatutakoa"
 
 #: includes/class-pn-cookies-manager-settings.php:135
 #: includes/class-pn-cookies-manager-settings.php:167
 msgid "1 day"
-msgstr "Egun 1"
+msgstr "1 egun"
 
 #: includes/class-pn-cookies-manager-settings.php:109
 msgid "1 minute"
-msgstr "Minutu 1"
+msgstr "1 minutu"
 
 #: includes/class-pn-cookies-manager-settings.php:57
 #: includes/class-pn-cookies-manager-settings.php:65
 #: includes/class-pn-cookies-manager-settings.php:117
 #: includes/class-pn-cookies-manager-settings.php:129
-#: includes/class-pn-cookies-manager-scanner.php:468
+#: includes/class-pn-cookies-manager-scanner.php:473
 msgid "1 year"
-msgstr "Urtebete"
+msgstr "1 urte"
 
 #: includes/class-pn-cookies-manager-settings.php:155
-#: includes/class-pn-cookies-manager-scanner.php:457
+#: includes/class-pn-cookies-manager-scanner.php:462
 msgid "13 months"
 msgstr "13 hilabete"
 
 #: includes/class-pn-cookies-manager-settings.php:91
 #: includes/class-pn-cookies-manager-settings.php:97
-#: includes/class-pn-cookies-manager-scanner.php:419
+#: includes/class-pn-cookies-manager-scanner.php:424
 msgid "2 years"
 msgstr "2 urte"
 
@@ -87,8 +91,8 @@ msgstr "24 ordu"
 msgid "30 minutes"
 msgstr "30 minutu"
 
-#: includes/class-pn-cookies-manager-scanner.php:407
-#: includes/class-pn-cookies-manager-scanner.php:431
+#: includes/class-pn-cookies-manager-scanner.php:412
+#: includes/class-pn-cookies-manager-scanner.php:436
 msgid "6 months"
 msgstr "6 hilabete"
 
@@ -102,198 +106,244 @@ msgstr "6 hilabete"
 msgid "90 days"
 msgstr "90 egun"
 
-#: includes/class-pn-cookies-manager-analytics.php:316
-#: includes/class-pn-cookies-manager-analytics.php:417
+#: includes/class-pn-cookies-manager-analytics.php:482
+#: includes/class-pn-cookies-manager-analytics.php:583
 msgid "Accept All"
 msgstr "Onartu guztiak"
 
 #: templates/pn-cookies-manager-banner.php:58
 #: includes/class-pn-cookies-manager-settings.php:641
 #: includes/public/class-pn-cookies-manager-public.php:104
-#: includes/admin/class-pn-cookies-manager-admin.php:78
+#: includes/admin/class-pn-cookies-manager-admin.php:83
 msgid "Accept all"
 msgstr "Onartu guztiak"
 
 #: includes/class-pn-cookies-manager-settings.php:704
 msgid "Accept button background"
-msgstr "Onartu botoiaren atzeko planoa"
+msgstr "Ados botoiaren atzeko planoa"
 
 #: includes/class-pn-cookies-manager-settings.php:640
 msgid "Accept button text"
-msgstr "Onartu botoiaren testua"
+msgstr "Ados botoiaren testua"
 
 #: includes/class-pn-cookies-manager-settings.php:713
 msgid "Accept button text color"
-msgstr "Onartu botoiaren testuaren kolorea"
+msgstr "Ados botoiaren testuaren kolorea"
 
 #. %d: number of "accept all" consent actions
-#: includes/class-pn-cookies-manager-analytics.php:399
+#: includes/class-pn-cookies-manager-analytics.php:565
 msgid "Accept: %d"
 msgstr "Onartu: %d"
 
-#: includes/class-pn-cookies-manager-forms.php:820
+#: includes/class-pn-cookies-manager-forms.php:837
 msgid "Actions"
-msgstr "Ekintzak"
+msgstr "Portaera"
 
-#: includes/class-pn-cookies-manager-settings.php:1232
-#: includes/class-pn-cookies-manager-settings.php:1283
+#: includes/class-pn-cookies-manager-settings.php:1378
+#: includes/class-pn-cookies-manager-settings.php:1430
 msgid "Activate"
 msgstr "Aktibatu"
 
-#: includes/class-pn-cookies-manager-settings.php:1279
+#: includes/class-pn-cookies-manager-settings.php:1426
 msgid "Activating..."
 msgstr "Aktibatzen..."
 
-#: includes/class-pn-cookies-manager-settings.php:1227
-#: includes/class-pn-cookies-manager-settings.php:1282
+#: includes/class-pn-cookies-manager-settings.php:1373
+#: includes/class-pn-cookies-manager-settings.php:1429
 msgid "Active"
 msgstr "Aktiboa"
 
-#: includes/class-pn-cookies-manager-forms.php:445
+#: includes/class-pn-cookies-manager-forms.php:462
 msgid "Add audio"
 msgstr "Gehitu audioa"
 
-#: includes/class-pn-cookies-manager-forms.php:445
+#: includes/class-pn-cookies-manager-forms.php:462
 msgid "Add audios"
 msgstr "Gehitu audioak"
 
-#: includes/class-pn-cookies-manager-forms.php:578
+#: includes/class-pn-cookies-manager-forms.php:595
 msgid "Add element"
 msgstr "Gehitu elementua"
 
-#: includes/class-pn-cookies-manager-forms.php:466
+#: includes/class-pn-cookies-manager-forms.php:483
 msgid "Add file"
 msgstr "Gehitu fitxategia"
 
-#: includes/class-pn-cookies-manager-forms.php:466
+#: includes/class-pn-cookies-manager-forms.php:483
 msgid "Add files"
 msgstr "Gehitu fitxategiak"
 
-#: includes/class-pn-cookies-manager-forms.php:403
+#: includes/class-pn-cookies-manager-forms.php:420
 msgid "Add image"
 msgstr "Gehitu irudia"
 
-#: includes/class-pn-cookies-manager-forms.php:403
+#: includes/class-pn-cookies-manager-forms.php:420
 msgid "Add images"
 msgstr "Gehitu irudiak"
 
-#: includes/class-pn-cookies-manager-forms.php:424
+#: includes/class-pn-cookies-manager-forms.php:441
 msgid "Add video"
 msgstr "Gehitu bideoa"
 
-#: includes/class-pn-cookies-manager-forms.php:424
+#: includes/class-pn-cookies-manager-forms.php:441
 msgid "Add videos"
 msgstr "Gehitu bideoak"
 
+#: includes/class-pn-cookies-manager-settings.php:966
+msgid "Advanced (default)"
+msgstr "Aurreratua (lehenetsia)"
+
+#: includes/class-pn-cookies-manager-settings.php:963
+msgid ""
+"Advanced: Tags load with denied state and update on consent (recommended). "
+"Basic: Tags are completely blocked until consent is given."
+msgstr ""
+"Aurreratua: etiketak ukatu egoerarekin kargatzen dira eta baimenarekin "
+"eguneratzen dira (gomendatua). Oinarrizkoa: etiketak erabat blokeatzen dira "
+"baimena eman arte."
+
 #: templates/pn-cookies-manager-banner.php:90
-#: includes/class-pn-cookies-manager-analytics.php:307
+#: includes/class-pn-cookies-manager-analytics.php:473
 #: includes/class-pn-cookies-manager-settings.php:830
-#: includes/admin/class-pn-cookies-manager-admin.php:71
+#: includes/admin/class-pn-cookies-manager-admin.php:76
 msgid "Advertising"
 msgstr "Publizitatea"
+
+#: includes/class-pn-cookies-manager-settings.php:919
+msgid "Advertising blocking patterns"
+msgstr "Iragarkiak blokeatzeko ereduak"
 
 #: includes/class-pn-cookies-manager-shortcodes.php:112
 msgid "Advertising Cookies"
 msgstr "Publizitate cookieak"
 
-#: includes/class-pn-cookies-manager-analytics.php:456
+#: includes/class-pn-cookies-manager-analytics.php:648
 msgid "All time"
-msgstr "Denbora guztian"
+msgstr "denbora guztian"
 
 #: includes/class-pn-cookies-manager-settings.php:258
 msgid "already added"
 msgstr "dagoeneko gehituta"
 
-#: includes/class-pn-cookies-manager-settings.php:976
+#: includes/class-pn-cookies-manager-settings.php:1115
 msgid "Alternative background color"
-msgstr "Atzeko planoaren kolore alternatiboa"
+msgstr "Atzeko plano alternatiboa"
 
-#: includes/class-pn-cookies-manager-settings.php:986
+#: includes/class-pn-cookies-manager-settings.php:1125
 msgid "Alternative border color"
-msgstr "Ertzaren kolore alternatiboa"
+msgstr "Ordezko ertza"
 
-#: includes/class-pn-cookies-manager-settings.php:966
+#: includes/class-pn-cookies-manager-settings.php:1105
 msgid "Alternative color"
 msgstr "Kolore alternatiboa"
 
 #: includes/class-pn-cookies-manager-common.php:182
 msgid "An error has occurred. Please try again in a few minutes."
-msgstr "Errore bat gertatu da. Saiatu berriro minutu batzuk barru."
+msgstr "Errore bat gertatu da. Mesedez, saiatu berriro minutu batzuk barru."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:100
+#: includes/admin/class-pn-cookies-manager-admin.php:105
 msgid "An error occurred during the scan."
-msgstr "Errore bat gertatu da eskaneatzen ari zela."
+msgstr "Errore bat gertatu da eskaneatzean."
 
 #: templates/pn-cookies-manager-banner.php:80
-#: includes/class-pn-cookies-manager-analytics.php:67
-#: includes/class-pn-cookies-manager-analytics.php:68
-#: includes/class-pn-cookies-manager-analytics.php:305
+#: includes/class-pn-cookies-manager-analytics.php:220
+#: includes/class-pn-cookies-manager-analytics.php:221
+#: includes/class-pn-cookies-manager-analytics.php:471
 #: includes/class-pn-cookies-manager-settings.php:822
-#: includes/admin/class-pn-cookies-manager-admin.php:69
+#: includes/admin/class-pn-cookies-manager-admin.php:74
 msgid "Analytics"
 msgstr "Analitika"
+
+#: includes/class-pn-cookies-manager-tutorial.php:163
+msgid "Analytics and performance cookies"
+msgstr "Analisi eta errendimendu cookieak"
+
+#: includes/class-pn-cookies-manager-settings.php:909
+msgid "Analytics blocking patterns"
+msgstr "Blokeo eredu analitikoak"
 
 #: includes/class-pn-cookies-manager-shortcodes.php:104
 msgid "Analytics Cookies"
 msgstr "Analisi cookieak"
 
-#: includes/class-pn-cookies-manager-analytics.php:442
+#: includes/class-pn-cookies-manager-analytics.php:634
 msgid "Analytics data has been cleared."
-msgstr "Analisiaren datuak garbitu dira."
+msgstr "Datu analitikoak ezabatu dira."
 
-#: includes/class-pn-cookies-manager-analytics.php:482
+#: includes/class-pn-cookies-manager-analytics.php:674
 msgid ""
 "Are you sure you want to delete all analytics data? This action cannot be "
 "undone."
 msgstr ""
-"Ziur zaude analisi-datu guztiak ezabatu nahi dituzula? Ekintza hau ezin da "
+"Ziur analisi-datu guztiak ezabatu nahi dituzula? Ekintza hau ezin da "
 "desegin."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:114
+#: includes/admin/class-pn-cookies-manager-admin.php:119
 msgid "Are you sure you want to delete this scan?"
-msgstr "Ziur zaude eskaneatu hau ezabatu nahi duzula?"
+msgstr "Ziur eskaneatu hau ezabatu nahi duzula?"
 
-#: includes/class-pn-cookies-manager-forms.php:764
+#: includes/class-pn-cookies-manager-settings.php:1419
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Ziur pankartaren irudia ezkutatu nahi duzula? Sistemaren ezarpenetan berriro"
+" aktibatu dezakezu."
+
+#: includes/class-pn-cookies-manager-analytics.php:696
+msgid "Are you sure you want to purge old consent log entries?"
+msgstr "Ziur adostasun-erregistroko sarrera zaharrak ezabatu nahi dituzula?"
+
+#: includes/class-pn-cookies-manager-forms.php:781
 #, php-format
 msgid "Assign %s Role"
-msgstr "Esleitu %s rola"
+msgstr "Esleitu rola %s"
 
-#: includes/class-pn-cookies-manager-forms.php:296
+#: includes/class-pn-cookies-manager-forms.php:310
 msgid "Atleast 8 Character"
 msgstr "Gutxienez 8 karaktere"
 
+#: includes/class-pn-cookies-manager-tutorial.php:242
+#: includes/class-pn-cookies-manager-tutorial.php:282
+msgid "Back"
+msgstr "atzera"
+
 #: includes/class-pn-cookies-manager-settings.php:686
 msgid "Banner background color"
-msgstr "Banderaren atzeko planoaren kolorea"
+msgstr "Atzeko planoko pankartaren kolorea"
 
 #: includes/class-pn-cookies-manager-settings.php:507
 msgid "Banner layout"
-msgstr "Banderen diseinua"
+msgstr "pankartaren diseinua"
 
 #: includes/class-pn-cookies-manager-settings.php:618
 msgid "Banner message"
-msgstr "Bandera-mezua"
+msgstr "Banner mezua"
 
 #: includes/class-pn-cookies-manager-settings.php:484
 msgid "Banner Position"
-msgstr "Banderaren posizioa"
+msgstr "Pankartaren posizioa"
 
 #: includes/class-pn-cookies-manager-settings.php:492
 msgid "Banner position"
-msgstr "Banderaren posizioa"
+msgstr "Pankartaren posizioa"
 
 #: includes/class-pn-cookies-manager-settings.php:695
 msgid "Banner text color"
-msgstr "Banderen testuaren kolorea"
+msgstr "Banner testuaren kolorea"
 
 #: includes/class-pn-cookies-manager-settings.php:608
 msgid "Banner title"
-msgstr "Banderen izenburua"
+msgstr "Pankartaren izenburua"
+
+#: includes/class-pn-cookies-manager-settings.php:967
+msgid "Basic"
+msgstr "Oinarrizkoa"
 
 #: assets/js/blocks/block.json:1
 msgctxt "block description"
 msgid "Display registered cookies organized by category."
-msgstr "Erregistratutako cookieak kategoriaren arabera antolatuta erakutsi."
+msgstr "Erakutsi erregistratutako cookieak kategoriaka antolatuta."
 
 #: assets/js/blocks/block.json:1
 msgctxt "block keyword"
@@ -310,18 +360,24 @@ msgctxt "block keyword"
 msgid "privacy"
 msgstr "pribatutasuna"
 
+#: includes/class-pn-cookies-manager-settings.php:901
+msgid "Block scripts and iframes from loading before user consent is given."
+msgstr ""
+"Blokeatu scriptak eta iframeak kargatzea erabiltzaileak baimena eman "
+"aurretik."
+
 #: assets/js/blocks/block.json:1
 msgctxt "block title"
 msgid "Cookies List"
-msgstr "Cookien zerrenda"
+msgstr "Cookie zerrenda"
 
 #: includes/class-pn-cookies-manager-settings.php:334
 msgid "Blog Page"
-msgstr "Blog orria"
+msgstr "blog orria"
 
 #: includes/class-pn-cookies-manager-settings.php:389
 msgid "Blog Post"
-msgstr "Blog-argitalpena"
+msgstr "blogeko mezua"
 
 #: includes/class-pn-cookies-manager-settings.php:569
 msgid "Border radius (px)"
@@ -330,25 +386,25 @@ msgstr "Ertzaren erradioa (px)"
 #: includes/class-pn-cookies-manager-settings.php:455
 #: includes/class-pn-cookies-manager-settings.php:496
 msgid "Bottom"
-msgstr "Behea"
+msgstr "Behera"
 
 #: includes/class-pn-cookies-manager-settings.php:360
 msgid "Cart Page"
-msgstr "Saskiaren orria"
+msgstr "Orga orria"
 
-#: includes/class-pn-cookies-manager-ajax.php:659
+#: includes/class-pn-cookies-manager-ajax.php:669
 #, php-format
 msgid "Categories affected: %s"
-msgstr "Kaltetutako kategoriak: %s"
+msgstr "Eragindako kategoriak: %s"
 
-#: includes/class-pn-cookies-manager-forms.php:801
-#: includes/class-pn-cookies-manager-scanner.php:586
+#: includes/class-pn-cookies-manager-forms.php:818
+#: includes/class-pn-cookies-manager-scanner.php:591
 msgid "Category"
 msgstr "Kategoria"
 
-#: includes/class-pn-cookies-manager-analytics.php:330
+#: includes/class-pn-cookies-manager-analytics.php:496
 msgid "Category Acceptance Rates"
-msgstr "Kategoria Onarpen Tasak"
+msgstr "Kategoria onartzeko tasak"
 
 #: includes/class-pn-cookies-manager-settings.php:528
 msgid "Center"
@@ -358,19 +414,31 @@ msgstr "Zentroa"
 msgid "Center (modal)"
 msgstr "Zentroa (modala)"
 
+#: includes/class-pn-cookies-manager-tutorial.php:234
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Begiratu gure dokumentazioa edo erabili laguntzarako interfazean eskuragarri"
+" dauden tresna-aholkuak."
+
 #: includes/class-pn-cookies-manager-settings.php:362
 msgid "Checkout Page"
 msgstr "Ordainketa orria"
 
-#: includes/class-pn-cookies-manager-forms.php:654
+#: includes/class-pn-cookies-manager-tutorial.php:127
+msgid "Choose banner position and layout"
+msgstr "Aukeratu pankartaren posizioa eta diseinua."
+
+#: includes/class-pn-cookies-manager-forms.php:671
 msgid "Clear"
 msgstr "Garbitu"
 
-#: includes/class-pn-cookies-manager-analytics.php:483
+#: includes/class-pn-cookies-manager-analytics.php:675
 msgid "Clear analytics data"
-msgstr "Garbitu analisi-datuak"
+msgstr "Garbitu datu analitikoak"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:119
+#: includes/admin/class-pn-cookies-manager-admin.php:124
 msgid "Clear Selection"
 msgstr "Garbitu hautaketa"
 
@@ -382,45 +450,106 @@ msgstr "Itxi"
 msgid ""
 "Color of the floating cookie icon that lets users re-open cookie settings."
 msgstr ""
-"Erabiltzaileei cookien ezarpenak berriro irekitzeko aukera ematen dien "
-"cookie ikono flotatzailearen kolorea."
+"Erabiltzaileei cookieen ezarpenak berriro irekitzeko aukera ematen dien "
+"cookie mugikorren ikonoaren kolorea."
 
 #: includes/class-pn-cookies-manager-settings.php:677
 msgid "Colors"
 msgstr "Koloreak"
 
+#: includes/class-pn-cookies-manager-settings.php:922
+msgid ""
+"Comma-separated list of URL patterns to block for the Advertising category."
+msgstr ""
+"Komaz bereizitako URL ereduen zerrenda Publizitatea kategorian blokeatzeko."
+
+#: includes/class-pn-cookies-manager-settings.php:912
+msgid ""
+"Comma-separated list of URL patterns to block for the Analytics category."
+msgstr ""
+"Analytics kategoriarako blokeatu beharreko URL ereduen komaz bereizita."
+
+#: includes/class-pn-cookies-manager-settings.php:942
+msgid ""
+"Comma-separated list of URL patterns to block for the Functional category "
+"(empty by default)."
+msgstr ""
+"Komaz bereizitako URL ereduen zerrenda Funtzional kategorian blokeatu "
+"(hutsik lehenespenez)."
+
+#: includes/class-pn-cookies-manager-settings.php:932
+msgid ""
+"Comma-separated list of URL patterns to block for the Performance category."
+msgstr ""
+"Errendimendu kategoriarako blokeatu beharreko URL ereduen komaz bereizita."
+
 #: includes/class-pn-cookies-manager-settings.php:233
 msgid "Common cookies:"
-msgstr "Ohiko cookieak:"
+msgstr "Cookie arruntak:"
 
 #: includes/class-pn-cookies-manager-settings.php:512
 msgid "Compact box"
-msgstr "Kutxa trinkoa"
+msgstr "kasu trinkoa"
+
+#. Description of the plugin
+msgid ""
+"Comprehensive cookie consent management with automated scanner, smart "
+"registry, and GDPR compliance. Scan, categorize, and manage cookies with an "
+"intuitive interface."
+msgstr ""
+"Cookieen baimenaren kudeaketa integrala eskaneatze automatizatuarekin, "
+"erregistro adimendunarekin eta GDPR betetzearekin. Eskaneatu, ordenatu eta "
+"kudeatu cookieak interfaze intuitibo batekin."
+
+#: includes/class-pn-cookies-manager-settings.php:892
+msgid ""
+"Configure preventive blocking of scripts and iframes before user consent. "
+"Scripts matching these patterns will be blocked until the user grants "
+"consent for the corresponding category."
+msgstr ""
+"Konfiguratu scripten eta iframeen prebentziozko blokeoa erabiltzailearen "
+"baimena baino lehen. Eredu hauekin bat datozen scriptak blokeatuko dira "
+"erabiltzaileak dagokion kategoriarako baimena eman arte."
+
+#: includes/class-pn-cookies-manager-settings.php:955
+msgid ""
+"Configure privacy compliance features including GPC support, regional "
+"defaults, and consent mode."
+msgstr ""
+"Konfiguratu pribatutasuna betetzeko eginbideak, besteak beste, GPC laguntza,"
+" lokalizazio lehenetsia eta baimen modua."
+
+#: includes/class-pn-cookies-manager-tutorial.php:124
+msgid ""
+"Configure the appearance and behavior of your cookie consent banner to match"
+" your website design."
+msgstr ""
+"Konfiguratu zure cookie-en baimenaren pankartaren itxura eta portaera zure "
+"webgunearen diseinuarekin bat etor dadin."
 
 #: includes/class-pn-cookies-manager-settings.php:543
 msgid "Configure the appearance and styling of the banner."
-msgstr "Konfiguratu banner-aren itxura eta estiloa."
+msgstr "Konfiguratu pankartaren itxura eta estiloa."
 
 #: includes/class-pn-cookies-manager-settings.php:431
 msgid "Configure the design and content of the cookie consent banner."
-msgstr "Konfiguratu cookien baimen-banneraren diseinua eta edukia."
+msgstr "Konfiguratu cookieen baimenaren banneraren diseinua eta edukia."
 
-#: includes/class-pn-cookies-manager-settings.php:928
+#: includes/class-pn-cookies-manager-settings.php:1067
 msgid "Configure the design of the plugin."
 msgstr "Konfiguratu pluginaren diseinua."
 
 #: includes/class-pn-cookies-manager-settings.php:485
 msgid "Configure the position and layout of the cookie consent banner."
-msgstr "Konfiguratu cookien baimen-banneraren kokapena eta diseinua."
+msgstr "Konfiguratu cookieen baimenaren pankartaren posizioa eta diseinua."
 
 #: includes/class-pn-cookies-manager-settings.php:444
 msgid ""
 "Configure the position of the floating cookie icon that reopens the banner."
 msgstr ""
-"Konfiguratu bannerra berriro irekitzen duen cookie ikono flotatzailearen "
-"posizioa."
+"Ezarri pankarta berriro irekitzen duen cookie mugikorren ikonoaren posizioa."
 
-#: includes/class-pn-cookies-manager-settings.php:891
+#: includes/class-pn-cookies-manager-settings.php:1020
 msgid "Configure the system settings."
 msgstr "Konfiguratu sistemaren ezarpenak."
 
@@ -430,55 +559,66 @@ msgstr "Konexio-errorea"
 
 #: includes/class-pn-cookies-manager-common.php:220
 msgid "Connection error: Could not connect to server"
-msgstr "Konexio errorea: Ezin izan da zerbitzarira konektatu"
+msgstr "Konexio-errorea: Ezin izan da zerbitzarira konektatu"
 
 #: includes/class-pn-cookies-manager-scanner.php:135
-msgid "Connects multiple page views by a user into a single session recording."
+msgid ""
+"Connects multiple page views by a user into a single session recording."
 msgstr ""
-"Erabiltzaile baten hainbat orrialde-ikuspegi saio bakarreko grabazio batean "
-"konektatzen ditu."
+"Konektatu erabiltzaile batek bisitatu dituen hainbat orrialde saio grabaketa"
+" bakarrean."
 
-#: includes/class-pn-cookies-manager-settings.php:909
+#: includes/class-pn-cookies-manager-settings.php:1048
 msgid "Consent Analytics"
-msgstr "Baimenaren analisiak"
+msgstr "Adostasunaren azterketa"
 
 #: includes/class-pn-cookies-manager-settings.php:582
 msgid "Consent cookie duration (days)"
-msgstr "Baimen-cookien iraupena (egunak)"
+msgstr "Adostasun cookiearen iraupena (egunak)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:193
+msgid "Consent log and audit trail"
+msgstr "Adostasun-erregistroa eta Ikuskaritza-pista"
+
+#: includes/class-pn-cookies-manager-analytics.php:682
+msgid "Consent Proof Log"
+msgstr "Adostasunaren egiaztagiriaren erregistroa"
 
 #: templates/pn-cookies-manager-banner.php:210
-#: includes/admin/class-pn-cookies-manager-admin.php:83
+#: includes/admin/class-pn-cookies-manager-admin.php:88
 msgid "Cookie"
 msgstr "Cookiea"
 
 #: includes/class-pn-cookies-manager-settings.php:430
 msgid "Cookie Banner"
-msgstr "Cookien pankarta"
+msgstr "Cookieen bannerra"
 
-#: templates/pn-cookies-manager-banner.php:151
-msgid "Cookie consent"
-msgstr "Cookien baimena"
+#: includes/class-pn-cookies-manager-tutorial.php:118
+msgid "Cookie Banner Setup"
+msgstr "Cookie pankartaren ezarpenak"
+
+#: includes/class-pn-cookies-manager-tutorial.php:154
+msgid "Cookie Categories"
+msgstr "Cookie-kategoriak"
+
+#: includes/class-pn-cookies-manager-tutorial.php:95
+msgid "Cookie categorization and management"
+msgstr "Cookieen kategorizazioa eta kudeaketa"
 
 #: includes/class-pn-cookies-manager-settings.php:855
 msgid "Cookie ID"
-msgstr "Cookiearen IDa"
+msgstr "cookie ID"
 
-#: includes/class-pn-cookies-manager-forms.php:798
+#: includes/class-pn-cookies-manager-forms.php:815
 #: includes/class-pn-cookies-manager-shortcodes.php:156
 #: includes/class-pn-cookies-manager-shortcodes.php:164
-#: includes/class-pn-cookies-manager-scanner.php:583
-#, fuzzy
-#| msgid "Cookie date"
+#: includes/class-pn-cookies-manager-scanner.php:588
 msgid "Cookie Name"
-msgstr "Cookiearen data"
-
-#: templates/pn-cookies-manager-banner.php:180
-msgid "Cookie preferences"
-msgstr "Cookien lehentasunak"
+msgstr "Cookiearen izena"
 
 #: includes/class-pn-cookies-manager-settings.php:808
 msgid "Cookie Registry"
-msgstr "Cookien Erregistroa"
+msgstr "Cookieen erregistroa"
 
 #: includes/class-pn-cookies-manager-settings.php:777
 #: includes/class-pn-cookies-manager-settings.php:795
@@ -489,105 +629,122 @@ msgstr "Cookie eskanerra"
 #: templates/pn-cookies-manager-banner.php:254
 #: includes/class-pn-cookies-manager-settings.php:663
 #: includes/public/class-pn-cookies-manager-public.php:103
-#: includes/admin/class-pn-cookies-manager-admin.php:80
+#: includes/admin/class-pn-cookies-manager-admin.php:85
 msgid "Cookie settings"
-msgstr "Cookien ezarpenak"
+msgstr "Cookie ezarpenak"
 
-#: includes/class-pn-cookies-manager-forms.php:819
+#: includes/class-pn-cookies-manager-forms.php:836
 msgid "Cookies Found"
 msgstr "Cookieak aurkitu dira"
 
-#: includes/class-pn-cookies-manager-settings.php:1059
-#: includes/class-pn-cookies-manager-settings.php:1060
+#: includes/class-pn-cookies-manager-settings.php:1198
+#: includes/class-pn-cookies-manager-settings.php:1199
 msgid "Cookies Manager"
-msgstr "Cookien kudeatzailea"
+msgstr "Cookie kudeatzailea"
 
-#: includes/class-pn-cookies-manager-analytics.php:461
+#: includes/class-pn-cookies-manager-analytics.php:653
 msgid "Cookies Manager - Analytics"
-msgstr "Cookien kudeatzailea - Analitika"
+msgstr "Cookie kudeatzailea - Analytics"
 
 #: includes/class-pn-cookies-manager-settings.php:819
 msgid ""
 "Cookies that enable enhanced functionality and personalization, such as "
 "language preferences or region."
 msgstr ""
-"Funtzionaltasun hobetua eta pertsonalizazioa ahalbidetzen dituzten cookieak, "
-"hala nola hizkuntza-lehentasunak edo eskualdea."
+"Funtzionalitate eta pertsonalizazio hobea ahalbidetzen duten cookieak, hala "
+"nola hizkuntza edo eskualdearen hobespenak."
 
 #: templates/pn-cookies-manager-banner.php:76
 #: includes/class-pn-cookies-manager-shortcodes.php:101
-#: includes/admin/class-pn-cookies-manager-admin.php:68
+#: includes/admin/class-pn-cookies-manager-admin.php:73
 msgid "Cookies that enable enhanced functionality and personalization."
 msgstr ""
-"Funtzionaltasun hobetua eta pertsonalizazioa ahalbidetzen duten cookieak."
+"Funtzionalitate eta pertsonalizazio hobea ahalbidetzen duten cookieak."
 
 #: includes/class-pn-cookies-manager-settings.php:823
 msgid ""
-"Cookies used to collect information about how visitors use the website, such "
-"as Google Analytics."
+"Cookies used to collect information about how visitors use the website, such"
+" as Google Analytics."
 msgstr ""
-"Cookieak bisitariek webgunea nola erabiltzen duten jakiteko erabiltzen dira, "
-"hala nola Google Analytics."
+"Bisitariek webgunea nola erabiltzen dutenari buruzko informazioa biltzeko "
+"erabiltzen diren cookieak, adibidez, Google Analytics."
 
 #: templates/pn-cookies-manager-banner.php:81
 #: includes/class-pn-cookies-manager-shortcodes.php:105
-#: includes/admin/class-pn-cookies-manager-admin.php:69
-msgid "Cookies used to collect information about how visitors use the website."
+#: includes/admin/class-pn-cookies-manager-admin.php:74
+msgid ""
+"Cookies used to collect information about how visitors use the website."
 msgstr ""
-"Cookieak bisitariek webgunea nola erabiltzen duten jakiteko informazioa "
-"biltzeko erabiltzen dira."
+"Bisitariek webgunea nola erabiltzen dutenari buruzko informazioa biltzeko "
+"erabiltzen diren cookieak."
 
 #: includes/class-pn-cookies-manager-settings.php:831
 msgid ""
-"Cookies used to deliver relevant ads and track ad campaign performance, such "
-"as Facebook Pixel."
+"Cookies used to deliver relevant ads and track ad campaign performance, such"
+" as Facebook Pixel."
 msgstr ""
-"Iragarki garrantzitsuak emateko eta iragarki-kanpainen errendimendua "
-"jarraitzeko erabiltzen diren cookieak, hala nola Facebook Pixel."
+"Iragarki garrantzitsuak emateko eta publizitate-kanpainen errendimendua "
+"jarraitzeko erabiltzen diren cookieak, adibidez, Facebook Pixel."
 
 #: templates/pn-cookies-manager-banner.php:91
 #: includes/class-pn-cookies-manager-shortcodes.php:113
-#: includes/admin/class-pn-cookies-manager-admin.php:71
+#: includes/admin/class-pn-cookies-manager-admin.php:76
 msgid "Cookies used to deliver relevant ads and track campaign performance."
 msgstr ""
-"Cookieak iragarki garrantzitsuak emateko eta kanpainen errendimendua "
-"jarraitzeko erabiltzen dira."
+"Iragarki garrantzitsuak emateko eta kanpainaren errendimendua jarraitzeko "
+"erabiltzen diren cookieak."
 
 #: includes/class-pn-cookies-manager-settings.php:827
 msgid ""
-"Cookies used to monitor and improve the performance and speed of the website."
+"Cookies used to monitor and improve the performance and speed of the "
+"website."
 msgstr ""
-"Webgunearen errendimendua eta abiadura kontrolatu eta hobetzeko erabiltzen "
-"diren cookieak."
+"Webgunearen errendimendua eta abiadura kontrolatzeko eta hobetzeko "
+"erabiltzen diren cookieak."
 
 #: templates/pn-cookies-manager-banner.php:86
 #: includes/class-pn-cookies-manager-shortcodes.php:109
-#: includes/admin/class-pn-cookies-manager-admin.php:70
+#: includes/admin/class-pn-cookies-manager-admin.php:75
 msgid "Cookies used to monitor and improve website performance."
 msgstr ""
-"Webgunearen errendimendua kontrolatu eta hobetzeko erabiltzen diren cookieak."
+"Webgunearen errendimendua kontrolatzeko eta hobetzeko erabiltzen diren "
+"cookieak."
 
 #: includes/class-pn-cookies-manager-common.php:205
 msgid "Copied"
-msgstr "Kopiatu da"
+msgstr "Kopiatua"
 
-#: includes/class-pn-cookies-manager-settings.php:1123
+#: includes/class-pn-cookies-manager-scanner.php:652
+msgid "Could not resolve the hostname to an IP address."
+msgstr "Ezin izan da ostalari-izena IP helbide batera ebatzi."
+
+#: includes/class-pn-cookies-manager-settings.php:1269
 msgid "CRM, funnels, contact messages, WhatsApp & Instagram AI."
-msgstr "CRM, funnelak, kontaktu mezuak, WhatsApp eta Instagram AI."
+msgstr ""
+"CRM, bihurketa-inbutuak, harremanetarako mezuak, AI WhatsApp eta "
+"Instagramerako."
 
-#: includes/class-pn-cookies-manager-analytics.php:324
-#: includes/class-pn-cookies-manager-analytics.php:419
+#: includes/class-pn-cookies-manager-analytics.php:490
+#: includes/class-pn-cookies-manager-analytics.php:585
 msgid "Custom"
 msgstr "Pertsonalizatua"
 
 #. %d: number of custom consent actions
-#: includes/class-pn-cookies-manager-analytics.php:407
+#: includes/class-pn-cookies-manager-analytics.php:573
 msgid "Custom: %d"
 msgstr "Pertsonalizatua: %d"
 
+#: includes/class-pn-cookies-manager-tutorial.php:94
+msgid "Customizable cookie consent banner"
+msgstr "Pertsonaliza daitekeen cookieen baimenaren pankarta"
+
+#: includes/class-pn-cookies-manager-tutorial.php:126
+msgid "Customize colors, fonts and styles"
+msgstr "Pertsonalizatu koloreak, letra-tipoak eta estiloak."
+
 #: includes/class-pn-cookies-manager-settings.php:678
 msgid "Customize the banner color scheme."
-msgstr "Pertsonalizatu bannerren kolore-eskema."
+msgstr "Pertsonalizatu pankartaren kolore-eskema."
 
 #: includes/class-pn-cookies-manager-settings.php:600
 msgid ""
@@ -595,43 +752,46 @@ msgid ""
 "texts. If you enter a custom value, it will be displayed as-is and will not "
 "be translated."
 msgstr ""
-"Pertsonalizatu banner testuak. Utzi hutsik itzul daitezkeen testu "
-"lehenetsiak erabiltzeko. Balio pertsonalizatu bat sartzen baduzu, dagoen "
-"bezala bistaratuko da eta ez da itzuliko."
+"Pertsonalizatu pankartaren testuak. Utzi eremu hau hutsik lehenetsitako "
+"testu itzulgarriak erabiltzeko. Balio pertsonalizatu bat sartzen baduzu, "
+"dagoen bezala bistaratuko da eta ez da itzuliko."
 
-#: includes/class-pn-cookies-manager-analytics.php:363
+#: includes/class-pn-cookies-manager-analytics.php:529
 msgid "Daily Trend"
 msgstr "Eguneroko joera"
 
-#: includes/class-pn-cookies-manager-forms.php:818
+#: includes/class-pn-cookies-manager-forms.php:835
 msgid "Date & Time"
 msgstr "Data eta ordua"
 
+#: includes/class-pn-cookies-manager-analytics.php:695
+msgid "days"
+msgstr "egunak"
+
 #: includes/class-pn-cookies-manager-settings.php:643
 msgid "Default: \"Accept all\" (translatable)."
-msgstr "Berezkoa: \"Onartu dena\" (itzulgarria)."
+msgstr "Lehenetsia: \"Onartu guztiak\" (itzulgarria)."
 
 #: includes/class-pn-cookies-manager-settings.php:665
 msgid "Default: \"Cookie settings\" (translatable)."
-msgstr "Berezkoa: \"Cookie ezarpenak\" (itzulgarria)."
+msgstr "Lehenetsia: \"Cookieen ezarpenak\" (itzulgarria)."
 
 #: includes/class-pn-cookies-manager-settings.php:654
 msgid "Default: \"Reject all\" (translatable)."
-msgstr "Berezkoa: \"Guztiak baztertu\" (itzulgarria)."
+msgstr "Lehenetsia: \"Dena baztertu\" (itzulgarria)."
 
 #: includes/class-pn-cookies-manager-settings.php:621
-msgid ""
-"Default: \"We use cookies to improve your experience...\" (translatable)."
+msgid "Default: \"We use cookies to improve your experience...\" (translatable)."
 msgstr ""
-"Berezkoa: \"Cookieak erabiltzen ditugu zure esperientzia hobetzeko...\" "
+"Lehenetsia: \"Cookieak erabiltzen ditugu zure esperientzia hobetzeko...\" "
 "(itzulgarria)."
 
 #: includes/class-pn-cookies-manager-settings.php:611
 msgid "Default: \"We use cookies\" (translatable)."
-msgstr "Berezkoa: \"Cookieak erabiltzen ditugu\" (itzulgarria)."
+msgstr "Lehenetsia: \"Cookieak erabiltzen ditugu\" (itzulgarria)."
 
-#: includes/class-pn-cookies-manager-forms.php:850
-#: includes/admin/class-pn-cookies-manager-admin.php:113
+#: includes/class-pn-cookies-manager-forms.php:867
+#: includes/admin/class-pn-cookies-manager-admin.php:118
 msgid "Delete"
 msgstr "Ezabatu"
 
@@ -643,304 +803,379 @@ msgstr "Deskribatu cookie honen helburua."
 #: includes/class-pn-cookies-manager-settings.php:870
 #: includes/class-pn-cookies-manager-shortcodes.php:158
 #: includes/class-pn-cookies-manager-shortcodes.php:170
-#: includes/admin/class-pn-cookies-manager-admin.php:85
+#: includes/admin/class-pn-cookies-manager-admin.php:90
 msgid "Description"
 msgstr "Deskribapena"
 
 #: includes/class-pn-cookies-manager-settings.php:542
-#: includes/class-pn-cookies-manager-settings.php:927
+#: includes/class-pn-cookies-manager-settings.php:1066
 msgid "Design"
 msgstr "Diseinua"
 
 #: includes/class-pn-cookies-manager-settings.php:552
 msgid "Display a dark overlay behind the banner to focus user attention."
 msgstr ""
-"Erakutsi gainjartze ilun bat banneraren atzean erabiltzailearen arreta "
-"erakartzeko."
+"Erakutsi pankartaren atzean gainjarri ilun bat erabiltzailearen arreta "
+"bideratzeko."
 
 #: templates/pn-cookies-manager-banner.php:211
-#: includes/class-pn-cookies-manager-forms.php:800
+#: includes/class-pn-cookies-manager-forms.php:817
 #: includes/class-pn-cookies-manager-settings.php:863
 #: includes/class-pn-cookies-manager-shortcodes.php:157
 #: includes/class-pn-cookies-manager-shortcodes.php:167
-#: includes/class-pn-cookies-manager-scanner.php:585
-#: includes/admin/class-pn-cookies-manager-admin.php:84
+#: includes/class-pn-cookies-manager-scanner.php:590
+#: includes/admin/class-pn-cookies-manager-admin.php:89
 msgid "Duration"
 msgstr "Iraupena"
 
 #: includes/class-pn-cookies-manager-settings.php:864
 msgid "e.g. 2 years, 30 days, session"
-msgstr "adibidez, 2 urte, 30 egun, saioa"
+msgstr "or. adib. 2 urte, 30 egun, saioa"
 
-#: includes/class-pn-cookies-manager-forms.php:441
+#: includes/class-pn-cookies-manager-forms.php:458
 #: includes/class-pn-cookies-manager-common.php:194
 msgid "Edit audio"
 msgstr "Editatu audioa"
 
-#: includes/class-pn-cookies-manager-forms.php:441
+#: includes/class-pn-cookies-manager-forms.php:458
 #: includes/class-pn-cookies-manager-common.php:195
 msgid "Edit audios"
 msgstr "Editatu audioak"
 
-#: includes/class-pn-cookies-manager-forms.php:462
+#: includes/class-pn-cookies-manager-tutorial.php:128
+msgid "Edit consent messages and button labels"
+msgstr "Editatu baimen-mezuak eta botoien etiketak."
+
+#: includes/class-pn-cookies-manager-forms.php:479
 #: includes/class-pn-cookies-manager-common.php:198
 msgid "Edit file"
 msgstr "Editatu fitxategia"
 
-#: includes/class-pn-cookies-manager-forms.php:462
+#: includes/class-pn-cookies-manager-forms.php:479
 #: includes/class-pn-cookies-manager-common.php:199
 msgid "Edit files"
 msgstr "Editatu fitxategiak"
 
-#: includes/class-pn-cookies-manager-forms.php:399
+#: includes/class-pn-cookies-manager-forms.php:416
 #: includes/class-pn-cookies-manager-common.php:186
 msgid "Edit image"
 msgstr "Editatu irudia"
 
-#: includes/class-pn-cookies-manager-forms.php:399
+#: includes/class-pn-cookies-manager-forms.php:416
 #: includes/class-pn-cookies-manager-common.php:187
 msgid "Edit images"
 msgstr "Editatu irudiak"
 
-#: includes/class-pn-cookies-manager-forms.php:420
+#: includes/class-pn-cookies-manager-forms.php:437
 #: includes/class-pn-cookies-manager-common.php:190
 msgid "Edit video"
 msgstr "Editatu bideoa"
 
-#: includes/class-pn-cookies-manager-forms.php:420
+#: includes/class-pn-cookies-manager-forms.php:437
 #: includes/class-pn-cookies-manager-common.php:191
 msgid "Edit videos"
 msgstr "Editatu bideoak"
 
-#: includes/class-pn-cookies-manager-settings.php:1130
+#: includes/class-pn-cookies-manager-settings.php:1276
 msgid "Email campaigns, automations, SMTP and newsletter management."
-msgstr "E-posta kanpainak, automatizazioak, SMTP eta buletin kudeaketa."
+msgstr ""
+"Posta elektronikoko kanpainak, automatizazioak, SMTP eta buletinen "
+"kudeaketa."
 
-#: includes/class-pn-cookies-manager-settings.php:910
+#: includes/class-pn-cookies-manager-settings.php:1049
 msgid ""
 "Enable consent analytics to track user cookie preferences (accept, reject, "
 "custom). When disabled, consent clicks will not be recorded and the "
 "Analytics submenu will be hidden."
 msgstr ""
-"Gaitu baimen-analisiak erabiltzaileen cookien lehentasunak jarraitzeko "
-"(onartu, baztertu, pertsonalizatua). Desgaituta dagoenean, baimen-klikak ez "
-"dira grabatuko eta Analitiken azpimenua ezkutatuta egongo da."
+"Gaitu baimenaren analisiak erabiltzailearen cookie-hobespenen jarraipena "
+"egiteko (onartu, baztertu, pertsonalizatu). Desgaituta dagoenean, baimen-"
+"klikak ez dira erregistratuko eta Analytics azpimenua ezkutatu egingo da."
 
-#: includes/class-pn-cookies-manager-settings.php:900
+#: includes/class-pn-cookies-manager-settings.php:1039
 msgid ""
 "Enable Google Additional Consent Mode (v2). When active, the plugin will "
 "send consent signals (ad_storage, analytics_storage, ad_user_data, "
 "ad_personalization) to Google services based on user preferences."
 msgstr ""
-"Gaitu Google-ren Baimen Gehigarriaren Modua (2. bertsioa). Aktibo dagoenean, "
-"pluginak baimen-seinaleak (ad_storage, analytics_storage, ad_user_data, "
-"ad_personalization) bidaliko dizkie Google-ren zerbitzuei, erabiltzailearen "
-"lehentasunen arabera."
+"Gaitu Google-ren baimen gehigarriaren modua (v2). Aktibatuta dagoenean, "
+"pluginak baimen-seinaleak bidaliko ditu (ad_storage, analytics_storage, "
+"ad_user_data, ad_personalization) Google zerbitzuetara erabiltzailearen "
+"hobespenetan oinarrituta."
 
-#: includes/class-pn-cookies-manager-settings.php:1205
+#: includes/class-pn-cookies-manager-settings.php:900
+msgid "Enable script blocking"
+msgstr "Gaitu scripten blokeoa"
+
+#: includes/class-pn-cookies-manager-settings.php:1351
 msgid "Enhance your workflow with these companion plugins."
-msgstr "Hobetu zure lan-fluxua plugin osagarri hauekin."
+msgstr "Optimizatu zure lan-fluxua plugin osagarri hauekin."
+
+#: includes/class-pn-cookies-manager-tutorial.php:190
+msgid ""
+"Ensure your website meets GDPR and other privacy regulations with built-in "
+"compliance features."
+msgstr ""
+"Ziurtatu zure webguneak GDPR eta beste pribatutasun-arau batzuk betetzen "
+"dituela betetze-eginbide integratuak dituena."
 
 #: includes/class-pn-cookies-manager-scanner.php:114
 msgid "Ensures data from subsequent visits is attributed to the same user."
 msgstr ""
-"Ondorengo bisiten datuak erabiltzaile berari egozten zaizkiola ziurtatzen du."
+"Ondorengo bisitetako datuak erabiltzaile berari egozten zaizkiola ziurtatzen"
+" du."
 
-#: includes/class-pn-cookies-manager-settings.php:1281
+#: includes/class-pn-cookies-manager-settings.php:1428
 msgid "Error activating plugin."
-msgstr "Errore bat gertatu da plugina aktibatzean."
+msgstr "Errore bat gertatu da plugina aktibatzen."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:115
+#: includes/admin/class-pn-cookies-manager-admin.php:120
 msgid "Error deleting scan."
-msgstr "Errorea eskaneatzea ezabatzean."
+msgstr "Ezin izan da eskaneatzea ezabatu."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:104
+#: includes/admin/class-pn-cookies-manager-admin.php:109
 msgid "Error exporting scan results."
-msgstr "Errorea eskaneatze-emaitzak esportatzean."
+msgstr "Errore bat gertatu da eskaneaketa-emaitzak esportatzean."
 
-#: includes/class-pn-cookies-manager-settings.php:1277
+#: includes/class-pn-cookies-manager-settings.php:1424
 msgid "Error exporting settings."
-msgstr "Errorea ezarpenak esportatzean."
+msgstr "Errore bat gertatu da konfigurazioa esportatzean."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:106
+#: includes/admin/class-pn-cookies-manager-admin.php:111
 msgid "Error importing cookies to registry."
-msgstr "Errorea cookieak erregistrora inportatzean."
+msgstr "Errore bat gertatu da cookieak erregistrora inportatzean."
 
-#: includes/class-pn-cookies-manager-settings.php:1275
+#: includes/class-pn-cookies-manager-settings.php:1422
 msgid "Error importing settings."
-msgstr "Errorea ezarpenak inportatzean."
+msgstr "Errore bat gertatu da konfigurazioa inportatzean."
 
 #: includes/class-pn-cookies-manager-common.php:218
 msgid "Error in transcription"
-msgstr "Transkripzioan egindako errorea"
+msgstr "Transkripzio-errorea"
 
-#: includes/class-pn-cookies-manager-settings.php:1280
+#: includes/class-pn-cookies-manager-settings.php:1427
 msgid "Error installing plugin."
-msgstr "Errorea plugina instalatzean."
+msgstr "Errore bat gertatu da plugina instalatzean."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:116
+#: includes/admin/class-pn-cookies-manager-admin.php:121
 msgid "Error loading scan results."
-msgstr "Errorea eskaneatzearen emaitzak kargatzean."
+msgstr "Errore bat gertatu da azterketa-emaitzak kargatzean."
 
 #: includes/class-pn-cookies-manager-common.php:224
 msgid "Error processing audio"
-msgstr "Errorea audioa prozesatzean"
+msgstr "Errore bat gertatu da audioa prozesatzen"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:87
+#: includes/admin/class-pn-cookies-manager-admin.php:92
 msgid "Error saving options. Please try again."
-msgstr "Aukerak gordetzean errore bat izan da. Saiatu berriro."
+msgstr "Errore bat gertatu da aukerak gordetzean. Saiatu berriro."
 
 #: includes/class-pn-cookies-manager-common.php:212
 msgid "Error: Could not access microphone"
-msgstr "Errorea: Ezin izan da mikrofonora sartu"
+msgstr "Errorea: ezin izan da mikrofonoa atzitu"
 
-#: includes/class-pn-cookies-manager-scanner.php:329
+#: includes/class-pn-cookies-manager-scanner.php:334
 msgid "Essential cookie required for the website to function properly."
-msgstr "Webguneak behar bezala funtziona dezan beharrezkoa den cookiea."
+msgstr ""
+"Webgunearen funtzionamendu egokirako beharrezkoa den ezinbesteko cookiea."
+
+#: includes/class-pn-cookies-manager-tutorial.php:162
+msgid "Essential cookies (always active)"
+msgstr "Funtsezko cookieak (beti aktibo)"
 
 #: includes/class-pn-cookies-manager-settings.php:815
 msgid ""
 "Essential cookies required for the website to function. These cannot be "
 "disabled by users."
 msgstr ""
-"Webguneak funtzionatzeko beharrezkoak diren cookieak. Erabiltzaileek ezin "
-"dituzte desgaitu."
+"Webgunearen funtzionamendurako ezinbestekoak diren cookieak. Erabiltzaileek "
+"ezin dituzte desaktibatu."
 
 #: templates/pn-cookies-manager-banner.php:71
 #: includes/class-pn-cookies-manager-shortcodes.php:97
-#: includes/admin/class-pn-cookies-manager-admin.php:67
+#: includes/admin/class-pn-cookies-manager-admin.php:72
 msgid ""
 "Essential cookies required for the website to function. These cannot be "
 "disabled."
 msgstr ""
-"Webguneak funtzionatzeko beharrezkoak diren cookieak. Ezin dira desgaitu."
+"Webgunearen funtzionamendurako ezinbestekoak diren cookieak. Ezin dira "
+"desgaitu."
 
-#: includes/class-pn-cookies-manager-forms.php:785
+#: includes/class-pn-cookies-manager-analytics.php:688
+#: includes/class-pn-cookies-manager-forms.php:802
 msgid "Export CSV"
 msgstr "Esportatu CSV"
 
-#: includes/class-pn-cookies-manager-settings.php:1186
+#: includes/class-pn-cookies-manager-settings.php:1332
 msgid "Export settings"
-msgstr "Esportazio ezarpenak"
+msgstr "Esportatu ezarpenak"
 
 #: includes/class-pn-cookies-manager-settings.php:150
 msgid ""
-"Facebook Pixel cookie used to deliver, measure, and improve the relevance of "
-"ads."
+"Facebook Pixel cookie used to deliver, measure, and improve the relevance of"
+" ads."
 msgstr ""
-"Facebook Pixel cookiea iragarkien garrantzia emateko, neurtzeko eta "
-"hobetzeko erabiltzen da."
+"Iragarkien garrantzia emateko, neurtzeko eta hobetzeko erabiltzen den "
+"Facebook pixel cookiea."
 
-#: includes/class-pn-cookies-manager-ajax.php:448
+#: includes/class-pn-cookies-manager-ajax.php:458
 msgid "Failed to delete scan."
-msgstr "Eskaneatzea ezabatzea huts egin da."
+msgstr "Ezin izan da eskaneatzea ezabatu."
 
-#: includes/class-pn-cookies-manager-ajax.php:380
+#: includes/class-pn-cookies-manager-ajax.php:390
 msgid "Failed to export scan results."
-msgstr "Eskaneatzearen emaitzak esportatzea huts egin da."
+msgstr "Ezin izan dira eskaneatu emaitzak esportatu."
+
+#: includes/class-pn-cookies-manager-tutorial.php:227
+msgid "Fine-tune settings as needed"
+msgstr "Doitu ezarpenak behar den moduan."
+
+#: includes/class-pn-cookies-manager-tutorial.php:245
+msgid "Finish Tutorial"
+msgstr "Amaitu tutoriala"
 
 #: includes/class-pn-cookies-manager-settings.php:513
 msgid "Floating card"
-msgstr "Txartel flotatzailea"
+msgstr "txartel flotagarria"
 
 #: includes/class-pn-cookies-manager-settings.php:511
 msgid "Full-width bar"
 msgstr "Zabalera osoko barra"
 
 #: templates/pn-cookies-manager-banner.php:75
-#: includes/class-pn-cookies-manager-analytics.php:304
+#: includes/class-pn-cookies-manager-analytics.php:470
 #: includes/class-pn-cookies-manager-settings.php:818
-#: includes/admin/class-pn-cookies-manager-admin.php:68
+#: includes/admin/class-pn-cookies-manager-admin.php:73
 msgid "Functional"
 msgstr "Funtzionala"
+
+#: includes/class-pn-cookies-manager-tutorial.php:165
+msgid "Functional and preference cookies"
+msgstr "Cookie funtzionalak eta hobespenak"
+
+#: includes/class-pn-cookies-manager-settings.php:939
+msgid "Functional blocking patterns"
+msgstr "Blokeo-eredu funtzionalak"
 
 #: includes/class-pn-cookies-manager-shortcodes.php:100
 msgid "Functional Cookies"
 msgstr "Cookie funtzionalak"
 
+#: includes/class-pn-cookies-manager-tutorial.php:96
+msgid "GDPR and privacy regulation compliance"
+msgstr "GDPR eta pribatutasuna betetzea"
+
+#: includes/class-pn-cookies-manager-tutorial.php:184
+msgid "GDPR Compliance"
+msgstr "GDPR betetzea"
+
+#: includes/class-pn-cookies-manager-tutorial.php:192
+msgid "GDPR-compliant consent mechanisms"
+msgstr "GDPR-rekin bat datozen baimen-mekanismoak"
+
+#: includes/class-pn-cookies-manager-settings.php:1001
+msgid "Geolocation fallback"
+msgstr "Geokokapen sistema alternatiboa"
+
+#: includes/class-pn-cookies-manager-tutorial.php:103
+msgid "Get Started"
+msgstr "Hasi"
+
+#: includes/class-pn-cookies-manager-settings.php:992
+msgid "Global Privacy Control (GPC)"
+msgstr "Pribatutasun Kontrol Globala (GPC)"
+
 #: includes/class-pn-cookies-manager-settings.php:174
 msgid ""
-"Google Ads conversion tracking cookie used to measure ad effectiveness after "
-"a user clicks an ad."
+"Google Ads conversion tracking cookie used to measure ad effectiveness after"
+" a user clicks an ad."
 msgstr ""
-"Google Ads-en bihurketa-jarraipen cookiea, erabiltzaile batek iragarki "
-"batean klik egin ondoren iragarkien eraginkortasuna neurtzeko erabiltzen "
-"dena."
+"Erabiltzaile batek iragarki batean klik egin ondoren iragarkien "
+"eraginkortasuna neurtzeko erabiltzen den Google Ads bihurketen jarraipena "
+"egiteko cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:144
 msgid "Google Ads cookie used to store and track conversions."
 msgstr ""
-"Google Ads cookiea bihurketak gordetzeko eta jarraitzeko erabiltzen da."
+"Bihurketak gordetzeko eta jarraitzeko erabiltzen den Google Ads cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:98
 msgid "Google Analytics 4 cookie used to persist session state."
-msgstr "Google Analytics 4 cookiea saioaren egoera mantentzeko erabiltzen da."
+msgstr "Google Analytics 4 cookiea saioaren egoera gordetzeko erabiltzen da."
 
 #: includes/class-pn-cookies-manager-settings.php:92
 msgid ""
 "Google Analytics cookie used to distinguish unique users by assigning a "
 "randomly generated number."
 msgstr ""
-"Google Analytics-en cookiea ausaz sortutako zenbaki bat esleituz "
-"erabiltzaile bakarrak bereizteko erabiltzen da."
+"Google Analytics cookiea erabiltzaile bakarrak bereizteko erabiltzen da "
+"ausaz sortutako zenbaki bat esleituz."
 
 #: includes/class-pn-cookies-manager-settings.php:104
 msgid ""
 "Google Analytics cookie used to distinguish users. Expires after 24 hours."
 msgstr ""
-"Google Analytics-en cookiea erabiltzaileak bereizteko erabiltzen da. 24 ordu "
-"igaro ondoren iraungitzen da."
+"Erabiltzaileak bereizteko erabiltzen den Google Analytics cookiea. 24 ordu "
+"igaro ondoren iraungiko da."
 
 #: includes/class-pn-cookies-manager-settings.php:110
 msgid ""
 "Google Analytics cookie used to throttle request rate, limiting data "
 "collection on high traffic sites."
 msgstr ""
-"Google Analytics cookiea eskaeren tasa mugatzeko erabiltzen da, trafiko "
-"handiko guneetan datuen bilketa mugatuz."
+"Google Analytics cookie-a eskaera-tasa mugatzeko erabiltzen da, trafiko "
+"handiko guneetan datu bilketa mugatzen duena."
 
-#: includes/class-pn-cookies-manager-settings.php:899
+#: includes/class-pn-cookies-manager-settings.php:962
+msgid "Google Consent Mode type"
+msgstr "Google baimen-modu mota"
+
+#: includes/class-pn-cookies-manager-settings.php:1038
 msgid "Google Consent Mode v2"
-msgstr "Google Baimen Modua v2"
+msgstr "Google baimen modua v2"
 
 #: includes/class-pn-cookies-manager-settings.php:180
 msgid ""
-"Google Display & Video 360 cookie used to track conversions from display ads."
+"Google Display & Video 360 cookie used to track conversions from display "
+"ads."
 msgstr ""
-"Google Display & Video 360 cookiea iragarki bistaratzaileetatik lortutako "
-"bihurketak jarraitzeko erabiltzen da."
+"Google Display & Video 360 cookiea bistaratzeko iragarkien bihurketen "
+"jarraipena egiteko erabiltzen da."
 
-#: includes/class-pn-cookies-manager-scanner.php:433
+#: includes/class-pn-cookies-manager-scanner.php:438
 msgid "Google Maps cookie for preferences and functionality."
-msgstr "Google Maps-en cookiea lehentasunetarako eta funtzionaltasunerako."
+msgstr "Hobespenetarako eta funtzionalitateetarako Google Maps cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:186
 msgid ""
-"Google Merchant Center cookie used to store and track conversion information "
-"for Shopping campaigns."
+"Google Merchant Center cookie used to store and track conversion information"
+" for Shopping campaigns."
 msgstr ""
-"Google Merchant Center cookiea erosketa kanpainen bihurketa-informazioa "
-"gordetzeko eta jarraitzeko erabiltzen da."
+"Erosketa kanpainetako bihurketa-informazioa gordetzeko eta jarraitzeko "
+"erabiltzen den Google Merchant Center cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:192
 msgid ""
 "Google Merchant Center cookie used to store click information from Google "
 "Shopping free listings."
 msgstr ""
-"Google Merchant Center cookiea Google Shopping doako zerrendetako klik "
-"egiteko informazioa gordetzeko erabiltzen da."
+"Google Merchant Center cookie-a doako Google Shopping zerrendetarako kliken "
+"informazioa gordetzeko erabiltzen da."
 
 #: includes/class-pn-cookies-manager-settings.php:561
 msgid ""
 "Hide cookie categories that have no cookies registered in the Cookie "
 "Registry."
 msgstr ""
-"Ezkutatu Cookie Erregistroan cookierik erregistratuta ez duten cookie "
+"Ezkutatu Cookie-erregistroan cookie-ak erregistratuta ez dituzten cookie-"
 "kategoriak."
 
 #: includes/class-pn-cookies-manager-settings.php:560
 msgid "Hide empty categories"
-msgstr "Ezkutatu kategoria hutsak"
+msgstr "Ezkutatu hutsik dauden kategoriak"
+
+#: includes/class-pn-cookies-manager-settings.php:1227
+msgid "Hide image"
+msgstr "Ezkutatu irudia"
 
 #: includes/class-pn-cookies-manager-scanner.php:121
 msgid ""
@@ -952,46 +1187,62 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:313
 msgid "Home"
-msgstr "Etxea"
+msgstr "Hasiera"
 
 #: includes/class-pn-cookies-manager-settings.php:522
 msgid "Horizontal alignment"
-msgstr "Lerrokatze horizontala"
+msgstr "Lerrokadura horizontala"
 
 #: includes/class-pn-cookies-manager-settings.php:465
 msgid "Horizontal position"
-msgstr "Posizio horizontala"
+msgstr "posizio horizontala"
 
 #: includes/class-pn-cookies-manager-settings.php:523
 msgid "Horizontal position for compact box and floating card layouts."
 msgstr ""
-"Kutxa trinko eta txartel mugikorren diseinuetarako posizio horizontala."
+"Kokapen horizontala kutxa trinkoen diseinuetarako eta txartel "
+"flotagarrietarako."
 
 #: includes/class-pn-cookies-manager-settings.php:118
 msgid ""
 "Hotjar cookie that ensures data from subsequent visits is attributed to the "
 "same user."
 msgstr ""
-"Hotjar cookiea, hurrengo bisiten datuak erabiltzaile berari egozten "
-"zaizkiola ziurtatzen duena."
+"Ondorengo bisitetako datuak erabiltzaile berari egozten zaizkiola ziurtatzen"
+" duen Hotjar cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:124
 msgid ""
 "Hotjar cookie that holds current session data to ensure subsequent requests "
 "are attributed to the same session."
 msgstr ""
-"Hotjar cookiea, uneko saioko datuak gordetzen dituena, ondorengo eskaerak "
+"Hotjar cookie-a, uneko saioko datuak gordetzen dituena, ondorengo eskaerak "
 "saio berari egozten zaizkiola ziurtatzeko."
 
 #: includes/class-pn-cookies-manager-settings.php:587
 msgid ""
 "How many days the user consent cookie is stored. The GDPR (via CNIL/EDPB "
-"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days "
-"(6 months)."
+"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days"
+" (6 months)."
 msgstr ""
-"Erabiltzailearen baimen-cookiea zenbat egunez gordetzen den. GDPRk "
-"(CNIL/EDPB jarraibideen bidez) gehienez 13 hilabete (~395 egun) gomendatzen "
-"ditu. Lehenetsia: 182 egun (6 hilabete)."
+"Zenbat egun gordetzen den erabiltzailearen baimenaren cookiea. GDPRk "
+"(CNIL/EDPB jarraibideen arabera) gehienez 13 hilabete (395 egun gutxi "
+"gorabehera) gomendatzen ditu. Lehenetsitako balioa: 182 egun (6 hilabete)."
+
+#: includes/class-pn-cookies-manager-settings.php:977
+msgid ""
+"How to handle consent defaults based on user region. Strict: all denied "
+"everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted"
+" everywhere."
+msgstr ""
+"Nola kudeatu lehenetsitako baimenak erabiltzailearen eskualdean oinarrituta."
+" Zorrotza: nonahi ukatua. Mistoa: EB/EEEan ukatua, beste nonbait emana. "
+"Barkamena: nonahi emana."
+
+#: includes/class-pn-cookies-manager-settings.php:1002
+msgid "How to handle consent when user region cannot be detected."
+msgstr ""
+"Nola kudeatu baimena erabiltzailearen eskualdea detektatu ezin denean."
 
 #. Author URI of the plugin
 msgid "https://padresenlanube.com/"
@@ -1001,66 +1252,78 @@ msgstr "https://padresenlanube.com/"
 msgid "https://padresenlanube.com/plugins/pn-cookies-manager/"
 msgstr "https://padresenlanube.com/plugins/pn-cookies-manager/"
 
-#: includes/class-pn-cookies-manager-scanner.php:459
+#: includes/class-pn-cookies-manager-scanner.php:464
 msgid "HubSpot form tracking cookie to identify visitors."
-msgstr "HubSpot formularioen jarraipen-cookiea bisitariak identifikatzeko."
+msgstr ""
+"HubSpot inprimakiaren jarraipenaren cookiea bisitariak identifikatzeko."
 
 #: includes/class-pn-cookies-manager-settings.php:443
 msgid "Icon Position"
 msgstr "Ikonoaren posizioa"
 
-#: includes/class-pn-cookies-manager-settings.php:920
+#: includes/class-pn-cookies-manager-settings.php:1059
 msgid ""
 "If you activate this option the plugin will remove all options on "
 "deactivation. Please, be careful. This process cannot be undone."
 msgstr ""
-"Aukera hau aktibatzen baduzu, pluginak aukera guztiak kenduko ditu "
-"desaktibazioan. Kontuz ibili, mesedez. Prozesu hau ezin da desegin."
+"Aukera hau gaitzen baduzu, pluginak aukera guztiak kenduko ditu desaktibatu "
+"ondoren. Kontuz ibili. Prozesu hau itzulezina da."
 
-#: includes/class-pn-cookies-manager-settings.php:1181
+#: includes/class-pn-cookies-manager-settings.php:1327
 msgid "Import settings"
 msgstr "Inportatu ezarpenak"
 
-#: includes/class-pn-cookies-manager-forms.php:781
-#: includes/admin/class-pn-cookies-manager-admin.php:108
+#: includes/class-pn-cookies-manager-forms.php:798
+#: includes/admin/class-pn-cookies-manager-admin.php:113
 msgid "Import to Registry"
-msgstr "Inportatu Erregistrora"
+msgstr "Inportatu erregistrora"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:107
+#: includes/class-pn-cookies-manager-tutorial.php:200
+msgid "Important:"
+msgstr "Garrantzitsua:"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:112
 msgid "Importing..."
-msgstr "Inportatzen..."
+msgstr "Inportatzailea..."
 
 #: includes/class-pn-cookies-manager-settings.php:46
 msgid ""
-"Indicates when a user is logged in and who they are, for WordPress interface "
-"customization."
+"Indicates when a user is logged in and who they are, for WordPress interface"
+" customization."
 msgstr ""
-"Erabiltzaile bat noiz hasi den saioa eta nor den adierazten du, WordPress "
-"interfazearen pertsonalizaziorako."
+"Erabiltzaile bat noiz hasita dagoen eta nor den adierazten du, WordPress "
+"interfazea pertsonalizatzeko."
 
 #: includes/class-pn-cookies-manager-scanner.php:163
 msgid "Indicates when a user is logged in and who they are."
-msgstr "Erabiltzaile bat noiz hasi den saioa eta nor den adierazten du."
+msgstr "Erabiltzaile bat noiz hasita dagoen eta nor den adierazten du."
 
-#: includes/class-pn-cookies-manager-settings.php:1237
+#: includes/class-pn-cookies-manager-analytics.php:683
+msgid ""
+"Individual consent records for compliance proof. Data is hashed for privacy."
+msgstr ""
+"Banakako baimenaren erregistroak bete izanaren froga gisa. Datuak zifratzen "
+"dira pribatutasuna babesteko."
+
+#: includes/class-pn-cookies-manager-settings.php:1383
 msgid "Install"
 msgstr "Instalatu"
 
-#: includes/class-pn-cookies-manager-settings.php:1278
+#: includes/class-pn-cookies-manager-settings.php:1425
 msgid "Installing..."
 msgstr "Instalatzen..."
 
-#: includes/class-pn-cookies-manager-settings.php:1276
+#: includes/class-pn-cookies-manager-settings.php:1423
 msgid "Invalid JSON file."
 msgstr "JSON fitxategi baliogabea."
 
 #: includes/class-pn-cookies-manager-ajax.php:127
 msgid "Invalid role specified."
-msgstr "Rol baliogabea zehaztu da."
+msgstr "Zehaztutako rol baliogabea."
 
-#: includes/class-pn-cookies-manager-ajax.php:570
+#: includes/class-pn-cookies-manager-ajax.php:580
 msgid "Invalid scan ID."
-msgstr "Eskaneatze ID baliogabea."
+msgstr "Eskaneatutako ID baliogabea."
 
 #: includes/class-pn-cookies-manager-validation.php:157
 msgid "Invalid selection format."
@@ -1072,36 +1335,52 @@ msgstr "Zerbitzariaren erantzun baliogabea"
 
 #: includes/class-pn-cookies-manager-common.php:214
 msgid "Invalid server response format"
-msgstr "Zerbitzariaren erantzun formatu baliogabea"
+msgstr "Zerbitzariaren erantzun-formatu baliogabea"
 
-#: includes/class-pn-cookies-manager-analytics.php:454
+#: includes/class-pn-cookies-manager-analytics.php:646
 msgid "Last 30 days"
 msgstr "Azken 30 egunak"
 
-#: includes/class-pn-cookies-manager-analytics.php:453
+#: includes/class-pn-cookies-manager-analytics.php:645
 msgid "Last 7 days"
 msgstr "Azken 7 egunak"
 
-#: includes/class-pn-cookies-manager-analytics.php:455
+#: includes/class-pn-cookies-manager-analytics.php:647
 msgid "Last 90 days"
-msgstr "Azken 90 egunak"
+msgstr "Azken 90 egun"
 
 #: includes/class-pn-cookies-manager-settings.php:469
 #: includes/class-pn-cookies-manager-settings.php:527
 msgid "Left"
 msgstr "Ezkerra"
 
+#: includes/class-pn-cookies-manager-settings.php:982
+msgid "Lenient - all granted"
+msgstr "Barkatzea - dena emanda"
+
+#: includes/class-pn-cookies-manager-settings.php:1006
+msgid "Lenient - treat as granted"
+msgstr "Barkatzea - emandako bezala tratatu"
+
+#: includes/class-pn-cookies-manager-tutorial.php:92
+msgid ""
+"Let us guide you through the main features of this cookie consent and GDPR "
+"compliance plugin."
+msgstr ""
+"Cookieen baimenaren eta GDPR betetzeko plugin honen ezaugarri nagusien bidez"
+" gidatuko zaitugu."
+
 #: includes/class-pn-cookies-manager-settings.php:632
 msgid "Link to your privacy policy page."
-msgstr "Zure pribatutasun-politikaren orrialderako esteka."
+msgstr "Estekatu zure pribatutasun politika orrira."
 
 #: includes/class-pn-cookies-manager-settings.php:162
 msgid ""
 "LinkedIn cookie used for tracking conversions and retargeting from LinkedIn "
 "ad campaigns."
 msgstr ""
-"LinkedIn-eko cookiea, LinkedIn-eko iragarki-kanpainetatik bihurketak "
-"jarraitzeko eta birbideratzeko erabiltzen dena."
+"LinkedIn cookie-a LinkedIn publizitate kanpainetako bihurketak eta "
+"birtargeting-a jarraitzeko erabiltzen da."
 
 #: includes/class-pn-cookies-manager-settings.php:317
 msgid "Login Page"
@@ -1109,86 +1388,82 @@ msgstr "Saioa hasteko orria"
 
 #: includes/class-pn-cookies-manager-settings.php:319
 msgid "Lost Password"
-msgstr "Pasahitza galdu"
+msgstr "Pasahitza ahaztuta"
 
-#: includes/class-pn-cookies-manager-forms.php:284
+#: includes/class-pn-cookies-manager-forms.php:298
 msgid "Lowercase & Uppercase"
-msgstr "Maiuskulak eta minuskulak"
+msgstr "Maiuskulak eta xeheak"
 
-#: includes/class-pn-cookies-manager-scanner.php:470
+#: includes/class-pn-cookies-manager-scanner.php:475
 msgid "Mailchimp form cookie for newsletter subscriptions."
-msgstr "Mailchimp formularioko cookiea buletin harpidetzarako."
+msgstr "Mailchimp inprimakiaren cookiea buletinen harpidetzarako."
 
-#: includes/class-pn-cookies-manager-settings.php:946
+#: includes/class-pn-cookies-manager-settings.php:1085
 msgid "Main background color"
-msgstr "Atzeko plano nagusiaren kolorea"
+msgstr "Hondo nagusia"
 
-#: includes/class-pn-cookies-manager-settings.php:996
+#: includes/class-pn-cookies-manager-settings.php:1135
 msgid "Main blue color"
-msgstr "Kolore urdin nagusia"
+msgstr "Urdin nagusia"
 
-#: includes/class-pn-cookies-manager-settings.php:956
+#: includes/class-pn-cookies-manager-settings.php:1095
 msgid "Main border color"
-msgstr "Ertz nagusiaren kolorea"
+msgstr "puntako ertza"
 
-#: includes/class-pn-cookies-manager-settings.php:936
+#: includes/class-pn-cookies-manager-settings.php:1075
 msgid "Main color"
 msgstr "Kolore nagusia"
 
-#: includes/class-pn-cookies-manager-settings.php:1006
+#: includes/class-pn-cookies-manager-settings.php:1145
 msgid "Main grey color"
-msgstr "Gris kolore nagusia"
+msgstr "gris nagusia"
 
-#. Description of the plugin
-msgid ""
-"Manage cookies on your website. Configure cookie consent banners, categorize "
-"cookies, and ensure compliance with privacy regulations."
-msgstr ""
-"Kudeatu zure webguneko cookieak. Konfiguratu cookien baimen-banderrak, "
-"sailkatu cookieak eta ziurtatu pribatutasun-araudia betetzen dela."
-
-#: includes/class-pn-cookies-manager-settings.php:1021
+#: includes/class-pn-cookies-manager-settings.php:1160
 msgid "Manage user role assignments for this plugin."
-msgstr "Kudeatu plugin honen erabiltzaile-rolen esleipenak."
+msgstr "Plugin honen erabiltzaile-rolen esleipena kudeatzen du."
 
-#: includes/class-pn-cookies-manager-settings.php:948
+#: includes/class-pn-cookies-manager-settings.php:1087
 msgid "Maps to --pn-cookies-manager-bg-color-main"
-msgstr "--pn-cookies-manager-bg-color-main-era mapatzen da"
+msgstr "--pn-cookies-manager-bg-color-main-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:978
+#: includes/class-pn-cookies-manager-settings.php:1117
 msgid "Maps to --pn-cookies-manager-bg-color-main-alt"
-msgstr "--pn-cookies-manager-bg-color-main-alt-erako mapak"
+msgstr "--pn-cookies-manager-bg-color-main-alt-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:958
+#: includes/class-pn-cookies-manager-settings.php:1097
 msgid "Maps to --pn-cookies-manager-border-color-main"
-msgstr "--pn-cookies-manager-border-color-main-erako mapak"
+msgstr "--pn-cookies-manager-border-color-main-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:988
+#: includes/class-pn-cookies-manager-settings.php:1127
 msgid "Maps to --pn-cookies-manager-border-color-main-alt"
-msgstr "--pn-cookies-manager-border-color-main-alt-erako mapak"
+msgstr "--pn-cookies-manager-border-color-main-alt-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:938
+#: includes/class-pn-cookies-manager-settings.php:1077
 msgid "Maps to --pn-cookies-manager-color-main"
-msgstr "--pn-cookies-manager-color-main-era mapatzen da"
+msgstr "--pn-cookies-manager-color-main-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:968
+#: includes/class-pn-cookies-manager-settings.php:1107
 msgid "Maps to --pn-cookies-manager-color-main-alt"
-msgstr "--pn-cookies-manager-color-main-alt-era mapatzen da"
+msgstr "--pn-cookies-manager-color-main-alt-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:998
+#: includes/class-pn-cookies-manager-settings.php:1137
 msgid "Maps to --pn-cookies-manager-color-main-blue"
-msgstr "--pn-cookies-manager-color-main-blue-ra mapatzen da"
+msgstr "--pn-cookies-manager-color-main-blue-ri dagokio"
 
-#: includes/class-pn-cookies-manager-settings.php:1008
+#: includes/class-pn-cookies-manager-settings.php:1147
 msgid "Maps to --pn-cookies-manager-color-main-grey"
-msgstr "--pn-cookies-manager-color-main-grey-rako mapak"
+msgstr "--pn-cookies-manager-color-main-grey-ri dagokio"
+
+#: includes/class-pn-cookies-manager-tutorial.php:164
+msgid "Marketing and advertising cookies"
+msgstr "Marketin eta publizitate cookieak"
 
 #: includes/class-pn-cookies-manager-settings.php:168
 msgid ""
 "Microsoft Bing Ads / UET cookie used to track visitors across websites for "
 "ad personalization."
 msgstr ""
-"Microsoft Bing Ads / UET cookiea webguneetako bisitariak jarraitzeko "
+"Microsoft Bing Ads/UET cookiea webguneetako bisitarien jarraipena egiteko "
 "erabiltzen da iragarkiak pertsonalizatzeko."
 
 #: includes/class-pn-cookies-manager-settings.php:136
@@ -1196,33 +1471,41 @@ msgid ""
 "Microsoft Clarity cookie that connects multiple page views by a user into a "
 "single session recording."
 msgstr ""
-"Erabiltzaile baten hainbat orrialde-ikuspegi saio bakarreko grabazio batean "
+"Erabiltzaile baten hainbat orrialde-ikustaldi saio grabaketa bakarrean "
 "lotzen dituen Microsoft Clarity cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:130
 msgid ""
 "Microsoft Clarity cookie that persists the Clarity User ID and preferences."
 msgstr ""
-"Microsoft Clarity cookieak Clarity erabiltzaile IDa eta hobespenak "
-"mantentzen ditu."
+"Microsoft Clarity cookiea zure Clarity erabiltzaile IDa eta hobespenak "
+"gordetzen dituena."
 
-#: includes/class-pn-cookies-manager-forms.php:526
-#: includes/class-pn-cookies-manager-forms.php:561
+#: includes/class-pn-cookies-manager-settings.php:981
+msgid "Mixed - EU denied, rest granted"
+msgstr "Mistoa: EBk ukatu egin zuen, gainerakoek onartu."
+
+#: includes/class-pn-cookies-manager-tutorial.php:228
+msgid "Monitor consent rates and user preferences"
+msgstr "Kontrolatu baimen-tasak eta erabiltzaileen hobespenak."
+
+#: includes/class-pn-cookies-manager-forms.php:543
+#: includes/class-pn-cookies-manager-forms.php:578
 msgid "Move down"
-msgstr "Mugitu behera"
+msgstr "Deskargatu"
 
-#: includes/class-pn-cookies-manager-forms.php:522
-#: includes/class-pn-cookies-manager-forms.php:557
+#: includes/class-pn-cookies-manager-forms.php:539
+#: includes/class-pn-cookies-manager-forms.php:574
 msgid "Move up"
-msgstr "Mugitu gora"
+msgstr "Kargatu"
 
 #: includes/class-pn-cookies-manager-settings.php:364
 msgid "My Account Page"
-msgstr "Nire kontuaren orria"
+msgstr "nire kontu orria"
 
 #: templates/pn-cookies-manager-banner.php:70
 #: includes/class-pn-cookies-manager-settings.php:814
-#: includes/admin/class-pn-cookies-manager-admin.php:67
+#: includes/admin/class-pn-cookies-manager-admin.php:72
 msgid "Necessary"
 msgstr "Beharrezkoa"
 
@@ -1230,84 +1513,88 @@ msgstr "Beharrezkoa"
 msgid "Necessary Cookies"
 msgstr "Beharrezko cookieak"
 
-#: includes/class-pn-cookies-manager-forms.php:1043
+#: includes/class-pn-cookies-manager-tutorial.php:233
+msgid "Need help?"
+msgstr "Laguntza behar al duzu?"
+
+#: includes/class-pn-cookies-manager-tutorial.php:285
+msgid "Next"
+msgstr "Hurrengoa"
+
+#: includes/class-pn-cookies-manager-forms.php:1092
 msgid "No"
 msgstr "Ez"
 
 #: includes/class-pn-cookies-manager-common.php:213
 msgid "No audio to transcribe"
-msgstr "Ez dago transkribatzeko audiorik"
+msgstr "Ez dago audiorik transkribatzeko"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:101
-#, fuzzy
-#| msgid "Not Cookie found"
+#: includes/admin/class-pn-cookies-manager-admin.php:106
 msgid "No cookies found."
-msgstr "Ez da cookierik aurkitu"
+msgstr "Ez da cookierik aurkitu."
 
 #: templates/pn-cookies-manager-banner.php:228
 #: includes/class-pn-cookies-manager-shortcodes.php:179
-#: includes/admin/class-pn-cookies-manager-admin.php:86
+#: includes/admin/class-pn-cookies-manager-admin.php:91
 msgid "No cookies registered in this category."
-msgstr "Ez dago cookierik erregistratuta kategoria honetan."
+msgstr "Kategoria honetan ez dago cookierik erregistratuta."
 
-#: includes/class-pn-cookies-manager-ajax.php:585
+#: includes/class-pn-cookies-manager-ajax.php:595
 msgid "No cookies to import."
 msgstr "Ez dago inportatzeko cookierik."
 
-#: includes/class-pn-cookies-manager-ajax.php:281
+#: includes/class-pn-cookies-manager-ajax.php:291
 msgid "No cookies to save."
-msgstr "Ez dago gordetzeko cookierik."
+msgstr "Ez dago cookierik gordetzeko."
 
-#: includes/class-pn-cookies-manager-analytics.php:370
+#: includes/class-pn-cookies-manager-analytics.php:536
 msgid "No data recorded yet."
-msgstr "Ez da daturik erregistratu oraindik."
+msgstr "Oraindik ez dago daturik erregistratuta."
 
 #: includes/class-pn-cookies-manager-shortcodes.php:171
 msgid "No description available"
 msgstr "Ez dago deskribapenik eskuragarri"
 
-#: includes/class-pn-cookies-manager-forms.php:98
+#: includes/class-pn-cookies-manager-forms.php:111
 msgid "No file found"
 msgstr "Ez da fitxategirik aurkitu"
 
-#: includes/class-pn-cookies-manager-forms.php:1035
+#: includes/class-pn-cookies-manager-forms.php:1084
 msgid "No file uploaded"
-msgstr "Ez da fitxategirik igo"
+msgstr "Ez da fitxategirik kargatu"
 
-#: includes/class-pn-cookies-manager-forms.php:1125
+#: includes/class-pn-cookies-manager-forms.php:1174
 msgid "No images uploaded"
-msgstr "Ez da irudirik igo"
+msgstr "Ez da irudirik kargatu"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:102
+#: includes/admin/class-pn-cookies-manager-admin.php:107
 msgid "No scan results to export."
-msgstr "Ez dago eskaneatze-emaitzarik esportatzeko."
+msgstr "Ez dago eskaneatzeko emaitzarik esportatzeko."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:103
+#: includes/admin/class-pn-cookies-manager-admin.php:108
 msgid "No scan results to import. Please run a scan first."
-msgstr ""
-"Ez dago inportatzeko eskaneatze-emaitzarik. Mesedez, egin eskaneatze bat "
-"lehenik."
+msgstr "Ez dago eskaneatu emaitzarik inportatzeko. Egin eskaneatu lehenik."
 
-#: includes/class-pn-cookies-manager-forms.php:859
-#: includes/admin/class-pn-cookies-manager-admin.php:111
+#: includes/class-pn-cookies-manager-forms.php:876
+#: includes/admin/class-pn-cookies-manager-admin.php:116
 msgid "No scans found. Start your first scan!"
-msgstr "Ez da eskaneaturik aurkitu. Hasi zure lehen eskaneatua!"
+msgstr "Ez da bilaketarik aurkitu. Hasi zure lehen eskaneatzea!"
 
 #: includes/class-pn-cookies-manager-common.php:217
 msgid "No transcription received from server"
 msgstr "Ez da transkripziorik jaso zerbitzaritik"
 
-#: includes/class-pn-cookies-manager-ajax.php:253
-#: includes/class-pn-cookies-manager-ajax.php:325
+#: includes/class-pn-cookies-manager-ajax.php:263
+#: includes/class-pn-cookies-manager-ajax.php:335
 msgid "No URLs provided for scanning."
-msgstr "Ez da eskaneatzeko URLrik eman."
+msgstr "Ez dago URLrik eskaneatzeko."
 
-#: includes/class-pn-cookies-manager-forms.php:752
+#: includes/class-pn-cookies-manager-forms.php:769
 #, php-format
 msgid "No users currently have the %s role."
-msgstr "Une honetan ez dago %s rola duen erabiltzailerik."
+msgstr "Momentuz ez dago erabiltzailerik %s rola."
 
-#: includes/class-pn-cookies-manager-forms.php:288
+#: includes/class-pn-cookies-manager-forms.php:302
 msgid "Number (0-9)"
 msgstr "Zenbakia (0-9)"
 
@@ -1315,22 +1602,30 @@ msgstr "Zenbakia (0-9)"
 #: includes/class-pn-cookies-manager-validation.php:93
 #, php-format
 msgid "Number must be at least %s."
-msgstr "Zenbakia gutxienez %s izan behar da."
+msgstr "Zenbakiak gutxienez %s izan behar du."
 
 #. %s: Maximum allowed number value
 #: includes/class-pn-cookies-manager-validation.php:103
 #, php-format
 msgid "Number must be at most %s."
-msgstr "Zenbakia gehienez %s izan behar da."
+msgstr "Zenbakiak gehienez %s izan behar du."
 
-#: includes/class-pn-cookies-manager-forms.php:519
-#: includes/class-pn-cookies-manager-forms.php:554
+#: includes/class-pn-cookies-manager-forms.php:536
+#: includes/class-pn-cookies-manager-forms.php:571
 msgid "Order element"
-msgstr "Eskaera elementua"
+msgstr "Ordenatu elementua"
 
 #: includes/class-pn-cookies-manager-common.php:202
 msgid "Ordered element"
-msgstr "Elementu ordenatua"
+msgstr "elementu ordenatua"
+
+#: includes/class-pn-cookies-manager-tutorial.php:160
+msgid ""
+"Organize cookies into categories and let users choose which types they want "
+"to accept."
+msgstr ""
+"Antolatu cookieak kategorien arabera eta baimendu erabiltzaileei zein motak "
+"onartu nahi dituzten aukeratzeko."
 
 #: includes/class-pn-cookies-manager-scanner.php:104
 #: includes/class-pn-cookies-manager-scanner.php:153
@@ -1341,7 +1636,7 @@ msgstr "Domeinu propioa"
 
 #. Author of the plugin
 msgid "Padres en la Nube"
-msgstr "Aitak Hodeian"
+msgstr "Gurasoak Hodeian"
 
 #: includes/class-pn-cookies-manager-settings.php:366
 msgid "Page"
@@ -1349,43 +1644,47 @@ msgstr "Orria"
 
 #: includes/class-pn-cookies-manager-settings.php:785
 msgid "Pages to scan"
-msgstr "Eskaneatzeko orrialdeak"
+msgstr "Eskaneatzeko orriak"
 
-#: includes/class-pn-cookies-manager-forms.php:280
+#: includes/class-pn-cookies-manager-forms.php:294
 msgid "Password strength checker"
-msgstr "Pasahitzaren indarra egiaztatzailea"
+msgstr "Pasahitzaren sendotasuna egiaztatzailea"
 
 #: templates/pn-cookies-manager-banner.php:85
-#: includes/class-pn-cookies-manager-analytics.php:306
+#: includes/class-pn-cookies-manager-analytics.php:472
 #: includes/class-pn-cookies-manager-settings.php:826
-#: includes/admin/class-pn-cookies-manager-admin.php:70
+#: includes/admin/class-pn-cookies-manager-admin.php:75
 msgid "Performance"
 msgstr "Errendimendua"
 
+#: includes/class-pn-cookies-manager-settings.php:929
+msgid "Performance blocking patterns"
+msgstr "Errendimendua blokeatzeko ereduak"
+
 #: includes/class-pn-cookies-manager-shortcodes.php:108
 msgid "Performance Cookies"
-msgstr "Errendimendu Cookieak"
+msgstr "Errendimenduko cookieak"
 
 #: includes/class-pn-cookies-manager-common.php:221
 msgid "Permission error: Security verification failed"
-msgstr "Baimen-errorea: Segurtasun-egiaztapena huts egin du"
+msgstr "Baimen errorea: huts egin du segurtasun-egiaztapenak"
 
 #: includes/class-pn-cookies-manager-scanner.php:128
 msgid "Persists the Clarity User ID and preferences."
-msgstr "Clarity erabiltzaile IDa eta hobespenak mantentzen ditu."
+msgstr "Zure Clarity erabiltzaile IDa eta hobespenak gordetzen ditu."
 
-#: includes/class-pn-cookies-manager-forms.php:622
+#: includes/class-pn-cookies-manager-forms.php:639
 msgid "Play audio"
 msgstr "Erreproduzitu audioa"
 
 #: includes/class-pn-cookies-manager-common.php:183
 msgid "Please create a new user or login to save the information."
 msgstr ""
-"Mesedez, sortu erabiltzaile berri bat edo saioa hasi informazioa gordetzeko."
+"Mesedez, sortu erabiltzaile berri bat edo hasi saioa informazioa gordetzeko."
 
 #: includes/class-pn-cookies-manager-validation.php:139
 msgid "Please enter a valid date."
-msgstr "Mesedez, sartu data baliozkoa."
+msgstr "Mesedez, sartu baliozko data bat."
 
 #: includes/class-pn-cookies-manager-validation.php:65
 msgid "Please enter a valid email address."
@@ -1393,106 +1692,138 @@ msgstr "Mesedez, sartu baliozko helbide elektroniko bat."
 
 #: includes/class-pn-cookies-manager-validation.php:84
 msgid "Please enter a valid number."
-msgstr "Mesedez, sartu zenbaki baliodun bat."
+msgstr "Mesedez, sartu baliozko zenbaki bat."
 
 #: includes/class-pn-cookies-manager-validation.php:74
 msgid "Please enter a valid URL."
-msgstr "Mesedez, sartu URL baliodun bat."
+msgstr "Mesedez, sartu baliozko URL bat."
 
 #: includes/class-pn-cookies-manager-validation.php:148
 msgid "Please select a valid option."
-msgstr "Mesedez, hautatu aukera baliodun bat."
+msgstr "Hautatu baliozko aukera bat."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:98
+#: includes/admin/class-pn-cookies-manager-admin.php:103
 msgid "Please select at least one page to scan."
-msgstr "Mesedez, hautatu eskaneatzeko gutxienez orrialde bat."
+msgstr "Hautatu gutxienez orri bat eskaneatzeko."
 
 #: includes/class-pn-cookies-manager-validation.php:165
 msgid "Please select valid options."
-msgstr "Mesedez, hautatu aukera baliodunak."
+msgstr "Hautatu baliozko aukerak."
 
-#: includes/class-pn-cookies-manager-settings.php:1083
-#: includes/class-pn-cookies-manager-settings.php:1084
+#: includes/class-pn-cookies-manager-settings.php:1224
+#: includes/class-pn-cookies-manager-settings.php:1225
 msgid "Plugin main Banner"
-msgstr "Pluginaren banner nagusia"
+msgstr "Plugin Banner Nagusia"
 
 #. Name of the plugin
 #: includes/class-pn-cookies-manager-ajax.php:132
 #: includes/class-pn-cookies-manager-activator.php:22
-#: includes/class-pn-cookies-manager-forms.php:738
-#: includes/class-pn-cookies-manager-settings.php:1027
-#: includes/class-pn-cookies-manager-settings.php:1029
+#: includes/class-pn-cookies-manager-forms.php:755
+#: includes/class-pn-cookies-manager-settings.php:1166
+#: includes/class-pn-cookies-manager-settings.php:1168
 msgid "PN Cookies Manager"
-msgstr "PN Cookien kudeatzailea"
+msgstr "PN Cookie kudeatzailea"
 
-#: includes/class-pn-cookies-manager-settings.php:1086
+#: includes/class-pn-cookies-manager-settings.php:1232
 msgid "PN Cookies Manager Settings"
-msgstr "PN Cookien Kudeatzailearen Ezarpenak"
+msgstr "PN cookie-kudeatzailearen ezarpenak"
 
 #: includes/class-pn-cookies-manager-settings.php:66
-msgid "Polylang plugin cookie that stores the language preference of the user."
+msgid ""
+"Polylang plugin cookie that stores the language preference of the user."
 msgstr ""
-"Polylang plugin cookiea, erabiltzailearen hizkuntza-lehentasuna gordetzen "
-"duena."
+"Erabiltzailearen hizkuntza-hobespena gordetzen duen Polylang plugin cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:34
 #: includes/class-pn-cookies-manager-scanner.php:107
 msgid "Preserves the user session state across page requests."
 msgstr ""
-"Erabiltzailearen saioaren egoera mantentzen du orrialde-eskaeretan zehar."
+"Erabiltzailearen saio-egoera mantentzen du orrialde-eskaera guztietan."
 
 #: includes/class-pn-cookies-manager-settings.php:285
 msgid "Preview Banner"
-msgstr "Aurreikuspen-bandera"
+msgstr "Pankartaren aurrebista"
+
+#: includes/class-pn-cookies-manager-tutorial.php:226
+msgid "Preview your cookie banner on the frontend"
+msgstr "Aurreikusi zure cookie-bandera erabiltzailearen interfazean."
+
+#: includes/class-pn-cookies-manager-settings.php:954
+msgid "Privacy & Compliance"
+msgstr "Pribatutasuna eta betetzea"
 
 #: templates/pn-cookies-manager-banner.php:161
-#: includes/admin/class-pn-cookies-manager-admin.php:81
+#: includes/admin/class-pn-cookies-manager-admin.php:86
 msgid "Privacy Policy"
-msgstr "Pribatutasun Politika"
+msgstr "Pribatutasun-politika"
+
+#: templates/pn-cookies-manager-banner.php:160
+msgid "Privacy Policy (opens in new tab)"
+msgstr "Pribatutasun-politika (fitxa berri batean irekiko da)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:194
+msgid "Privacy policy and cookie policy links"
+msgstr "Pribatutasun politikarako eta cookie politikarako estekak"
 
 #: includes/class-pn-cookies-manager-settings.php:629
 msgid "Privacy policy URL"
-msgstr "Pribatutasun politikaren URLa"
+msgstr "Pribatutasun-gidalerroen URLa"
 
-#: includes/class-pn-cookies-manager-forms.php:799
-#: includes/class-pn-cookies-manager-scanner.php:584
+#: includes/class-pn-cookies-manager-forms.php:816
+#: includes/class-pn-cookies-manager-scanner.php:589
 msgid "Provider/Domain"
 msgstr "Hornitzailea/Domeinua"
 
-#: includes/class-pn-cookies-manager-forms.php:802
-#: includes/class-pn-cookies-manager-scanner.php:587
+#: includes/class-pn-cookies-manager-analytics.php:697
+msgid "Purge"
+msgstr "Purga"
+
+#: includes/class-pn-cookies-manager-analytics.php:693
+msgid "Purge entries older than"
+msgstr "Ezabatu baino zaharragoak diren sarrerak"
+
+#: includes/class-pn-cookies-manager-forms.php:819
+#: includes/class-pn-cookies-manager-scanner.php:592
 msgid "Purpose"
 msgstr "Helburua"
 
-#: includes/class-pn-cookies-manager-ajax.php:638
-#: includes/class-pn-cookies-manager-scanner.php:290
+#: includes/class-pn-cookies-manager-ajax.php:648
+#: includes/class-pn-cookies-manager-scanner.php:295
 msgid "Purpose not identified"
-msgstr "Helburua ez da identifikatu"
+msgstr "Identifikatu gabeko helburua"
 
 #: includes/class-pn-cookies-manager-settings.php:758
 msgid "Re-open button icon color"
-msgstr "Berriro ireki botoiaren ikonoaren kolorea"
+msgstr "Berrireki botoiaren ikonoaren kolorea"
 
-#: includes/class-pn-cookies-manager-forms.php:597
+#: includes/class-pn-cookies-manager-forms.php:614
 #: includes/class-pn-cookies-manager-common.php:208
 msgid "Ready to record"
 msgstr "Grabatzeko prest"
 
-#: includes/class-pn-cookies-manager-settings.php:1220
-msgid "Recommended"
-msgstr "Gomendatua"
+#: includes/class-pn-cookies-manager-settings.php:993
+msgid ""
+"Recognize the GPC browser signal and automatically opt-out of analytics and "
+"advertising cookies for users who have it enabled."
+msgstr ""
+"Arakatzailearen GPC seinalea ezagutu eta automatikoki desaktibatu analisi "
+"eta publizitate cookieak gaituta duten erabiltzaileentzat."
 
-#: includes/class-pn-cookies-manager-settings.php:1203
+#: includes/class-pn-cookies-manager-settings.php:1366
+msgid "Recommended"
+msgstr "Gomendagarria"
+
+#: includes/class-pn-cookies-manager-settings.php:1349
 msgid "Recommended Plugins"
 msgstr "Gomendatutako pluginak"
 
-#: includes/class-pn-cookies-manager-settings.php:1171
+#: includes/class-pn-cookies-manager-settings.php:1317
 msgid "Recommended plugins"
 msgstr "Gomendatutako pluginak"
 
 #: includes/class-pn-cookies-manager-common.php:211
 msgid "Recording completed. Ready to transcribe."
-msgstr "Grabaketa amaituta. Transkripziorako prest."
+msgstr "Grabaketa amaitu da. Transkribatzeko prest."
 
 #: includes/class-pn-cookies-manager-common.php:210
 msgid "Recording stopped. Ready to play or transcribe."
@@ -1502,34 +1833,38 @@ msgstr "Grabaketa gelditu da. Erreproduzitzeko edo transkribatzeko prest."
 msgid "Recording..."
 msgstr "Grabatzen..."
 
+#: includes/class-pn-cookies-manager-settings.php:976
+msgid "Regional consent defaults"
+msgstr "Eskualdeko baimen lehenetsia"
+
 #: includes/class-pn-cookies-manager-settings.php:809
 msgid ""
-"Register each cookie used on your website and assign it to a category. Users "
-"will be able to accept or reject cookies by category."
+"Register each cookie used on your website and assign it to a category. Users"
+" will be able to accept or reject cookies by category."
 msgstr ""
-"Erregistratu zure webgunean erabiltzen den cookie bakoitza eta esleitu "
-"kategoria bati. Erabiltzaileek cookieak onartu edo ukatu ahal izango dituzte "
-"kategoriaren arabera."
+"Grabatu zure webgunean erabilitako cookie bakoitza eta esleitu kategoria "
+"bati. Erabiltzaileek cookieak onartu edo baztertu ditzakete kategoriaren "
+"arabera."
 
 #: includes/class-pn-cookies-manager-settings.php:318
 msgid "Registration Page"
-msgstr "Izen-emate orria"
+msgstr "Izena emateko orria"
 
-#: includes/class-pn-cookies-manager-analytics.php:320
-#: includes/class-pn-cookies-manager-analytics.php:418
+#: includes/class-pn-cookies-manager-analytics.php:486
+#: includes/class-pn-cookies-manager-analytics.php:584
 msgid "Reject All"
-msgstr "Guztiak baztertu"
+msgstr "Dena baztertu"
 
 #: templates/pn-cookies-manager-banner.php:61
 #: includes/class-pn-cookies-manager-settings.php:652
 #: includes/public/class-pn-cookies-manager-public.php:105
-#: includes/admin/class-pn-cookies-manager-admin.php:79
+#: includes/admin/class-pn-cookies-manager-admin.php:84
 msgid "Reject all"
-msgstr "Guztiak baztertu"
+msgstr "Dena baztertu"
 
 #: includes/class-pn-cookies-manager-settings.php:722
 msgid "Reject button background"
-msgstr "Baztertzeko botoiaren atzeko planoa"
+msgstr "Baztertu botoiaren atzeko planoa"
 
 #: includes/class-pn-cookies-manager-settings.php:651
 msgid "Reject button text"
@@ -1537,35 +1872,43 @@ msgstr "Baztertu botoiaren testua"
 
 #: includes/class-pn-cookies-manager-settings.php:731
 msgid "Reject button text color"
-msgstr "Baztertzeko botoiaren testuaren kolorea"
+msgstr "Baztertu botoiaren testuaren kolorea"
 
 #. %d: number of "reject all" consent actions
-#: includes/class-pn-cookies-manager-analytics.php:403
+#: includes/class-pn-cookies-manager-analytics.php:569
 msgid "Reject: %d"
-msgstr "Baztertu: %d"
+msgstr "Errefusa: %d"
 
-#: includes/class-pn-cookies-manager-forms.php:765
+#: includes/class-pn-cookies-manager-tutorial.php:201
+msgid ""
+"Remember to link to your privacy policy and update it with cookie "
+"information."
+msgstr ""
+"Gogoratu zure pribatutasun politikarako esteka bat sartu behar duzula eta "
+"eguneratu cookieei buruzko informazioarekin."
+
+#: includes/class-pn-cookies-manager-forms.php:782
 #, php-format
 msgid "Remove %s Role"
-msgstr "Kendu %s rola"
+msgstr "Ezabatu rola %s"
 
-#: includes/class-pn-cookies-manager-forms.php:536
-#: includes/class-pn-cookies-manager-forms.php:570
+#: includes/class-pn-cookies-manager-forms.php:553
+#: includes/class-pn-cookies-manager-forms.php:587
 msgid "Remove element"
-msgstr "Kendu elementua"
+msgstr "Ezabatu elementua"
 
-#: includes/class-pn-cookies-manager-settings.php:919
+#: includes/class-pn-cookies-manager-settings.php:1058
 msgid "Remove plugin options on deactivation"
-msgstr "Kendu pluginaren aukerak desaktibazioan"
+msgstr "Kendu plugin-aukerak hura desaktibatzen duzunean"
 
 #: includes/class-pn-cookies-manager-common.php:185
 msgid "Removed successfully"
-msgstr "Arrakastaz kendu da"
+msgstr "Behar bezala kendu da"
 
-#: includes/class-pn-cookies-manager-forms.php:906
-#: includes/class-pn-cookies-manager-forms.php:973
+#: includes/class-pn-cookies-manager-forms.php:939
+#: includes/class-pn-cookies-manager-forms.php:1022
 msgid "Required field"
-msgstr "Beharrezko eremua"
+msgstr "Derrigorrezko eremua"
 
 #: templates/pn-cookies-manager-banner.php:243
 msgid "Reset cookies"
@@ -1574,99 +1917,112 @@ msgstr "Berrezarri cookieak"
 #: includes/class-pn-cookies-manager-settings.php:470
 #: includes/class-pn-cookies-manager-settings.php:526
 msgid "Right"
-msgstr "Eskuinera"
+msgstr "Eskuin"
 
 #: includes/class-pn-cookies-manager-settings.php:574
 msgid "Roundness of the banner and button corners."
-msgstr "Banderaren eta botoien izkinen biribiltasuna."
+msgstr "Pankartaren eta botoiaren ertzen biribiltasuna."
 
-#: includes/class-pn-cookies-manager-settings.php:1110
-#: includes/class-pn-cookies-manager-settings.php:1191
+#: includes/class-pn-cookies-manager-settings.php:1256
+#: includes/class-pn-cookies-manager-settings.php:1337
 msgid "Save options"
 msgstr "Gorde aukerak"
 
 #: templates/pn-cookies-manager-banner.php:144
 #: includes/public/class-pn-cookies-manager-public.php:106
-#: includes/admin/class-pn-cookies-manager-admin.php:82
+#: includes/admin/class-pn-cookies-manager-admin.php:87
 msgid "Save preferences"
 msgstr "Gorde hobespenak"
 
 #: includes/class-pn-cookies-manager-common.php:184
 msgid "Saved successfully"
-msgstr "Gorde da behar bezala"
+msgstr "Behar bezala gorde da"
 
 #: includes/class-pn-cookies-manager-settings.php:289
 msgid "Saving..."
 msgstr "Gordetzen..."
 
-#: includes/class-pn-cookies-manager-ajax.php:357
+#: includes/class-pn-cookies-manager-ajax.php:367
 msgid "Scan completed. Found %d cookies on %d pages."
-msgstr "Eskaneatzea osatu da. %d cookie aurkitu dira %d orrialdetan."
+msgstr "Eskaneatzea osatu da. %d cookieak %d orrialdeetan aurkitu dira."
 
-#: includes/class-pn-cookies-manager-ajax.php:299
-#: includes/class-pn-cookies-manager-ajax.php:348
+#: includes/class-pn-cookies-manager-ajax.php:309
+#: includes/class-pn-cookies-manager-ajax.php:358
 msgid ""
 "Scan completed. Found %d cookies on %d pages. Warning: Failed to save scan "
 "history."
 msgstr ""
-"Eskaneatzea osatu da. %d cookie aurkitu dira %d orrialdetan. Abisua: "
-"Eskaneatze-historia gordetzea huts egin da."
+"Eskaneatzea osatu da. %d cookieak %d orrialdeetan aurkitu dira. Abisua: Ezin"
+" izan da eskaneatu historia gorde."
 
-#: includes/class-pn-cookies-manager-ajax.php:305
+#: includes/class-pn-cookies-manager-ajax.php:315
 msgid "Scan completed. Found %d unique cookies on %d pages."
-msgstr "Eskaneatzea osatu da. %d cookie berezi aurkitu dira %d orrialdetan."
+msgstr ""
+"Eskaneatzea osatu da. %d cookie bereziak aurkitu dira %d orrialdeetan."
 
-#: includes/class-pn-cookies-manager-ajax.php:443
+#: includes/class-pn-cookies-manager-ajax.php:453
 msgid "Scan deleted successfully."
-msgstr "Eskaneatzea behar bezala ezabatu da."
+msgstr "Eskaneatzea ondo kendu da."
 
-#: includes/class-pn-cookies-manager-forms.php:813
+#: includes/class-pn-cookies-manager-forms.php:830
 msgid "Scan History"
-msgstr "Eskaneatze-historia"
+msgstr "Eskaneatu historia"
 
-#: includes/class-pn-cookies-manager-ajax.php:578
+#: includes/class-pn-cookies-manager-ajax.php:588
 msgid "Scan not found."
-msgstr "Eskaneatzea ez da aurkitu."
+msgstr "Ez da eskaneatu aurkitu."
 
-#: includes/class-pn-cookies-manager-forms.php:793
+#: includes/class-pn-cookies-manager-forms.php:810
 msgid "Scan Results"
-msgstr "Eskaneatze emaitzak"
+msgstr "Eskaneatu emaitzak"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:105
+#: includes/admin/class-pn-cookies-manager-admin.php:110
 msgid "Scan results exported successfully."
-msgstr "Eskaneatzearen emaitzak behar bezala esportatu dira."
+msgstr "Eskanearen emaitzak behar bezala esportatu dira."
 
 #: includes/class-pn-cookies-manager-settings.php:778
 msgid ""
 "Scan your website to detect cookies used in pages, videos, forms, and "
 "external tools."
 msgstr ""
-"Eskaneatu zure webgunea orrialdeetan, bideoetan, formularioetan eta kanpoko "
-"tresnetan erabiltzen diren cookieak detektatzeko."
+"Zure webgunea aztertzen du orrialdeetan, bideoetan, inprimakietan eta "
+"kanpoko tresnetan erabiltzen diren cookieak hautemateko."
 
-#: includes/class-pn-cookies-manager-forms.php:788
+#: includes/class-pn-cookies-manager-scanner.php:645
+msgid "Scanning is restricted to the current site host only."
+msgstr "Eskaneatzea ostalaritzako webgunera soilik dago mugatuta."
+
+#: includes/class-pn-cookies-manager-forms.php:805
 msgid "Scanning..."
-msgstr "Eskaneatzen..."
+msgstr "Esplorazioa..."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:99
+#: includes/admin/class-pn-cookies-manager-admin.php:104
 msgid "Scanning... %current% of %total% pages"
-msgstr "Eskaneatzen... %uneko orrialdeen %guztizko% orrialdeen %uneko%"
+msgstr "Eskaneatzen... %current% %total% orrien"
+
+#: includes/class-pn-cookies-manager-settings.php:891
+msgid "Script Blocking"
+msgstr "Script blokeatzea"
+
+#: includes/class-pn-cookies-manager-tutorial.php:195
+msgid "Secure user preference storage"
+msgstr "Erabiltzaileen hobespenen biltegiratze segurua"
 
 #: includes/class-pn-cookies-manager-ajax.php:114
 msgid "Security check failed for role assignment."
-msgstr "Rol esleipenaren segurtasun-egiaztapena huts egin du."
+msgstr "Rolak esleitzeko segurtasun-egiaztapenak huts egin du."
 
 #: includes/class-pn-cookies-manager-ajax.php:34
 #: includes/class-pn-cookies-manager-ajax-nopriv.php:33
 msgid "Security check failed: Invalid nonce."
-msgstr "Segurtasun-egiaztapena huts egin du: baliogabeko ezegonkortasuna."
+msgstr "Segurtasun-egiaztapenak huts egin du: baliogabea."
 
 #: includes/class-pn-cookies-manager-ajax.php:25
 #: includes/class-pn-cookies-manager-ajax-nopriv.php:24
 msgid "Security check failed: Nonce is required."
-msgstr "Segurtasun-egiaztapena huts egin du: Nonce beharrezkoa da."
+msgstr "Segurtasun-egiaztapenak huts egin du: ez da beharrezkoa."
 
-#: includes/admin/class-pn-cookies-manager-admin.php:118
+#: includes/admin/class-pn-cookies-manager-admin.php:123
 msgid "Select All"
 msgstr "Hautatu guztiak"
 
@@ -1680,7 +2036,7 @@ msgstr "Hautatu audioa"
 
 #: includes/class-pn-cookies-manager-common.php:197
 msgid "Select audios"
-msgstr "Hautatu audioak"
+msgstr "Aukeratu audioak"
 
 #: includes/class-pn-cookies-manager-common.php:200
 msgid "Select file"
@@ -1696,15 +2052,15 @@ msgstr "Hautatu irudia"
 
 #: includes/class-pn-cookies-manager-common.php:189
 msgid "Select images"
-msgstr "Hautatu irudiak"
+msgstr "Aukeratu irudiak"
 
 #: includes/class-pn-cookies-manager-settings.php:786
 msgid ""
 "Select one or more pages to scan for cookies. Hold Ctrl (Windows) or Cmd "
 "(Mac) to select multiple pages."
 msgstr ""
-"Hautatu cookieak eskaneatzeko orrialde bat edo gehiago. Eduki sakatuta Ctrl "
-"(Windows) edo Cmd (Mac) orrialde bat baino gehiago hautatzeko."
+"Hautatu orrialde bat edo gehiago cookieak bilatzeko. Eduki sakatuta Ctrl "
+"(Windows) edo Cmd (Mac) hainbat orrialde hautatzeko."
 
 #: includes/class-pn-cookies-manager-common.php:203
 #: includes/class-pn-cookies-manager-settings.php:453
@@ -1712,6 +2068,9 @@ msgstr ""
 #: includes/class-pn-cookies-manager-settings.php:494
 #: includes/class-pn-cookies-manager-settings.php:509
 #: includes/class-pn-cookies-manager-settings.php:524
+#: includes/class-pn-cookies-manager-settings.php:964
+#: includes/class-pn-cookies-manager-settings.php:978
+#: includes/class-pn-cookies-manager-settings.php:1003
 msgid "Select option"
 msgstr "Hautatu aukera"
 
@@ -1721,17 +2080,17 @@ msgstr "Aukeratu aukerak"
 
 #: includes/class-pn-cookies-manager-settings.php:466
 msgid "Select the horizontal position of the cookie icon."
-msgstr "Hautatu cookiearen ikonoaren posizio horizontala."
+msgstr "Hautatu cookie-ikonoaren posizio horizontala."
 
 #: includes/class-pn-cookies-manager-settings.php:508
 msgid "Select the layout style for the banner."
-msgstr "Hautatu bannerrentzako diseinu estiloa."
+msgstr "Hautatu pankartaren diseinu-estiloa."
 
 #: includes/class-pn-cookies-manager-settings.php:452
 msgid "Select the vertical position of the cookie icon."
-msgstr "Hautatu cookiearen ikonoaren posizio bertikala."
+msgstr "Hautatu cookie-ikonoaren posizio bertikala."
 
-#: includes/class-pn-cookies-manager-forms.php:755
+#: includes/class-pn-cookies-manager-forms.php:772
 msgid "Select Users"
 msgstr "Hautatu erabiltzaileak"
 
@@ -1745,11 +2104,11 @@ msgstr "Hautatu bideoak"
 
 #: includes/class-pn-cookies-manager-settings.php:493
 msgid "Select where the cookie banner will be displayed on the page."
-msgstr "Hautatu cookien bannerra orrialdean non bistaratuko den."
+msgstr "Hautatu non bistaratuko den cookieen banner-a orrian."
 
 #: includes/class-pn-cookies-manager-common.php:222
 msgid "Server error: Internal server problem"
-msgstr "Zerbitzariaren errorea: Barne zerbitzariaren arazoa"
+msgstr "Zerbitzariaren errorea: barne zerbitzariaren arazoa"
 
 #: includes/class-pn-cookies-manager-settings.php:33
 #: includes/class-pn-cookies-manager-settings.php:39
@@ -1765,147 +2124,197 @@ msgstr "Zerbitzariaren errorea: Barne zerbitzariaren arazoa"
 msgid "Session"
 msgstr "Saioa"
 
-#: includes/class-pn-cookies-manager-settings.php:1069
-#: includes/class-pn-cookies-manager-settings.php:1070
-#: includes/class-pn-cookies-manager-settings.php:1424
+#: includes/class-pn-cookies-manager-settings.php:1208
+#: includes/class-pn-cookies-manager-settings.php:1209
+#: includes/class-pn-cookies-manager-settings.php:1576
 msgid "Settings"
 msgstr "Ezarpenak"
 
 #: includes/class-pn-cookies-manager-settings.php:740
 msgid "Settings button background"
-msgstr "Ezarpenen botoiaren atzeko planoa"
+msgstr "Ezarpen-botoiaren atzeko planoa"
 
 #: includes/class-pn-cookies-manager-settings.php:662
 msgid "Settings button text"
-msgstr "Ezarpenen botoiaren testua"
+msgstr "Ezarpen botoiaren testua"
 
 #: includes/class-pn-cookies-manager-settings.php:749
 msgid "Settings button text color"
-msgstr "Ezarpenen botoiaren testuaren kolorea"
+msgstr "Ezarpen botoiaren testuaren kolorea"
 
-#: includes/class-pn-cookies-manager-settings.php:1274
+#: includes/class-pn-cookies-manager-settings.php:1421
 msgid "Settings imported successfully. Reloading..."
-msgstr "Ezarpenak behar bezala inportatu dira. Berriro kargatzen..."
+msgstr "Konfigurazioa behar bezala inportatu da. Kargatzen..."
 
 #: includes/class-pn-cookies-manager-settings.php:358
 msgid "Shop Page"
-msgstr "Denda Orria"
+msgstr "Denda orria"
 
 #: includes/class-pn-cookies-manager-settings.php:551
 msgid "Show background overlay"
 msgstr "Erakutsi atzeko planoaren gainjartzea"
 
-#: includes/class-pn-cookies-manager-analytics.php:364
+#: includes/class-pn-cookies-manager-settings.php:1028
+msgid "Show settings banner image"
+msgstr "Erakutsi ezarpenen pankartaren irudia"
+
+#: includes/class-pn-cookies-manager-settings.php:1029
+msgid "Show the banner image at the top of the settings page."
+msgstr "Erakutsi pankartaren irudia ezarpenen orriaren goialdean."
+
+#: includes/class-pn-cookies-manager-tutorial.php:87
+#: includes/class-pn-cookies-manager-tutorial.php:119
+#: includes/class-pn-cookies-manager-tutorial.php:155
+#: includes/class-pn-cookies-manager-tutorial.php:185
+msgid "Skip tutorial"
+msgstr "Saltatu tutoriala"
+
+#: includes/class-pn-cookies-manager-analytics.php:530
 msgid "Sort newest first"
-msgstr "Berriena lehenengo ordenatu"
+msgstr "Ordenatu lehenik azkenenen arabera"
 
-#: includes/class-pn-cookies-manager-analytics.php:364
+#: includes/class-pn-cookies-manager-analytics.php:530
 msgid "Sort oldest first"
-msgstr "Zaharrenak lehenengo ordenatu"
+msgstr "Ordenatu zaharrenetik berrienera."
 
-#: includes/class-pn-cookies-manager-forms.php:292
+#: includes/class-pn-cookies-manager-forms.php:306
 msgid "Special Character (!@#$%^&*)"
 msgstr "Karaktere berezia (!@#$%^&*)"
 
-#: includes/class-pn-cookies-manager-forms.php:606
+#: includes/class-pn-cookies-manager-forms.php:623
 msgid "Start recording"
 msgstr "Hasi grabatzen"
 
-#: includes/class-pn-cookies-manager-forms.php:777
+#: includes/class-pn-cookies-manager-forms.php:794
 msgid "Start Scan"
-msgstr "Eskaneatzen hasi"
+msgstr "Hasi eskaneatzen"
 
-#: includes/class-pn-cookies-manager-forms.php:629
+#: includes/class-pn-cookies-manager-tutorial.php:265
+msgid "Step %d of %d"
+msgstr "%d urratsa %d-tik"
+
+#: includes/class-pn-cookies-manager-forms.php:646
 msgid "Stop audio"
 msgstr "Gelditu audioa"
 
-#: includes/class-pn-cookies-manager-forms.php:613
+#: includes/class-pn-cookies-manager-forms.php:630
 msgid "Stop recording"
-msgstr "Gelditu grabaketa"
+msgstr "Utzi grabatzeari"
 
 #: includes/class-pn-cookies-manager-settings.php:58
 msgid "Stores the cookie consent preferences set by the user."
-msgstr "Erabiltzaileak ezarritako cookien baimen-lehentasunak gordetzen ditu."
+msgstr "Erabiltzaileak ezarritako cookieen baimen-hobespenak gordetzen ditu."
 
 #: includes/class-pn-cookies-manager-settings.php:52
 msgid "Stores the user language preference in WordPress."
-msgstr "Erabiltzailearen hizkuntza-lehentasuna gordetzen du WordPress-en."
+msgstr "Erabiltzailearen hizkuntza-hobespena gordetzen du WordPress-en."
 
 #: includes/class-pn-cookies-manager-scanner.php:170
 msgid "Stores the user language preference."
-msgstr "Erabiltzailearen hizkuntza-lehentasuna gordetzen du."
+msgstr "Erabiltzailearen hizkuntza-hobespena gordetzen du."
 
-#: includes/class-pn-cookies-manager-settings.php:890
+#: includes/class-pn-cookies-manager-settings.php:980
+msgid "Strict - all denied (default)"
+msgstr "Zorrotza: guztiak ukatuta (lehenetsia)"
+
+#: includes/class-pn-cookies-manager-settings.php:1005
+msgid "Strict - treat as denied (default)"
+msgstr "Zorrotza: tratatu ukatu gisa (lehenetsia)"
+
+#: includes/class-pn-cookies-manager-settings.php:1019
 msgid "System"
 msgstr "Sistema"
 
-#: includes/class-pn-cookies-manager-settings.php:1144
+#: includes/class-pn-cookies-manager-settings.php:1290
 msgid "Task boards, assignments, deadlines and team collaboration."
-msgstr "Zereginen taulak, zereginak, epeak eta talde-lankidetza."
+msgstr "Ataza-batzordeak, lanak, epeak eta talde-lankidetza."
 
 #. %d: Minimum number of characters required
 #: includes/class-pn-cookies-manager-validation.php:118
 msgid "Text must be at least %d characters long."
-msgstr "Testuak gutxienez %d karaktere izan behar ditu."
+msgstr "Testuak gutxienez %d karaktereak izan behar ditu."
 
 #. %d: Maximum number of characters allowed
 #: includes/class-pn-cookies-manager-validation.php:128
 msgid "Text must be at most %d characters long."
-msgstr "Testuak gehienez %d karaktere izan behar ditu."
+msgstr "Testuak %d karaktere izan behar ditu gehienez."
 
 #: includes/class-pn-cookies-manager-settings.php:599
 msgid "Texts"
 msgstr "Testuak"
 
+#: includes/class-pn-cookies-manager-scanner.php:639
+msgid "The URL is not valid or does not contain a host."
+msgstr "URLa baliogabea da edo ez du ostalaririk."
+
+#: includes/class-pn-cookies-manager-scanner.php:656
+msgid ""
+"The URL resolves to a private or reserved IP address and cannot be scanned."
+msgstr ""
+"URLa IP helbide pribatu edo erreserbatutako batera ebazten da eta ezin da "
+"eskaneatu."
+
+#: includes/class-pn-cookies-manager-script-blocker.php:325
+msgid ""
+"This content is blocked because you have not accepted the required cookies. "
+"Please update your cookie preferences to view this content."
+msgstr ""
+"Eduki hau blokeatuta dago beharrezkoak diren cookieak onartu ez dituzulako. "
+"Eguneratu cookieen hobespenak eduki hau ikusteko."
+
 #: includes/class-pn-cookies-manager-validation.php:49
 msgid "This field"
 msgstr "Eremu hau"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:109
+#: includes/admin/class-pn-cookies-manager-admin.php:114
 msgid ""
 "This will add the scanned cookies to the Cookie Registry. Existing cookies "
 "will not be duplicated. Continue?"
 msgstr ""
-"Honek eskaneatutako cookieak Cookie Erregistrora gehituko ditu. Dauden "
-"cookieak ez dira bikoiztuko. Jarraitu?"
+"Honek eskaneatutako cookieak cookieen erregistroan gehituko ditu. Dauden "
+"cookieak ez dira bikoiztuko. Jarraitu nahi duzu?"
 
-#: includes/class-pn-cookies-manager-settings.php:1273
+#: includes/class-pn-cookies-manager-settings.php:1420
 msgid "This will overwrite your current settings. Continue?"
-msgstr "Honek zure uneko ezarpenak gainidatziko ditu. Jarraitu?"
+msgstr "Honek zure egungo ezarpenak gainidatziko ditu. Jarraitu nahi duzu?"
 
 #: includes/class-pn-cookies-manager-settings.php:156
 msgid ""
 "TikTok Pixel cookie used to measure and improve the performance of "
 "advertising campaigns."
 msgstr ""
-"TikTok Pixel cookiea publizitate kanpainen errendimendua neurtu eta "
+"TikTok Pixel cookiea publizitate kanpainen errendimendua neurtzeko eta "
 "hobetzeko erabiltzen da."
+
+#: includes/class-pn-cookies-manager-tutorial.php:133
+msgid "Tip:"
+msgstr "Aholkua:"
 
 #: includes/class-pn-cookies-manager-settings.php:456
 #: includes/class-pn-cookies-manager-settings.php:497
 msgid "Top"
-msgstr "Goian"
+msgstr "Gora"
 
-#: includes/class-pn-cookies-manager-forms.php:647
+#: includes/class-pn-cookies-manager-forms.php:664
 msgid "Transcribe Audio"
 msgstr "Audioa transkribatu"
 
-#: includes/class-pn-cookies-manager-forms.php:668
+#: includes/class-pn-cookies-manager-forms.php:685
 msgid "Transcribed text will appear here..."
-msgstr "Transkripzio testua hemen agertuko da..."
+msgstr "Transskribatutako testua hemen agertuko da..."
 
 #: includes/class-pn-cookies-manager-common.php:216
 msgid "Transcription completed"
-msgstr "Transkripzioa amaituta"
+msgstr "Transkripzioa amaitu da"
 
-#: includes/class-pn-cookies-manager-scanner.php:289
+#: includes/class-pn-cookies-manager-scanner.php:294
 msgid "Uncategorized"
-msgstr "Sailkatu gabea"
+msgstr "Kategoriarik gabe"
 
-#: includes/class-pn-cookies-manager-ajax.php:637
+#: includes/class-pn-cookies-manager-ajax.php:647
 #: includes/class-pn-cookies-manager-shortcodes.php:168
-#: includes/class-pn-cookies-manager-scanner.php:286
-#: includes/class-pn-cookies-manager-scanner.php:288
+#: includes/class-pn-cookies-manager-scanner.php:291
+#: includes/class-pn-cookies-manager-scanner.php:293
 msgid "Unknown"
 msgstr "Ezezaguna"
 
@@ -1913,14 +2322,22 @@ msgstr "Ezezaguna"
 msgid "Unknown error"
 msgstr "Errore ezezaguna"
 
-#: includes/class-pn-cookies-manager-scanner.php:309
+#: includes/class-pn-cookies-manager-tutorial.php:134
+msgid ""
+"Use the live preview to see how your banner will look before publishing."
+msgstr ""
+"Erabili zuzeneko aurrebista zure banner-a nolakoa izango den ikusteko, "
+"argitaratu aurretik."
+
+#: includes/class-pn-cookies-manager-scanner.php:314
 msgid "Used for advertising and marketing purposes."
 msgstr "Publizitate eta marketin helburuetarako erabiltzen da."
 
-#: includes/class-pn-cookies-manager-scanner.php:314
+#: includes/class-pn-cookies-manager-scanner.php:319
 msgid "Used to collect anonymous statistics about site usage."
 msgstr ""
-"Gunearen erabilerari buruzko estatistika anonimoak biltzeko erabiltzen da."
+"Webgunearen erabilerari buruzko estatistika anonimoak biltzeko erabiltzen "
+"da."
 
 #: includes/class-pn-cookies-manager-scanner.php:93
 msgid "Used to deliver, measure, and improve the relevance of ads."
@@ -1929,26 +2346,25 @@ msgstr "Iragarkien garrantzia emateko, neurtzeko eta hobetzeko erabiltzen da."
 #: includes/class-pn-cookies-manager-scanner.php:72
 msgid "Used to distinguish users by assigning a randomly generated number."
 msgstr ""
-"Ausaz sortutako zenbaki bat esleituz erabiltzaileak bereizteko erabiltzen da."
+"Erabiltzaileak bereizteko erabiltzen da, ausaz sortutako zenbaki bat emanez."
 
 #: includes/class-pn-cookies-manager-scanner.php:79
 msgid "Used to distinguish users. Expires after 24 hours."
 msgstr ""
-"Erabiltzaileak bereizteko erabiltzen da. 24 ordu igaro ondoren iraungitzen "
-"da."
+"Erabiltzaileak bereizteko erabiltzen da. 24 ordu igaro ondoren iraungiko da."
 
 #: includes/class-pn-cookies-manager-scanner.php:149
 msgid "Used to measure and improve the performance of advertising campaigns."
 msgstr ""
-"Publizitate kanpainen errendimendua neurtzeko eta hobetzeko erabiltzen da."
-
-#: includes/class-pn-cookies-manager-scanner.php:319
-msgid "Used to monitor and improve website performance."
-msgstr "Webgunearen errendimendua kontrolatu eta hobetzeko erabiltzen da."
+"Publizitate-kanpainen errendimendua neurtzeko eta hobetzeko erabiltzen da."
 
 #: includes/class-pn-cookies-manager-scanner.php:324
+msgid "Used to monitor and improve website performance."
+msgstr "Webgunearen errendimendua kontrolatzeko eta hobetzeko erabiltzen da."
+
+#: includes/class-pn-cookies-manager-scanner.php:329
 msgid "Used to remember user preferences and settings."
-msgstr "Erabiltzailearen lehentasunak eta ezarpenak gogoratzeko erabiltzen da."
+msgstr "Erabiltzaileen hobespenak eta ezarpenak gogoratzeko erabiltzen da."
 
 #: includes/class-pn-cookies-manager-scanner.php:142
 msgid "Used to store and track conversions."
@@ -1959,75 +2375,80 @@ msgid ""
 "Used to throttle request rate, limiting data collection on high traffic "
 "sites."
 msgstr ""
-"Eskaera-tasa mugatzeko erabiltzen da, trafiko handiko guneetan datuen "
+"Eskaeren tasa kontrolatzeko erabiltzen da, trafiko handiko guneetan datu "
 "bilketa mugatuz."
 
 #: includes/class-pn-cookies-manager-scanner.php:100
 msgid "Used to track conversions from Facebook ads."
-msgstr ""
-"Facebook iragarkietatik lortutako bihurketak jarraitzeko erabiltzen da."
+msgstr "Facebook iragarkien bihurketen jarraipena egiteko erabiltzen da."
 
-#: includes/class-pn-cookies-manager-settings.php:1137
+#: includes/class-pn-cookies-manager-tutorial.php:97
+msgid "User preference tracking and consent logs"
+msgstr "Erabiltzaileen hobespenen eta baimenaren erregistroa"
+
+#: includes/class-pn-cookies-manager-settings.php:1283
 msgid "User profiles, directories, role management and analytics."
-msgstr "Erabiltzaile-profilak, direktorioak, rolen kudeaketa eta analisiak."
+msgstr "Erabiltzaile-profilak, direktorioa, rolen kudeaketa eta azterketa."
 
-#: includes/class-pn-cookies-manager-settings.php:1020
+#: includes/class-pn-cookies-manager-settings.php:1159
 msgid "User Roles"
-msgstr "Erabiltzaileen rolak"
+msgstr "Erabiltzaile-rolak"
 
-#: includes/class-pn-cookies-manager-forms.php:744
+#: includes/class-pn-cookies-manager-forms.php:761
 #, php-format
 msgid "Users with %s Role"
 msgstr "%s rola duten erabiltzaileak"
 
 #: includes/class-pn-cookies-manager-settings.php:451
 msgid "Vertical position"
-msgstr "Posizio bertikala"
+msgstr "Jarrera zutik"
 
-#: includes/class-pn-cookies-manager-forms.php:847
-#: includes/admin/class-pn-cookies-manager-admin.php:112
+#: includes/class-pn-cookies-manager-forms.php:864
+#: includes/admin/class-pn-cookies-manager-admin.php:117
 msgid "View"
 msgstr "Ikusi"
 
-#: includes/class-pn-cookies-manager-scanner.php:421
+#: includes/class-pn-cookies-manager-scanner.php:426
 msgid "Vimeo video player cookie used for analytics."
-msgstr ""
-"Vimeo bideo erreproduzitzailearen cookiea analisietarako erabiltzen da."
+msgstr "Analisirako erabiltzen den Vimeo bideo erreproduzitzailearen cookiea."
 
 #: templates/pn-cookies-manager-banner.php:52
 #: includes/class-pn-cookies-manager-settings.php:609
-#: includes/admin/class-pn-cookies-manager-admin.php:76
+#: includes/admin/class-pn-cookies-manager-admin.php:81
 msgid "We use cookies"
 msgstr "Cookieak erabiltzen ditugu"
 
 #: templates/pn-cookies-manager-banner.php:55
 #: includes/class-pn-cookies-manager-settings.php:619
-#: includes/admin/class-pn-cookies-manager-admin.php:77
+#: includes/admin/class-pn-cookies-manager-admin.php:82
 msgid ""
 "We use cookies to improve your experience. By continuing to browse, you "
 "accept our use of cookies."
 msgstr ""
-"Zure esperientzia hobetzeko cookieak erabiltzen ditugu. Nabigatzen "
-"jarraitzen baduzu, gure cookien erabilera onartzen duzula esan nahi du."
+"Cookieak erabiltzen ditugu zure esperientzia hobetzeko. Nabigatzen "
+"jarraitzen baduzu, gure cookieen erabilera onartzen duzu."
+
+#: includes/class-pn-cookies-manager-tutorial.php:86
+msgid "Welcome to PN Cookies Manager"
+msgstr "Ongi etorri PN cookie-kudeatzailera"
 
 #: includes/class-pn-cookies-manager-settings.php:78
 msgid "WooCommerce cookie that helps manage the shopping cart contents."
 msgstr ""
-"WooCommerce cookiea, erosketa-saskiaren edukia kudeatzen laguntzen duena."
+"Erosketa saskiaren edukia kudeatzen laguntzen duen WooCommerce cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:84
 msgid "WooCommerce cookie that tracks whether there are items in the cart."
 msgstr ""
-"WooCommerce cookiea, erosketa-saskian elementuak dauden ala ez kontrolatzen "
-"duena."
+"WooCommerce cookie-a saskian elementurik badagoen jarraipena egiten duena."
 
 #: includes/class-pn-cookies-manager-settings.php:40
 #: includes/class-pn-cookies-manager-scanner.php:156
 msgid ""
 "WordPress authentication cookie used to securely identify a logged-in user."
 msgstr ""
-"WordPress autentifikazio cookiea saioa hasi duen erabiltzaile bat modu "
-"seguruan identifikatzeko erabiltzen da."
+"Saioa hasitako erabiltzailea modu seguruan identifikatzeko erabiltzen den "
+"WordPress autentifikazio cookiea."
 
 #: includes/class-pn-cookies-manager-settings.php:317
 msgid "wp-login.php"
@@ -2035,52 +2456,77 @@ msgstr "wp-login.php"
 
 #: includes/class-pn-cookies-manager-settings.php:319
 msgid "wp-lostpassword"
-msgstr "wp-galdutako pasahitza"
+msgstr "wp-pasahitza galdu da"
 
 #: includes/class-pn-cookies-manager-settings.php:318
 msgid "wp-register.php"
-msgstr "wp-erregistroa.php"
+msgstr "wp-register.php"
 
 #: includes/class-pn-cookies-manager-settings.php:72
 msgid ""
 "WPML plugin cookie that stores the current language selected by the user."
 msgstr ""
-"Erabiltzaileak hautatutako hizkuntza gordetzen duen WPML plugin cookiea."
+"Erabiltzaileak hautatutako uneko hizkuntza gordetzen duen WPML plugin "
+"cookiea."
 
-#: includes/class-pn-cookies-manager-forms.php:1043
+#: includes/class-pn-cookies-manager-forms.php:1092
 msgid "Yes"
 msgstr "Bai"
 
-#: includes/admin/class-pn-cookies-manager-admin.php:110
+#: includes/admin/class-pn-cookies-manager-admin.php:115
 msgid ""
 "You are about to scan %d pages. This may take several minutes and could "
 "timeout on some servers. We recommend scanning 20 pages or less at a time. "
 "Continue?"
 msgstr ""
-"%d orrialde eskaneatzear zaude. Minutu batzuk iraun ditzake eta zerbitzari "
-"batzuetan denbora-muga gainditu daiteke. Aldi berean 20 orrialde edo "
-"gutxiago eskaneatzea gomendatzen dugu. Jarraitu?"
+"%d orriak eskaneatzear zaude. Honek minutu batzuk behar izan ditzake eta "
+"denbora-muga iraungi daiteke zerbitzari batzuetan. aldi berean 20 orrialde "
+"edo gutxiago eskaneatzea gomendatzen dugu. Jarraitu nahi duzu?"
 
-#: includes/class-pn-cookies-manager-ajax.php:563
+#: includes/class-pn-cookies-manager-ajax.php:573
 msgid "You do not have permission to import cookies."
 msgstr "Ez duzu cookieak inportatzeko baimenik."
 
 #: includes/class-pn-cookies-manager-ajax.php:105
-#: includes/class-pn-cookies-manager-forms.php:733
+#: includes/class-pn-cookies-manager-forms.php:750
 msgid "You do not have permission to manage user roles."
-msgstr "Ez duzu baimenik erabiltzaile-rolak kudeatzeko."
+msgstr "Ez duzu erabiltzaile-rolak kudeatzeko baimenik."
 
-#: includes/class-pn-cookies-manager-ajax.php:272
+#: includes/class-pn-cookies-manager-ajax.php:282
 msgid "You do not have permission to save scans."
-msgstr "Ez duzu eskaneatuak gordetzeko baimenik."
+msgstr "Ez duzu eskaneatzea gordetzeko baimenik."
 
-#: includes/class-pn-cookies-manager-ajax.php:241
-#: includes/class-pn-cookies-manager-ajax.php:313
+#: includes/class-pn-cookies-manager-ajax.php:251
+#: includes/class-pn-cookies-manager-ajax.php:323
 msgid "You do not have permission to scan cookies."
 msgstr "Ez duzu cookieak eskaneatzeko baimenik."
 
-#: includes/class-pn-cookies-manager-scanner.php:409
+#: includes/class-pn-cookies-manager-tutorial.php:224
+msgid ""
+"You now know the basics of PN Cookies Manager. Your website is ready to "
+"comply with cookie consent regulations."
+msgstr ""
+"Orain ezagutzen dituzu PN Cookies Manager-en oinarriak. Zure webgunea "
+"cookieen baimenaren araudia betetzeko prest dago."
+
+#: includes/class-pn-cookies-manager-tutorial.php:221
+msgid "You're All Set!"
+msgstr "Dena prest dago!"
+
+#: includes/class-pn-cookies-manager-scanner.php:414
 msgid "YouTube video player cookie used to track video preferences."
 msgstr ""
-"YouTube bideo erreproduzitzailearen cookiea bideoen lehentasunak jarraitzeko "
+"YouTube bideo-erreproduzitzailearen cookiea bideo-hobespenak jarraitzeko "
 "erabiltzen da."
+
+msgid "Customers Manager"
+msgstr "Bezeroen kudeatzailea"
+
+msgid "Tasks Manager"
+msgstr "Zereginen kudeatzailea"
+
+msgid "Learning Manager"
+msgstr "Prestakuntza arduraduna"
+
+msgid "Cookies Manager Settings"
+msgstr "Cookie-kudeatzailearen ezarpenak"

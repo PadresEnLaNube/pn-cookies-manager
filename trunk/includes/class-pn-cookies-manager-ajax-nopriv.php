@@ -10,6 +10,10 @@
  * @subpackage PN_COOKIES_MANAGER/includes
  * @author     Padres en la Nube
  */
+if (!defined('ABSPATH')) {
+  exit; // Exit if accessed directly.
+}
+
 class PN_COOKIES_MANAGER_Ajax_Nopriv {
   /**
    * Load the plugin templates.
@@ -40,13 +44,15 @@ class PN_COOKIES_MANAGER_Ajax_Nopriv {
 
       $pn_cookies_manager_ajax_keys_raw = !empty($_POST['pn_cookies_manager_ajax_keys']) ? map_deep(wp_unslash($_POST['pn_cookies_manager_ajax_keys']), 'sanitize_text_field') : [];
       $pn_cookies_manager_ajax_keys = array_map(function($key) {
+        $key = is_array($key) ? $key : [];
         return array(
-          'id' => sanitize_key($key['id']),
-          'node' => sanitize_key($key['node']),
-          'type' => sanitize_key($key['type']),
-          'multiple' => isset($key['multiple']) ? $key['multiple'] : ''
+          'id' => isset($key['id']) && is_scalar($key['id']) ? sanitize_key($key['id']) : '',
+          'node' => isset($key['node']) && is_scalar($key['node']) ? sanitize_key($key['node']) : '',
+          'type' => isset($key['type']) && is_scalar($key['type']) ? sanitize_key($key['type']) : '',
+          'multiple' => isset($key['multiple']) && is_scalar($key['multiple']) ? sanitize_text_field($key['multiple']) : '',
+          'field_config' => !empty($key['field_config']) && is_array($key['field_config']) ? $key['field_config'] : []
         );
-      }, $pn_cookies_manager_ajax_keys_raw);
+      }, is_array($pn_cookies_manager_ajax_keys_raw) ? $pn_cookies_manager_ajax_keys_raw : []);
 
       $pn_cookies_manager_key_value = [];
 
@@ -139,7 +145,14 @@ class PN_COOKIES_MANAGER_Ajax_Nopriv {
           if (!empty($pn_cookies_manager_key_value) && !empty($pn_cookies_manager_form_type)) {
             $pn_cookies_manager_form_subtype = !empty($_POST['pn_cookies_manager_form_subtype']) ? sanitize_text_field(wp_unslash($_POST['pn_cookies_manager_form_subtype'])) : '';
 
-            if ($pn_cookies_manager_form_type === 'option' && !is_user_logged_in()) {
+            // Default-deny: this plugin only saves option forms, and only
+            // for administrators. Unknown form types and non-admin
+            // callers are rejected instead of falling through to the
+            // pn_cookies_manager_form_save action unauthenticated.
+            if ($pn_cookies_manager_form_type !== 'option') {
+              echo wp_json_encode(['error_key' => 'pn_cookies_manager_form_save_error_unknown_type']);exit;
+            }
+            if (!PN_COOKIES_MANAGER_Functions_User::pn_cookies_manager_user_is_admin(get_current_user_id())) {
               echo wp_json_encode(['error_key' => 'pn_cookies_manager_form_save_error_unlogged']);exit;
             }else{
               if ($pn_cookies_manager_form_type === 'option') {

@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: PN Cookies Manager\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-12-26 08:36+0000\n"
-"PO-Revision-Date: 2026-10-12 13:59+0000\n"
+"PO-Revision-Date: 2026-12-19 18:46+0100\n"
 "Last-Translator: Relatia.es\n"
 "Language-Team: Español\n"
 "Language: es_ES\n"
@@ -237,7 +237,7 @@ msgstr "Color alternativo"
 
 #: includes/class-pn-cookies-manager-common.php:182
 msgid "An error has occurred. Please try again in a few minutes."
-msgstr "Se ha producido un error. Inténtelo de nuevo en unos minutos."
+msgstr "Se ha producido un error. Inténtalo de nuevo en unos minutos."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:105
 msgid "An error occurred during the scan."
@@ -272,13 +272,11 @@ msgstr "Los datos analíticos han sido eliminados."
 msgid ""
 "Are you sure you want to delete all analytics data? This action cannot be "
 "undone."
-msgstr ""
-"¿Está seguro de que desea eliminar todos los datos analíticos? Esta acción "
-"no se puede deshacer."
+msgstr "¿Seguro que quieres eliminar todos los datos analíticos? Esta acción no se puede deshacer."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:119
 msgid "Are you sure you want to delete this scan?"
-msgstr "¿Está seguro de que desea eliminar este escaneo?"
+msgstr "¿Seguro que quieres eliminar este escaneo?"
 
 #: includes/class-pn-cookies-manager-settings.php:1419
 msgid ""
@@ -290,9 +288,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-analytics.php:696
 msgid "Are you sure you want to purge old consent log entries?"
-msgstr ""
-"¿Está seguro de que desea eliminar las entradas antiguas del registro de "
-"consentimiento?"
+msgstr "¿Seguro que quieres eliminar las entradas antiguas del registro de consentimiento?"
 
 #: includes/class-pn-cookies-manager-forms.php:781
 #, php-format
@@ -362,9 +358,7 @@ msgstr "privacidad"
 
 #: includes/class-pn-cookies-manager-settings.php:901
 msgid "Block scripts and iframes from loading before user consent is given."
-msgstr ""
-"Bloquear la carga de scripts e iframes antes de que el usuario dé su "
-"consentimiento."
+msgstr "Bloquear la carga de scripts e iframes antes de que el usuario dé su consentimiento."
 
 #: assets/js/blocks/block.json:1
 msgctxt "block title"
@@ -418,9 +412,7 @@ msgstr "Centro (modal)"
 msgid ""
 "Check our documentation or use the tooltips throughout the interface for "
 "guidance."
-msgstr ""
-"Consulte nuestra documentación o utilice las sugerencias emergentes "
-"disponibles en toda la interfaz para obtener ayuda."
+msgstr "Consulta nuestra documentación o utiliza las sugerencias emergentes disponibles en toda la interfaz para obtener ayuda."
 
 #: includes/class-pn-cookies-manager-settings.php:362
 msgid "Checkout Page"
@@ -509,20 +501,13 @@ msgid ""
 "Configure preventive blocking of scripts and iframes before user consent. "
 "Scripts matching these patterns will be blocked until the user grants "
 "consent for the corresponding category."
-msgstr ""
-"Configure el bloqueo preventivo de scripts e iframes antes del "
-"consentimiento del usuario. Los scripts que coincidan con estos patrones se "
-"bloquearán hasta que el usuario otorgue su consentimiento para la categoría "
-"correspondiente."
+msgstr "Configura el bloqueo preventivo de scripts e iframes antes del consentimiento del usuario. Los scripts que coincidan con estos patrones se bloquearán hasta que el usuario otorgue su consentimiento para la categoría correspondiente."
 
 #: includes/class-pn-cookies-manager-settings.php:955
 msgid ""
 "Configure privacy compliance features including GPC support, regional "
 "defaults, and consent mode."
-msgstr ""
-"Configure las funciones de cumplimiento de la privacidad, incluyendo la "
-"compatibilidad con GPC, la configuración regional predeterminada y el modo "
-"de consentimiento."
+msgstr "Configura las funciones de cumplimiento de la privacidad, incluyendo la compatibilidad con GPC, la configuración regional predeterminada y el modo de consentimiento."
 
 #: includes/class-pn-cookies-manager-tutorial.php:124
 msgid ""
@@ -547,8 +532,7 @@ msgstr "Configurar el diseño del complemento."
 
 #: includes/class-pn-cookies-manager-settings.php:485
 msgid "Configure the position and layout of the cookie consent banner."
-msgstr ""
-"Configure la posición y el diseño del banner de consentimiento de cookies."
+msgstr "Configura la posición y el diseño del banner de consentimiento de cookies."
 
 #: includes/class-pn-cookies-manager-settings.php:444
 msgid ""
@@ -892,22 +876,14 @@ msgid ""
 "Enable consent analytics to track user cookie preferences (accept, reject, "
 "custom). When disabled, consent clicks will not be recorded and the "
 "Analytics submenu will be hidden."
-msgstr ""
-"Habilite el análisis de consentimiento para realizar un seguimiento de las "
-"preferencias de cookies del usuario (aceptar, rechazar, personalizado). "
-"Cuando esté desactivado, no se registrarán los clics de consentimiento y el "
-"submenú de Análisis se ocultará."
+msgstr "Habilita el análisis de consentimiento para realizar un seguimiento de las preferencias de cookies del usuario (aceptar, rechazar, personalizado). Cuando esté desactivado, no se registrarán los clics de consentimiento y el submenú de Análisis se ocultará."
 
 #: includes/class-pn-cookies-manager-settings.php:1039
 msgid ""
 "Enable Google Additional Consent Mode (v2). When active, the plugin will "
 "send consent signals (ad_storage, analytics_storage, ad_user_data, "
 "ad_personalization) to Google services based on user preferences."
-msgstr ""
-"Habilite el Modo de Consentimiento Adicional de Google (v2). Cuando esté "
-"activo, el complemento enviará señales de consentimiento (ad_storage, "
-"analytics_storage, ad_user_data, ad_personalization) a los servicios de "
-"Google según las preferencias del usuario."
+msgstr "Habilita el Modo de Consentimiento Adicional de Google (v2). Cuando esté activo, el complemento enviará señales de consentimiento (ad_storage, analytics_storage, ad_user_data, ad_personalization) a los servicios de Google según las preferencias del usuario."
 
 #: includes/class-pn-cookies-manager-settings.php:900
 msgid "Enable script blocking"
@@ -921,9 +897,7 @@ msgstr "Optimiza tu flujo de trabajo con estos plugins complementarios."
 msgid ""
 "Ensure your website meets GDPR and other privacy regulations with built-in "
 "compliance features."
-msgstr ""
-"Asegúrese de que su sitio web cumpla con el RGPD y otras normativas de "
-"privacidad mediante funciones de cumplimiento integradas."
+msgstr "Asegúrate de que tu sitio web cumpla con el RGPD y otras normativas de privacidad mediante funciones de cumplimiento integradas."
 
 #: includes/class-pn-cookies-manager-scanner.php:114
 msgid "Ensures data from subsequent visits is attributed to the same user."
@@ -1033,7 +1007,7 @@ msgstr "No se pudieron exportar los resultados del escaneo."
 
 #: includes/class-pn-cookies-manager-tutorial.php:227
 msgid "Fine-tune settings as needed"
-msgstr "Ajuste la configuración según sea necesario."
+msgstr "Ajusta la configuración según sea necesario."
 
 #: includes/class-pn-cookies-manager-tutorial.php:245
 msgid "Finish Tutorial"
@@ -1084,7 +1058,7 @@ msgstr "Sistema de geolocalización alternativo"
 
 #: includes/class-pn-cookies-manager-tutorial.php:103
 msgid "Get Started"
-msgstr "Comience"
+msgstr "Comienza"
 
 #: includes/class-pn-cookies-manager-settings.php:992
 msgid "Global Privacy Control (GPC)"
@@ -1192,7 +1166,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:313
 msgid "Home"
-msgstr "Hogar"
+msgstr "Inicio"
 
 #: includes/class-pn-cookies-manager-settings.php:522
 msgid "Horizontal alignment"
@@ -1271,9 +1245,7 @@ msgstr "Posición del icono"
 msgid ""
 "If you activate this option the plugin will remove all options on "
 "deactivation. Please, be careful. This process cannot be undone."
-msgstr ""
-"Si activa esta opción, el complemento eliminará todas las opciones al "
-"desactivarlo. Tenga cuidado. Este proceso es irreversible."
+msgstr "Si activa esta opción, el complemento eliminará todas las opciones al desactivarlo. Ten cuidado. Este proceso es irreversible."
 
 #: includes/class-pn-cookies-manager-settings.php:1327
 msgid "Import settings"
@@ -1378,7 +1350,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:632
 msgid "Link to your privacy policy page."
-msgstr "Enlace a su página de política de privacidad."
+msgstr "Enlace a tu página de política de privacidad."
 
 #: includes/class-pn-cookies-manager-settings.php:162
 msgid ""
@@ -1523,11 +1495,11 @@ msgstr "Cookies necesarias"
 
 #: includes/class-pn-cookies-manager-tutorial.php:233
 msgid "Need help?"
-msgstr "¿Necesitar ayuda?"
+msgstr "¿Necesitas ayuda?"
 
 #: includes/class-pn-cookies-manager-tutorial.php:285
 msgid "Next"
-msgstr "Próximo"
+msgstr "Siguiente"
 
 #: includes/class-pn-cookies-manager-forms.php:1092
 msgid "No"
@@ -1622,7 +1594,7 @@ msgstr "El número debe ser como máximo %s."
 #: includes/class-pn-cookies-manager-forms.php:536
 #: includes/class-pn-cookies-manager-forms.php:571
 msgid "Order element"
-msgstr "Elemento de orden"
+msgstr "Ordenar elemento"
 
 #: includes/class-pn-cookies-manager-common.php:202
 msgid "Ordered element"
@@ -1693,7 +1665,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-validation.php:139
 msgid "Please enter a valid date."
-msgstr "Por favor, introduzca una fecha válida."
+msgstr "Por favor, introduce una fecha válida."
 
 #: includes/class-pn-cookies-manager-validation.php:65
 msgid "Please enter a valid email address."
@@ -1701,23 +1673,23 @@ msgstr "Por favor, introduce una dirección de correo electrónico válida."
 
 #: includes/class-pn-cookies-manager-validation.php:84
 msgid "Please enter a valid number."
-msgstr "Por favor, introduzca un número válido."
+msgstr "Por favor, introduce un número válido."
 
 #: includes/class-pn-cookies-manager-validation.php:74
 msgid "Please enter a valid URL."
-msgstr "Introduzca una URL válida."
+msgstr "Introduce una URL válida."
 
 #: includes/class-pn-cookies-manager-validation.php:148
 msgid "Please select a valid option."
-msgstr "Seleccione una opción válida."
+msgstr "Selecciona una opción válida."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:103
 msgid "Please select at least one page to scan."
-msgstr "Seleccione al menos una página para escanear."
+msgstr "Selecciona al menos una página para escanear."
 
 #: includes/class-pn-cookies-manager-validation.php:165
 msgid "Please select valid options."
-msgstr "Seleccione opciones válidas."
+msgstr "Selecciona opciones válidas."
 
 #: includes/class-pn-cookies-manager-settings.php:1224
 #: includes/class-pn-cookies-manager-settings.php:1225
@@ -1752,7 +1724,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:285
 msgid "Preview Banner"
-msgstr "Banner de vista previa"
+msgstr "Vista previa del banner"
 
 #: includes/class-pn-cookies-manager-tutorial.php:226
 msgid "Preview your cookie banner on the frontend"
@@ -1845,7 +1817,7 @@ msgstr "Grabación..."
 
 #: includes/class-pn-cookies-manager-settings.php:976
 msgid "Regional consent defaults"
-msgstr "Incumplimiento de consentimiento regional"
+msgstr "Consentimiento regional predeterminado"
 
 #: includes/class-pn-cookies-manager-settings.php:809
 msgid ""
@@ -2066,9 +2038,7 @@ msgstr "Seleccionar imágenes"
 msgid ""
 "Select one or more pages to scan for cookies. Hold Ctrl (Windows) or Cmd "
 "(Mac) to select multiple pages."
-msgstr ""
-"Seleccione una o más páginas para buscar cookies. Mantenga pulsada la tecla "
-"Ctrl (Windows) o Cmd (Mac) para seleccionar varias páginas."
+msgstr "Selecciona una o más páginas para buscar cookies. Mantén pulsada la tecla Ctrl (Windows) o Cmd (Mac) para seleccionar varias páginas."
 
 #: includes/class-pn-cookies-manager-common.php:203
 #: includes/class-pn-cookies-manager-settings.php:453
@@ -2088,15 +2058,15 @@ msgstr "Seleccionar opciones"
 
 #: includes/class-pn-cookies-manager-settings.php:466
 msgid "Select the horizontal position of the cookie icon."
-msgstr "Seleccione la posición horizontal del icono de la cookie."
+msgstr "Selecciona la posición horizontal del icono de la cookie."
 
 #: includes/class-pn-cookies-manager-settings.php:508
 msgid "Select the layout style for the banner."
-msgstr "Seleccione el estilo de diseño para el banner."
+msgstr "Selecciona el estilo de diseño para el banner."
 
 #: includes/class-pn-cookies-manager-settings.php:452
 msgid "Select the vertical position of the cookie icon."
-msgstr "Seleccione la posición vertical del icono de la cookie."
+msgstr "Selecciona la posición vertical del icono de la cookie."
 
 #: includes/class-pn-cookies-manager-forms.php:772
 msgid "Select Users"
@@ -2112,7 +2082,7 @@ msgstr "Seleccionar vídeos"
 
 #: includes/class-pn-cookies-manager-settings.php:493
 msgid "Select where the cookie banner will be displayed on the page."
-msgstr "Seleccione dónde se mostrará el banner de cookies en la página."
+msgstr "Selecciona dónde se mostrará el banner de cookies en la página."
 
 #: includes/class-pn-cookies-manager-common.php:222
 msgid "Server error: Internal server problem"
@@ -2283,9 +2253,7 @@ msgstr "Este campo"
 msgid ""
 "This will add the scanned cookies to the Cookie Registry. Existing cookies "
 "will not be duplicated. Continue?"
-msgstr ""
-"Esto añadirá las cookies escaneadas al Registro de cookies. Las cookies "
-"existentes no se duplicarán. ¿Desea continuar?"
+msgstr "Esto añadirá las cookies escaneadas al Registro de cookies. Las cookies existentes no se duplicarán. ¿Quieres continuar?"
 
 #: includes/class-pn-cookies-manager-settings.php:1420
 msgid "This will overwrite your current settings. Continue?"
@@ -2423,7 +2391,7 @@ msgstr "Posición vertical"
 #: includes/class-pn-cookies-manager-forms.php:864
 #: includes/admin/class-pn-cookies-manager-admin.php:117
 msgid "View"
-msgstr "Vista"
+msgstr "Ver"
 
 #: includes/class-pn-cookies-manager-scanner.php:426
 msgid "Vimeo video player cookie used for analytics."
@@ -2439,11 +2407,11 @@ msgstr "Utilizamos cookies"
 #: includes/class-pn-cookies-manager-settings.php:619
 #: includes/admin/class-pn-cookies-manager-admin.php:82
 msgid ""
-"We use cookies to improve your experience. By continuing to browse, you "
-"accept our use of cookies."
+"We use cookies to improve your experience. Choose which categories you "
+"accept; you can change your choice at any time."
 msgstr ""
-"Utilizamos cookies para mejorar tu experiencia. Si continúas navegando, "
-"aceptas nuestro uso de cookies."
+"Utilizamos cookies para mejorar tu experiencia. Elige qué categorías "
+"aceptas; puedes cambiar tu elección en cualquier momento."
 
 #: includes/class-pn-cookies-manager-tutorial.php:86
 msgid "Welcome to PN Cookies Manager"
@@ -2535,3 +2503,15 @@ msgid "YouTube video player cookie used to track video preferences."
 msgstr ""
 "Cookie del reproductor de vídeo de YouTube utilizada para rastrear las "
 "preferencias de vídeo."
+
+msgid "Customers Manager"
+msgstr "Gestor de clientes"
+
+msgid "Tasks Manager"
+msgstr "Gestor de tareas"
+
+msgid "Learning Manager"
+msgstr "Gestor de formación"
+
+msgid "Cookies Manager Settings"
+msgstr "Ajustes del gestor de cookies"

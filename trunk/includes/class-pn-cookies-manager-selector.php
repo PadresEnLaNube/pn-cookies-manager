@@ -30,7 +30,16 @@ class PN_COOKIES_MANAGER_Selector {
         add_action('admin_enqueue_scripts', array($this, 'enqueue_scripts'));
     }
 
-    public function enqueue_scripts() {
+    public function enqueue_scripts($hook_suffix = '') {
+        // Admin: only on plugin screens. Front end: follow the
+        // conditional enqueue decision.
+        if (is_admin()) {
+            if (!class_exists('PN_COOKIES_MANAGER_Common') || !PN_COOKIES_MANAGER_Common::pn_cookies_manager_is_own_admin_screen(is_string($hook_suffix) ? $hook_suffix : '')) {
+                return;
+            }
+        } elseif (class_exists('PN_COOKIES_MANAGER_Common') && !PN_COOKIES_MANAGER_Common::pn_cookies_manager_front_assets_needed()) {
+            return;
+        }
         wp_enqueue_style(
             'pn-cookies-manager-selector',
             plugin_dir_url(__FILE__) . 'assets/css/pn-cookies-manager-selector.css',

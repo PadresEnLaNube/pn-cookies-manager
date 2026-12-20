@@ -134,7 +134,7 @@
 
 .pncm-analytics-bar {
 	height: 12px;
-	background: #facfd2;
+	background: #f0f0f1;
 	border-radius: 6px;
 	overflow: hidden;
 }
@@ -211,7 +211,7 @@
 
 .pncm-analytics-chart__bar-wrapper {
 	display: flex;
-	min-width: 4px;
+	min-width: 0;
 	height: 22px;
 	border-radius: 4px;
 	overflow: hidden;
