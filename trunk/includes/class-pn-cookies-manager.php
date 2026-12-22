@@ -244,7 +244,11 @@ class PN_COOKIES_MANAGER {
 	 */
 	private function pn_cookies_manager_load_i18n() {
 		$plugin_i18n = new PN_COOKIES_MANAGER_i18n();
-		$this->pn_cookies_manager_loader->pn_cookies_manager_add_action('after_setup_theme', $plugin_i18n, 'pn_cookies_manager_load_plugin_textdomain');
+		// Load the text domain directly: this class is constructed
+		// on 'init', after 'after_setup_theme' has already fired,
+		// so a callback hooked there would never run and the
+		// bundled translations would never be registered.
+		$plugin_i18n->pn_cookies_manager_load_plugin_textdomain();
 	}
 
 	/**

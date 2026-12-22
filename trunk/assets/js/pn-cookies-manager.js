@@ -415,12 +415,12 @@
 
           var tab_previous = tab_link_active.prev();
           if (tab_previous.length) {
-            tab_wrapper.find('.pn-cookies-manager-navigator-previous').html('<a href="#" class="pn-cookies-manager-tab-btn pn-cookies-manager-text-decoration-none" data-pn-cookies-manager-id="' + tab_previous.attr('data-pn-cookies-manager-id') + '"><i class="material-icons-outlined pn-cookies-manager-vertical-align-middle pn-cookies-manager-mr-10">chevron_left</i>' + tab_previous.text() + '</a>');
+            tab_wrapper.find('.pn-cookies-manager-navigator-previous').html('<a href="#" class="pn-cookies-manager-tab-btn pn-cookies-manager-text-decoration-none" data-pn-cookies-manager-id="' + tab_previous.attr('data-pn-cookies-manager-id') + '">' + tab_previous.text() + '</a>');
           }
 
           var tab_next = tab_link_active.next();
           if (tab_next.length) {
-            tab_wrapper.find('.pn-cookies-manager-navigator-next').html('<a href="#" class="pn-cookies-manager-tab-btn pn-cookies-manager-text-decoration-none" data-pn-cookies-manager-id="' + tab_next.attr('data-pn-cookies-manager-id') + '">' + tab_next.text() + '<i class="material-icons-outlined pn-cookies-manager-vertical-align-middle pn-cookies-manager-ml-10">chevron_right</i></a>');
+            tab_wrapper.find('.pn-cookies-manager-navigator-next').html('<a href="#" class="pn-cookies-manager-tab-btn pn-cookies-manager-text-decoration-none" data-pn-cookies-manager-id="' + tab_next.attr('data-pn-cookies-manager-id') + '">' + tab_next.text() + '</a>');
           }
 
           if (clicked) {            

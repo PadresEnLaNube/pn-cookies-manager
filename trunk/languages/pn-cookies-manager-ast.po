@@ -189,7 +189,7 @@ msgstr "Amestar vídeos"
 
 #: includes/class-pn-cookies-manager-settings.php:966
 msgid "Advanced (default)"
-msgstr "Avanzáu (predeterminado)"
+msgstr "Avanzáu (predetermináu)"
 
 #: includes/class-pn-cookies-manager-settings.php:963
 msgid ""
@@ -424,7 +424,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:362
 msgid "Checkout Page"
-msgstr "Páxina de pago"
+msgstr "Páxina de pagu"
 
 #: includes/class-pn-cookies-manager-tutorial.php:127
 msgid "Choose banner position and layout"
@@ -444,7 +444,7 @@ msgstr "Borrar selección"
 
 #: templates/pn-cookies-manager-banner.php:183
 msgid "Close"
-msgstr "Cerrar"
+msgstr "Zarrar"
 
 #: includes/class-pn-cookies-manager-settings.php:760
 msgid ""
@@ -501,8 +501,8 @@ msgid ""
 "intuitive interface."
 msgstr ""
 "Xestión integral del consentimientu de cookies con escáner automatizado, "
-"rexistru intelixente y cumplimientu del RGPD. Escanie , clasifique y "
-"xestione les cookies con una interfaz intuitiva ."
+"rexistru intelixente y cumplimientu del RGPD. Escanie, clasifique y xestiona"
+" les cookies con una interfaz intuitiva."
 
 #: includes/class-pn-cookies-manager-settings.php:892
 msgid ""
@@ -615,7 +615,7 @@ msgstr "Categorización y xestión de cookies"
 
 #: includes/class-pn-cookies-manager-settings.php:855
 msgid "Cookie ID"
-msgstr "DÍI de cookie"
+msgstr "ID de cookie"
 
 #: includes/class-pn-cookies-manager-forms.php:815
 #: includes/class-pn-cookies-manager-shortcodes.php:156
@@ -759,8 +759,8 @@ msgid ""
 "be translated."
 msgstr ""
 "Personaliza los testos del banner. Dexa esti campu en blancu pa usar los "
-"testos traducibles predeterminados. Si introduces un valor personalizáu , va"
-" amosase talo como y nun se va traducir."
+"testos traducibles predeterminaos. Si introduces un valor personalizáu, va "
+"amosase talo como y nun se va traducir."
 
 #: includes/class-pn-cookies-manager-analytics.php:529
 msgid "Daily Trend"
@@ -776,25 +776,25 @@ msgstr "díes"
 
 #: includes/class-pn-cookies-manager-settings.php:643
 msgid "Default: \"Accept all\" (translatable)."
-msgstr "Predeterminado: \"Aceptar tou\" (traducible )."
+msgstr "Predetermináu: \"Aceptar tou\" (traducible)."
 
 #: includes/class-pn-cookies-manager-settings.php:665
 msgid "Default: \"Cookie settings\" (translatable)."
-msgstr "Predeterminado: \"Configuración de cookies\" (traducible )."
+msgstr "Predetermináu: \"Configuración de cookies\" (traducible)."
 
 #: includes/class-pn-cookies-manager-settings.php:654
 msgid "Default: \"Reject all\" (translatable)."
-msgstr "Predeterminado: \"Refugar tou\" (traducible )."
+msgstr "Predetermináu: \"Refugar tou\" (traducible)."
 
 #: includes/class-pn-cookies-manager-settings.php:621
 msgid "Default: \"We use cookies to improve your experience...\" (translatable)."
 msgstr ""
-"Predeterminado: \"Utilizamos cookies p'ameyorar la to esperiencia ...\" "
-"(traducible )."
+"Predetermináu: \"Utilizamos cookies p'ameyorar la to esperiencia...\" "
+"(traducible)."
 
 #: includes/class-pn-cookies-manager-settings.php:611
 msgid "Default: \"We use cookies\" (translatable)."
-msgstr "Predeterminado: \"Usamos cookies\" (traducible )."
+msgstr "Predetermináu: \"Usamos cookies\" (traducible)."
 
 #: includes/class-pn-cookies-manager-forms.php:867
 #: includes/admin/class-pn-cookies-manager-admin.php:118
@@ -1083,7 +1083,7 @@ msgstr "Sistema de geolocalización alternativu"
 
 #: includes/class-pn-cookies-manager-tutorial.php:103
 msgid "Get Started"
-msgstr "Empieza"
+msgstr "Empecipia"
 
 #: includes/class-pn-cookies-manager-settings.php:992
 msgid "Global Privacy Control (GPC)"
@@ -1228,9 +1228,9 @@ msgid ""
 "guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days"
 " (6 months)."
 msgstr ""
-"Cuántos díes almacena la cookie de consentimientu del usuariu . El RGPD "
+"Cuántos díes almacena la cookie de consentimientu del usuariu. El RGPD "
 "(según les directrices de la CNIL/EDPB) encamienta un máximu de 13 meses "
-"(aprosimao 395 díes). Valor predeterminado: 182 díes (6 meses)."
+"(aprosimao 395 díes). Valor predetermináu: 182 díes (6 meses)."
 
 #: includes/class-pn-cookies-manager-settings.php:977
 msgid ""
@@ -1238,9 +1238,9 @@ msgid ""
 "everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted"
 " everywhere."
 msgstr ""
-"Cómo xestionar los permisos predeterminados según la rexón del usuariu . "
-"Estrictu : refugáu perdayuri . Mistu : refugáu na UE/EEE, concedíu n'otros "
-"llugares. Indulxente : concedíu perdayuri ."
+"Cómo xestionar los permisos predeterminaos según la rexón del usuariu. "
+"Estrictu: refugáu perdayuri. Mistu: refugáu na UE/EEE, concedíu n'otros "
+"llugares. Indulxente: concedíu perdayuri."
 
 #: includes/class-pn-cookies-manager-settings.php:1002
 msgid "How to handle consent when user region cannot be detected."
@@ -1328,7 +1328,7 @@ msgstr "Rol especificáu non válidu ."
 
 #: includes/class-pn-cookies-manager-ajax.php:580
 msgid "Invalid scan ID."
-msgstr "DÍI d'escanio non válidu ."
+msgstr "ID d'escanio non válidu."
 
 #: includes/class-pn-cookies-manager-validation.php:157
 msgid "Invalid selection format."
@@ -1484,7 +1484,7 @@ msgstr ""
 msgid ""
 "Microsoft Clarity cookie that persists the Clarity User ID and preferences."
 msgstr ""
-"Cookie de Microsoft Clarity que caltien el DÍI d'usuariu y les preferencies "
+"Cookie de Microsoft Clarity que caltien el ID d'usuariu y les preferencies "
 "de Clarity."
 
 #: includes/class-pn-cookies-manager-settings.php:981
@@ -1581,7 +1581,7 @@ msgstr "Nun hai resultancies d'escanio pa esportar."
 #: includes/admin/class-pn-cookies-manager-admin.php:108
 msgid "No scan results to import. Please run a scan first."
 msgstr ""
-"Nun hai resultancies d'escanio pa importar. Execute un escanio primeru ."
+"Nun hai resultancies d'escanio pa importar. Executa un escanio primeru."
 
 #: includes/class-pn-cookies-manager-forms.php:876
 #: includes/admin/class-pn-cookies-manager-admin.php:116
@@ -1679,7 +1679,7 @@ msgstr "Erru de permisu : Erru na verificación de seguridad"
 
 #: includes/class-pn-cookies-manager-scanner.php:128
 msgid "Persists the Clarity User ID and preferences."
-msgstr "Caltien el DÍI d'usuariu y les preferencies de Clarity."
+msgstr "Caltien el ID d'usuariu y les preferencies de Clarity."
 
 #: includes/class-pn-cookies-manager-forms.php:639
 msgid "Play audio"
@@ -1693,23 +1693,23 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-validation.php:139
 msgid "Please enter a valid date."
-msgstr "Por favor, introduz una fecha válida ."
+msgstr "Por favor, introduz una fecha válida."
 
 #: includes/class-pn-cookies-manager-validation.php:65
 msgid "Please enter a valid email address."
-msgstr "Por favor, introduz una dirección de corréu electrónicu válida ."
+msgstr "Por favor, introduz una dirección de corréu electrónicu válida."
 
 #: includes/class-pn-cookies-manager-validation.php:84
 msgid "Please enter a valid number."
-msgstr "Por favor, introduz un númberu válidu ."
+msgstr "Por favor, introduz un númberu válidu."
 
 #: includes/class-pn-cookies-manager-validation.php:74
 msgid "Please enter a valid URL."
-msgstr "Introduz una URL válida ."
+msgstr "Introduz una URL válida."
 
 #: includes/class-pn-cookies-manager-validation.php:148
 msgid "Please select a valid option."
-msgstr "Escueye una opción válida ."
+msgstr "Escueye una opción válida."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:103
 msgid "Please select at least one page to scan."
@@ -1845,7 +1845,7 @@ msgstr "Grabación..."
 
 #: includes/class-pn-cookies-manager-settings.php:976
 msgid "Regional consent defaults"
-msgstr "Consentimiento rexonal predeterminado"
+msgstr "Consentimiento rexonal predetermináu"
 
 #: includes/class-pn-cookies-manager-settings.php:809
 msgid ""
@@ -2226,11 +2226,11 @@ msgstr "Almacena la preferencia d'idioma del usuariu ."
 
 #: includes/class-pn-cookies-manager-settings.php:980
 msgid "Strict - all denied (default)"
-msgstr "Estrictu : tou refugáu (predeterminado)"
+msgstr "Estrictu: tou refugáu (predetermináu)"
 
 #: includes/class-pn-cookies-manager-settings.php:1005
 msgid "Strict - treat as denied (default)"
-msgstr "Estrictu : tratar como refugáu (predeterminado)"
+msgstr "Estrictu: tratar como refugáu (predetermináu)"
 
 #: includes/class-pn-cookies-manager-settings.php:1019
 msgid "System"
@@ -2544,3 +2544,1215 @@ msgstr "Xestor de formación"
 
 msgid "Cookies Manager Settings"
 msgstr "Axustes del xestor de cookies"
+
+msgid ""
+"One line, entries separated by semicolons: id:name:purposes. The ID is the "
+"IAB Global Vendor List ID (1-4095), the name is optional, and purposes are "
+"TCF purpose IDs 1-10. Example: 755:Google Advertising Products:1,2,3,4,7. A "
+"vendor receives consent only when every purpose it declares is granted by "
+"the banner categories. This is a local list you maintain: nothing is fetched"
+" from IAB, vendor purposes are not verified against the Global Vendor List, "
+"and at most 200 vendors are kept. Invalid entries are dropped when saving."
+msgstr ""
+"Una llínea, entraes separaes por puntu y coma: id:nome:propósitos. El ID ye "
+"el ID de la llista global de provisores de IAB (1-4095), el nome ye opcional"
+" y los propósitos son los ID de propósitu del TCF 1-10. Exemplu: "
+"755:Productos publicitarios de Google:1,2,3,4,7. Un provisor recibe "
+"consentimientu namá cuando toles finalidaes que declara son concedíes poles "
+"categoríes del banner. Esta ye una llista local qu'ti caltien: nun se llogra"
+" nada de IAB, los propósitos de el provisores nun se verifiquen cola Llista "
+"global de provisores y caltiénense a lo más 200 provisores. Les entraes non "
+"válides esaníciense al guardar."
+
+msgid ""
+"A scan was run very recently. Please wait a few minutes before running "
+"another one."
+msgstr ""
+"Realizóse un escanio bien apocayá . Espere unos minutos antes d'executar "
+"otru ."
+
+msgid "Support"
+msgstr "Soporte"
+
+msgid ""
+"Weekly scan is off. Turn it on above to get a change report and email alerts"
+" when new cookies or pre-consent scripts appear."
+msgstr ""
+"L'analís selmanal ta desactiváu. Actívelo enriba pa llograr un informe de "
+"cambeos y alertes per corréu electrónicu cuando apaezan nueves cookies o "
+"scripts de consentimientu previu."
+
+msgid ""
+"How many pages each weekly scan samples, home page included (blog page, "
+"latest posts and recently modified pages fill the sample). Default: 6, "
+"maximum: 20."
+msgstr ""
+"Cuántes páxines escániense cada selmana, incluyida la páxina d'entamu (la "
+"páxina del blogue, les últimes publicaciones y les páxines modificaes "
+"apocayá completen l'amuesa). Predetermináu: 6, máximu: 20."
+
+msgid "PN Cookies Manager – Analytics"
+msgstr "Alministrador de cookies de PN – Analís"
+
+msgid ""
+"A cookie scan is already running. Please wait a few minutes and try again."
+msgstr ""
+"Yá se ta executando un analís de cookies. Espere unos minutos ya inténtelo "
+"de nuevu."
+
+msgid ""
+"These cookies collect information about how users use the website, such as "
+"which pages they visit most often, to help us optimize website performance."
+msgstr ""
+"Estes cookies arrexunten información sobro cómo los usuarios utilicen el "
+"sitiu web, como qué páxines visiten con más frecuencia, p'ayudanos a "
+"optimizar el rendimientu del sitio web."
+
+msgid ""
+"No cookies registered yet. Run Quick Setup below to add the presets, or add "
+"cookies manually in the Cookie Registry section."
+msgstr ""
+"Entá nun se rexistraron cookies. Executa la Configuración rápida de siguío "
+"p'amestar los axustes preestablecíos o amiesta cookies manualmente na "
+"sección Rexistro de cookies."
+
+msgid "Advertising cookies"
+msgstr "Galletes publicitaries"
+
+msgid "Disabled"
+msgstr "Desactiváu"
+
+msgid "You do not have permission to do this."
+msgstr "Nun tienes permisu pa faer esto ."
+
+msgid "Enabled"
+msgstr "Activáu"
+
+msgid ""
+"Optional, off by default: CCPA/CPRA \"Do Not Sell or Share\" opt-out for "
+"California/US visitors, experimental (non-certified) IAB TCF v2.2 basics for"
+" programmatic advertising, and sharing one consent across your subdomains. "
+"Nothing here changes the banner, Google Consent Mode v2 or the consent log "
+"until you turn it on."
+msgstr ""
+"Opcional, desactiváu de forma predeterminada: opción d'esclusión CCPA/CPRA "
+"\"Nun vender nin compartir\" pa visitantes de California/EE. UU., conceutos "
+"básicos esperimentales (non certificaos) de IAB TCF v2.2 pa publicidá "
+"programático y compartir un consentimientu en tolos tos subdominios. Nada "
+"equí camuda el banner, la Manera de consentimientu de Google v2 o el "
+"rexistru de consentimientu hasta que lo active."
+
+msgid ""
+"Enable the AI layer: abilities, REST discovery and llms.txt. Public read is "
+"on by default; turning this off removes this plugin's abilities, routes and "
+"llms.txt section (other PN plugins keep theirs)."
+msgstr ""
+"Habilita la capa de IA: habilidaes, descubrimientu REST y llms.txt. La "
+"llectura pública ta activada de forma predeterminada; desactivar esto "
+"esanicia les capacidaes, rutes y la sección llms.txt d'esti complementu "
+"(otros complementos de PN caltienen el suyu)."
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "AI integrations"
+msgstr "Integraciones de IA"
+
+msgid "New cookies/scripts present before consent:"
+msgstr "Nueves cookies/scripts presentes antes del consentimientu:"
+
+msgid "PN Suite"
+msgstr "Suite PN"
+
+msgid "Do Not Sell page URL"
+msgstr "URL de la páxina Nun vender"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid ""
+"Abilities provided by the PN suite of WordPress plugins (Padres en la Nube):"
+" CRM, email marketing, users, tasks/bookings, cookie consent and learning."
+msgstr ""
+"Capacidaes proporcionaes pol conxuntu de complementos de WordPress de PN "
+"(Padres na Nube): CRM, marketing per corréu electrónicu, usuarios, "
+"xeres/acutes, consentimientu de cookies y aprendizaxe."
+
+msgid "Scheduled scan report"
+msgstr "Informe d'escanio programáu"
+
+msgid "Not in the cookie registry: %s"
+msgstr "Non nel rexistru de cookies: %s"
+
+msgid ""
+"These cookies enable the website to remember choices you make (such as your "
+"language or the region you are in) and provide enhanced, more personal "
+"features."
+msgstr ""
+"Estes cookies dexen que'l sitiu web recuerde les elecciones que realices "
+"(como el to idioma o la rexón na que t'atopes) y apurre funciones ameyoraes "
+"y más personales."
+
+msgid "New cookies detected:"
+msgstr "Nueves cookies detectaes:"
+
+msgid "Total cookies:"
+msgstr "Cookies totales:"
+
+msgid "The latest %d reports are kept; older ones are deleted automatically."
+msgstr ""
+"Caltiénense los últimos informes %d; los más antiguos esaníciense "
+"automáticamente."
+
+msgid "Trusted proxy for geolocation"
+msgstr "Proxy fiable pa xeolocalización"
+
+msgid "Opt back in"
+msgstr "Volver participar"
+
+msgid "You %s on this site."
+msgstr "Yes %snesti sitiu ."
+
+msgid ""
+"Apply recommended defaults? This will populate cookie presets and enable "
+"privacy features."
+msgstr ""
+"¿Aplicar los valores predeterminaos encamentaos? Esto va completar los "
+"axustes preestablecíos de cookies y va habilitar funciones de privacidá."
+
+msgid "Scan completed. Found %1$d unique cookies on %2$d pages."
+msgstr ""
+"Escanio completáu. Atopáronse cookies úniques de %1$d nes páxines de %2$d."
+
+msgid ""
+"Your browser is also sending a Global Privacy Control (GPC) signal, which we"
+" honor as an opt-out."
+msgstr ""
+"El to navegador tamién unvia una señal de Control de privacidá global (GPC),"
+" que consideramos una opción d'esclusión."
+
+msgid "scheduled"
+msgstr "programáu"
+
+msgid "Consent analytics: enabled."
+msgstr "Analís de consentimientu : habilitáu ."
+
+msgid ""
+"No consent data recorded yet. Once visitors accept, reject or customise "
+"cookies on the banner, their choices will appear here."
+msgstr ""
+"Entá nun se rexistraron datos de consentimientu. Una vegada que los "
+"visitantes acepten, refuguen o personalicen les cookies nel banner, les sos "
+"opciones van apaecer equí."
+
+msgid "Once weekly (PN Cookies Manager scan)"
+msgstr "Una vegada per selmana (escanio de PN Cookies Manager)"
+
+msgid ""
+"Conditional CRM automations and generic OIDC single sign-on across the suite"
+msgstr ""
+"Automatizaciones de CRM condicionales y entamu de sesión únicu OIDC xenéricu"
+" en tola suite"
+
+msgid ""
+"Cookies are small text files that websites store on your device (computer, "
+"tablet or mobile) when you visit them. They are widely used to make websites"
+" work more efficiently, as well as to provide information to the site "
+"owners."
+msgstr ""
+"Les cookies son pequenos arquivos de testu que los sitios web almacenen nel "
+"to dispositivu (ordenador, tableta o móvil) cuando les visita. Utilícense "
+"llargamente pa faer que los sitios web funcionen de manera más eficiente, "
+"según p'apurrir información a los propietarios del sitiu."
+
+msgid ""
+"Note: some sampled pages could not be fetched in this run; the report lists "
+"the errors."
+msgstr ""
+"Nota : delles páxines d'amuesa non pudieron recuperase nesta execución; "
+"l'informe numbera los erros."
+
+msgid "Scanning is restricted to the standard http/https ports."
+msgstr "L'escanio ta acutáu a los puertos http/https estándar."
+
+msgid "Performance cookies"
+msgstr "Cookies de rendimientu"
+
+msgid ""
+"Once a week, scan the home page and a sample of key pages (anonymously, "
+"before consent) and compare with the previous scan. New cookies, cookies set"
+" before consent that are not registered as Necessary, and third-party "
+"scripts loading before consent are highlighted in the report below. On by "
+"default; the first run only creates a baseline."
+msgstr ""
+"Una vegada a la selmana, escanie la páxina d'entamu y una amuesa de páxines "
+"clave (de forma anónima, antes del consentimientu) y compáreles col escanio "
+"anterior. Nel siguiente informe destáquense les cookies nueves, les cookies "
+"configuraes antes del consentimientu que nun tán rexistraes como Necesaries "
+"y los scripts de terceros que se carguen antes del consentimientu. Activáu "
+"de forma predeterminada; la primer execución solo crea una llínea de base."
+
+msgid "Consent recorded"
+msgstr "Consentimientu rexistráu"
+
+msgid "Not set"
+msgstr "Nun ta configuráu"
+
+msgid ""
+"No scans yet. Select the pages to check above and click Start Scan to find "
+"the cookies your site sets."
+msgstr ""
+"Entá nun hai escaneos. Escueye les páxines pa verificar enriba y fai clic "
+"n'Empecipiar escanio p'atopar les cookies qu'establez el to sitiu."
+
+msgid "Scan complete. Found %1$d cookies on %2$d pages."
+msgstr "Escanio completu. Atopáronse cookies %1$d en páxines %2$d."
+
+msgid "Cookie scan alert"
+msgstr "Alerta d'escanio de cookies"
+
+msgid "%1$s role assigned to %2$d user(s) successfully."
+msgstr "Rol %1$sasignáu correchamente a los usuarios de %2$d."
+
+msgid "GCM v2:"
+msgstr "GCM v2:"
+
+msgid ""
+"Google Consent Mode v2: advanced, strict regional defaults, GPC enabled."
+msgstr ""
+"Manera de consentimientu de Google v2: avanzáu, valores predeterminaos "
+"rexonales estrictos, GPC habilitáu."
+
+msgid "%d new cookie detected"
+msgid_plural "%d new cookies detected"
+msgstr[0] "%d cookie nueva detectada"
+msgstr[1] "%d cookies nueves detectaes"
+
+msgid "No longer detected: %s"
+msgstr "Yá nun se detecta : %s"
+
+msgid "Owner:"
+msgstr "Propietariu :"
+
+msgid ""
+"Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save "
+"scan history."
+msgstr ""
+"Escanio completáu. Atopáronse cookies %1$d en páxines %2$d. Alvertencia: Non"
+" pudo guardase l'historial d'analís."
+
+msgid "GDPR/CCPA cookie consent banner, cookie scanner and consent logs."
+msgstr ""
+"Banner de consentimientu de cookies GDPR/CCPA, escáner de cookies y "
+"rexistros de consentimientu."
+
+msgid ""
+"Auto-configure could not save the recommended settings. Please check that "
+"options can be written and try again."
+msgstr ""
+"La configuración automática nun pudo guardar la configuración encamentada. "
+"Verifica que puedan escribise opciones ya inténtelo nuevamente."
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "TCF vendor list (minimal, local)"
+msgstr "Llista de provisores de TCF (mínimu, local)"
+
+msgid "Scan completed. Found %1$d cookies on %2$d pages."
+msgstr "Escanio completáu. Atopáronse cookies %1$d en páxines %2$d."
+
+msgid "opted out of the sale/sharing of personal data"
+msgstr "optó por nun vender/compartir datos personales"
+
+msgid "Active categories:"
+msgstr "Categoríes actives:"
+
+msgid ""
+"The scan could not fetch any page. Reloading to show the errors in the "
+"report (for example, sites resolving to a private IP cannot be scanned)."
+msgstr ""
+"L'escanio nun pudo recuperar nenguna páxina. Recargar p'amosar los erros nel"
+" informe (por casu, los sitios que se resuelven nuna IP quitada non pueden "
+"escaniase)."
+
+msgid "[%s] Cookie scan: new cookies or pre-consent scripts detected"
+msgstr ""
+"[%s] Escanio de cookies: nueves cookies o scripts de consentimientu previu "
+"detectaos"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro ta activu nesti sitiu, polo que nun hai nada qu'actualizar "
+"equí."
+
+msgid "Gutenberg Blocks"
+msgstr "Bloques de Gutenberg"
+
+msgid ""
+"Copy this raw HTML and paste it inside an HTML block in your page editor."
+msgstr ""
+"Copia esti HTML ensin formatu y péguelo dientro d'un bloque HTML nel to "
+"editor de páxines."
+
+msgid ""
+"Auto-generate cookie policy page content based on your registered cookies. "
+"Copy the output and paste it into your WordPress page editor."
+msgstr ""
+"Xenere automáticamente el conteníu de la páxina de política de cookies en "
+"función de les tos cookies rexistraes. Copia la resultancia y péguelo nel to"
+" editor de páxines de WordPress."
+
+msgid "Detected cookies not in the registry:"
+msgstr "Cookies detectaes non nel rexistru:"
+
+msgid "Step %1$d of %2$d"
+msgstr "Pasu %1$d de %2$d"
+
+msgid "Cross-subdomain consent cookie domain"
+msgstr "Dominiu de cookies de consentimientu ente subdominios"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Marcador de posición de precios: los planes y los precios van publicar en "
+"padresenlanube.com."
+
+msgid ""
+"The weekly cookie scan on %s found changes that may need your attention."
+msgstr ""
+"L'analís selmanal de cookies en %s atopó cambeos que pueden precisar la to "
+"atención."
+
+msgid "Pages sampled:"
+msgstr "Páxines amuesaes:"
+
+msgid ""
+"EXPERIMENTAL: this plugin is not a registered IAB CMP and this feature is "
+"not IAB-certified, so do not present its output as certified TCF consent and"
+" do not rely on it where a registered CMP is contractually required. When "
+"on, it provides a basic window.__tcfapi stub (ping, getTCData, "
+"addEventListener, removeEventListener, getVendorList), generates a "
+"simplified TC core string from the banner categories and the vendor list "
+"below, stores it in the euconsent-v2 cookie, and pushes it to the dataLayer "
+"alongside the existing Google Consent Mode signals. Purpose mapping: 1 = any"
+" non-necessary category, 2/3/4/7 = Advertising, 5/9 = Analytics, 6 = "
+"Functional, 8 = Analytics or Performance, 10 = Performance or Analytics; "
+"legitimate-interest purposes are always off. Off by default."
+msgstr ""
+"ESPERIMENTAL: esti complementu nun ye un CMP de IAB rexistráu y esta función"
+" nun ta certificada por IAB, polo que nun presente la so resultancia como "
+"consentimientu TCF certificáu y nun confíe nél cuando se rica "
+"contractualmente un CMP rexistráu. Cuando ta activáu, apurre un códigu "
+"auxiliar window.__tcfapi básicu (ping, getTCData, addEventListener, "
+"removeEventListener, getVendorList), xenera una cadena central de TC "
+"simplificada a partir de les categoríes de banner y la llista de provisores "
+"de siguío, almacénase na cookie euconsent-v2 y unviar a la capa de datos "
+"xuntu coles señales esistentes de la manera de consentimientu de Google. "
+"Mapéu de propósitu: 1 = cualesquier categoría non necesaria, 2/3/4/7 = "
+"Publicidá, 5/9 = Analís, 6 = Funcional, 8 = Analís o Rendimientu, 10 = "
+"Rendimientu o Analís; Los fines d'interés lexítimu siempres tán desactivaos."
+" Desactiváu de forma predeterminada."
+
+msgid "Recent scheduled scans"
+msgstr "Escaneos programaos recién"
+
+msgid "Copied!"
+msgstr "¡Copiáu !"
+
+msgid "You have opted out."
+msgstr "Optasti por non participar."
+
+msgid "1. What are cookies?"
+msgstr "1. ¿Qué son les cookies?"
+
+msgid "Go to Settings"
+msgstr "Dir a configuración"
+
+msgid "The scan could not be completed. Please try again."
+msgstr "Non pudo completase l'escanio. Por favor inténtalo de nuevu ."
+
+msgid "%s is set before consent and is not in the cookie registry"
+msgstr ""
+"%s configúrase antes del consentimientu y nun ta nel rexistru de cookies"
+
+msgid "Scanning... this can take up to a minute."
+msgstr "Escaniando ... esto puede tardar hasta un minutu ."
+
+msgid ""
+"White-label cookie banner with your agency logo and colours (stored free "
+"settings untouched)"
+msgstr ""
+"Banner de cookies de marca blanca col logotipu y el colores de la to axencia"
+" (la configuración gratuita almacénase intacta)"
+
+msgid "GPC:"
+msgstr "GPC:"
+
+msgid "New cookie detected: %s"
+msgstr "Nueva cookie detectada: %s"
+
+msgid "Documentation"
+msgstr "Documentación"
+
+msgid ""
+"PN Cookies Manager: this site looks like it is behind %1$s, but no trusted "
+"proxy is configured, so geolocation headers are ignored and regional consent"
+" defaults use the geolocation fallback. If the site really is behind %1$s, "
+"enable it under Privacy &amp; Compliance &gt; Trusted proxy for geolocation "
+"in the <a href=\"%2$s\">plugin settings</a>."
+msgstr ""
+"Alministrador de cookies de PN: esti sitiu paez tar detrás de %1$s, pero nun"
+" hai nengún proxy fiable configuráu, polo que les encabezadures de "
+"xeolocalización ignórense y los valores predeterminaos de consentimientu "
+"rexonal utilicen el respaldu de xeolocalización. Si el sitiu realmente ta "
+"detrás de %1$s, habilítelo en Privacidá y cumplimientu > Proxy fiable pa "
+"xeolocalización na configuración del complementu <a href=\"%2$s\"></a>."
+
+msgid "Pages per scheduled scan"
+msgstr "Páxines por escanio programáu"
+
+msgid "Site admin email"
+msgstr "Corréu electrónicu del alministrador del sitiu"
+
+msgid ""
+"Send an email only when a weekly scan finds relevant changes (new cookies or"
+" new pre-consent cookies/scripts). No email is sent when nothing changes, "
+"and never for the first baseline scan."
+msgstr ""
+"Unvie un corréu electrónicu solo cuando un analís selmanal atope cambeos "
+"relevantes (nueves cookies o nueves cookies/scripts de consentimientu "
+"previu). Nun s'unvia nengún corréu electrónicu cuando nada camuda y nunca "
+"pal primer analís de referencia."
+
+msgid ""
+"One click applies the recommended GDPR defaults and saves them: cookie "
+"presets in the registry, script blocking before consent, Google Consent Mode"
+" v2 (advanced), strict regional defaults, GPC and consent analytics. You can"
+" review and change every setting afterwards."
+msgstr ""
+"Un clic aplica los valores predeterminaos encamentaos por GDPR y guardar: "
+"axustes preestablecíos de cookies nel rexistru, bloquéu de secuencies de "
+"comandos antes del consentimientu, manera de consentimientu de Google v2 "
+"(avanzáu), valores predeterminaos rexonales estrictos, GPC y analises de "
+"consentimientu. Puedes revisar y camudar cada configuración darréu."
+
+msgid "+%1$d new, -%2$d removed, %3$d pre-consent"
+msgstr "+ %1$d nuevu, - %2$d esaniciáu, %3$d preconsentimiento"
+
+msgid ""
+"Optional. Create a page containing the [pn-cookies-manager-ccpa-opt-out] "
+"shortcode and paste its URL here: the Do Not Sell link will point to that "
+"page. Leave empty and clicking the link opts the visitor out directly, with "
+"no page in between. Only http(s) URLs or paths starting with / are accepted."
+msgstr ""
+"Opcional. Crea una páxina que contenga el códigu embrivíu [pn-cookies-"
+"manager-ccpa-opt-out]y pega la so URL equí: l'enllaz Nun vender va apuntar a"
+" esa páxina. Déxalo vacíu y al faer clic nel enllaz el visitante va quedar "
+"escluyíu directamente, ensin nenguna páxina entemedia. Namá s'acepten URL "
+"http(s) o rutes qu'empiecen con /."
+
+msgid "Regional defaults:"
+msgstr "Valores predeterminaos rexonales:"
+
+msgid "IAB TCF v2.2 (experimental, not certified)"
+msgstr "IAB TCF v2.2 (esperimental, non certificáu)"
+
+msgid "Review banner settings"
+msgstr "Revisar la configuración del banner"
+
+msgid "Configured"
+msgstr "Configuráu"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Ver PN Suite Pro en padresenlanube.com"
+
+msgid "7. Updates"
+msgstr "7. Actualizaciones"
+
+msgid ""
+"<strong>PN Cookies Manager:</strong> the weekly cookie scan found %1$d new "
+"cookie(s) or pre-consent script(s). <a href=\"%2$s\">Review the change "
+"report</a> · <a href=\"%3$s\">Dismiss</a>"
+msgstr ""
+"<strong>PN Cookies Manager: </strong>l'analís selmanal de cookies atopó %1$d"
+" nueves cookies o scripts de consentimientu previu. <a href=\"%2$s\">Revisar"
+" l'informe de cambeos </a>· <a href=\"%3$s\">Refugar </a>"
+
+msgid ""
+"These cookies are essential for the website to function properly. They "
+"cannot be disabled as they are required for basic site operations such as "
+"security, session management and accessibility."
+msgstr ""
+"Estes cookies son esenciales por que'l sitiu web funcione correchamente. Non"
+" pueden desactivase, yá que son necesarios pa les operaciones básiques del "
+"sitiu, como seguridá, xestión de sesiones y accesibilidá."
+
+msgid "Review the full change report and register or block anything new:"
+msgstr ""
+"Revisa l'informe de cambeos completu y rexistre o bloquie cualesquier cosa "
+"nueva:"
+
+msgid "Status:"
+msgstr "Tao :"
+
+msgid "Raw HTML"
+msgstr "HTML ensin formatu"
+
+msgid "%1$s is set before consent but is registered as %2$s"
+msgstr "%1$sestablezse antes del consentimientu pero ta rexistráu como %2$s"
+
+msgid "Online courses, lessons, quizzes and verifiable certificates (LMS)."
+msgstr ""
+"Cursos en llínea, llecciones, cuestionarios y certificaos verificables "
+"(LMS)."
+
+msgid ""
+"Where change alerts are sent. Pre-filled with the site admin email address; "
+"change it to send alerts to a different address."
+msgstr ""
+"Ónde s'unvien les alertes de cambeos. Precompletáu cola dirección de corréu "
+"electrónicu del alministrador del sitiu; camúdelo pa unviar alertes a una "
+"dirección distinta."
+
+msgid "Save"
+msgstr "Guardar"
+
+msgid "Weekly scan is on. Next run: %s."
+msgstr "L'analís selmanal ta activáu . Próxima execución: %s."
+
+msgid "Save your settings changes first, then run the scan."
+msgstr ""
+"Primero guarda los cambeos de configuración y depués executa l'analís."
+
+msgid "manual"
+msgstr "manual"
+
+msgid ""
+"Enable the \"Do Not Sell or Share My Personal Information\" opt-out. Place "
+"the link with the [pn-cookies-manager-do-not-sell] shortcode (footer or "
+"menu) and the opt-out control with [pn-cookies-manager-ccpa-opt-out] on your"
+" Do Not Sell page, or use the automatic footer link below. Opting out stores"
+" a persistent pncm_ccpa_optout cookie, forces the Advertising category off "
+"(including in Google Consent Mode) until the visitor opts back in on that "
+"page, and is recorded in the consent log. The GPC browser signal is honored "
+"as an opt-out too when GPC is enabled above. Off by default."
+msgstr ""
+"Habilita la opción d'esclusión \"Nun vender nin compartir la mio información"
+" personal\". Coloca l'enllaz col códigu embrivíu [pn-cookies-manager-do-not-"
+"sell](pie de páxina o menú) y el control d'esclusión voluntaria con [pn-"
+"cookies-manager-ccpa-opt-out]na to páxina Nun vender, o utiliza l'enllaz de "
+"pies de páxina automáticu de siguío. La esclusión voluntaria almacena una "
+"cookie pncm_ccpa_optout persistente, fuerza la desactivación de la categoría"
+" Publicidá (inclusive na Manera de consentimientu de Google) hasta que'l "
+"visitante vuelve optar por esa páxina y rexístrase nel rexistru de "
+"consentimientu. La señal del navegador GPC tamién s'acepta como una opción "
+"d'esclusión cuando GPC ta habilitáu enantes. Desactiváu de forma "
+"predeterminada."
+
+msgid "Consent Analytics:"
+msgstr "Anális de consentimientu:"
+
+msgid "Necessary cookies"
+msgstr "Cookies necesaries"
+
+msgid "5. Legal basis"
+msgstr "5. Base xurídica"
+
+msgid "%1$s role removed from %2$d user(s) successfully."
+msgstr "El rol %1$s esanicióse con ésitu de los usuarios de %2$d."
+
+msgid ""
+"No cookies are registered yet. Go to Settings and add your cookies to the "
+"registry first, then come back to generate the policy."
+msgstr ""
+"Entá nun hai cookies rexistraes. Ve a Configuración y amiesta les tos "
+"cookies al rexistru primeru, depués torne pa xenerar la política."
+
+msgid "Detected but not in the registry:"
+msgstr "Detectáu pero non nel rexistru :"
+
+msgid "2. Who uses cookies on this site?"
+msgstr "2. ¿Quién utiliza cookies nesti sitiu?"
+
+msgid "Regional Privacy & Cross-Subdomain"
+msgstr "Privacidá rexonal y subdominio cruzáu"
+
+msgid "Cookies"
+msgstr "galletes"
+
+msgid "You have not opted out on this browser yet."
+msgstr "Entá nun optasti por non participar nesti navegador."
+
+msgid "Note:"
+msgstr "Nota :"
+
+msgid "Everyone (default)"
+msgstr "Toos (predetermináu)"
+
+msgid "Scan errors"
+msgstr "Erros d'escanio"
+
+msgid ""
+"Optional. Set your registrable parent domain (e.g. example.com for "
+"www.example.com, shop.example.com and blog.example.com) and the consent "
+"cookie, the CCPA opt-out cookie and the euconsent-v2 cookie are written for "
+"that domain, so one choice is shared by every subdomain. Requirements: the "
+"same plugin and the same value must be configured on every subdomain, all "
+"subdomains must be under the same registrable domain, and HTTPS is strongly "
+"recommended. The value is validated against this site host and rejected "
+"(cookies stay host-only) when it is not a parent domain of this site, is a "
+"public suffix such as co.uk, or is an IP/localhost. Leave empty for the "
+"default host-only cookies. Changing this later does not migrate existing "
+"host-only cookies; visitors choose again once."
+msgstr ""
+"Opcional. Configura el to dominiu principal rexistrable (por casu, "
+"exemplu.com pa @www.ejemplo.com, tienda.exemplu.com y blogue.exemplu.com) y "
+"la cookie de consentimientu, la cookie d'esclusión voluntaria de CCPA y la "
+"cookie euconsent-v2 tán escrites pa esi dominiu, polo que cada subdominio "
+"comparte una opción. Requisitos: tien de configurase el mesmu complementu y "
+"el mesmu valor en cada subdominio, tolos subdominios tienen de tar sol mesmu"
+" dominiu rexistrable y encamiéntase encarecidamente HTTPS. El valor valídase"
+" col host d'esti sitiu y refúgase (les cookies permanecen solo nel host) "
+"cuando nun ye un dominiu principal d'esti sitiu, ye un sufixu públicu como "
+"co.uk o ye una IP/localhost. Déxalo vacíu pa les cookies predeterminaes de "
+"solu host. Camudar esto más palantre nun migra les cookies esistentes de "
+"solu host; Los visitantes vuelven escoyer una vegada."
+
+msgid ""
+"We use cookies to improve your experience. Choose which categories you "
+"accept; you can change your choice at any time."
+msgstr ""
+"Utilizamos cookies p'ameyorar la to esperiencia. Escueye qué categoríes "
+"aceptes; puedes camudar la to elección en cualesquier momentu."
+
+msgid "%1$s (%2$s) loads before consent instead of being blocked"
+msgstr ""
+"%1$s( %2$s) cárgase antes del consentimientu en llugar de ser bloquiáu"
+
+msgid "%1$d cookies imported successfully, %2$d skipped (already exist)."
+msgstr ""
+"Les cookies %1$d importáronse correchamente, %2$d omitióse (yá esisten)."
+
+msgid "Accepted categories: %s."
+msgstr "Categoríes aceptaes: %s."
+
+msgid "Performance:"
+msgstr "Rendimientu :"
+
+msgid ""
+"Agency reports with cookie-consent aggregates and proof-record totals, "
+"branded and printable (Print to PDF)"
+msgstr ""
+"Informes d'axencia con agregaos de consentimientu de cookies y totales de "
+"rexistros de prueba, personalizaos y imprimibles (Imprimir en PDF)"
+
+msgid "The URL redirected too many times."
+msgstr "La URL se redirixó demasiaes vegaes."
+
+msgid "Run scan now"
+msgstr "Executar escanio agora"
+
+msgid "Vercel (X-Vercel-IP-Country)"
+msgstr "Vercel (X-Vercel-IP-Country)"
+
+msgid ""
+"These cookies are used to deliver relevant advertisements and to track the "
+"performance of advertising campaigns. They may also be used to limit the "
+"number of times you see an ad."
+msgstr ""
+"Estes cookies utilícense pa ufiertar anuncios relevantes y realizar un "
+"siguimientu del rendimientu de les campañes publicitaries. Tamién pueden "
+"utilizase pa llindar la cantidá de vegaes que ve un anunciu."
+
+msgid "Other cookies:"
+msgstr "Otres cookies:"
+
+msgid "3. Types of cookies we use"
+msgstr "3. Tipos de cookies qu'utilizamos"
+
+msgid "Advertising:"
+msgstr "Publicidá :"
+
+msgid ""
+"Under the California Consumer Privacy Act (CCPA), as amended by the CPRA, "
+"you have the right to opt out of the sale or sharing of your personal "
+"information, including for cross-context behavioral advertising. Use the "
+"button below to exercise that right on this website. Your choice is stored "
+"in a cookie on this device and applies until you change it here or clear "
+"your cookies."
+msgstr ""
+"Según la Llei de Privacidá del Consumidor de California (CCPA), modificada "
+"pola CPRA, tienes derechu a optar por nun vender o compartir la to "
+"información personal, inclusive pa publicidá conductual en contestos "
+"cruzaos. Utiliza el botón de siguío pa exercer esi derechu n'este sitio web."
+" La to elección almacénase nuna cookie nesti dispositivu y aplícase hasta "
+"que la camude equí o borre los tos cookies."
+
+msgid ""
+"Regional consent defaults only trust geolocation headers from the proxy "
+"selected here. Leave empty unless this site really sits behind that proxy: "
+"otherwise any visitor could spoof the header and change their regional "
+"defaults. With no trusted proxy, the geolocation fallback above applies."
+msgstr ""
+"Los valores predeterminaos de consentimientu rexonal solo confíen nes "
+"encabezadures de xeolocalización del proxy escoyíu equí. Déxalo en blancu "
+"nun siendo que esti sitiu realmente atópese detrás d'esi proxy: de lo "
+"contrario, cualesquier visitante podría falsificar la encabezadura y camudar"
+" los sos valores rexonales predeterminaos. Ensin un proxy fiable, aplícase "
+"el recursu de xeolocalización anterior."
+
+msgid ""
+"We will not sell or share your personal information from this browser, and "
+"advertising cookies are disabled."
+msgstr ""
+"Nun vamos vender nin vamos compartir la to información personal dende esti "
+"navegador y les cookies publicitaries tán evacuaes."
+
+msgid "Present before consent (latest scan)"
+msgstr "Presentar antes del consentimientu (postreru escanio )"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), plus priority "
+"support"
+msgstr ""
+"Una llicencia pa tol paquete (1, 5 o sitios ilimitaos), amás de soporte "
+"prioritariu"
+
+msgid "Button text"
+msgstr "Testu del botón"
+
+msgid "The scheduled cookie scan found relevant changes."
+msgstr "L'analís de cookies programáu atopó cambeos relevantes."
+
+msgid "None - do not trust proxy headers (default)"
+msgstr "Nengún: nun confíe nes encabezadures de proxy (predetermináu)"
+
+msgid ""
+"Your registered IAB CMP ID, if you have one. 0 (default) means unregistered "
+"placeholder: vendors that validate the CMP ID will reject the TC string. "
+"Only use an ID that is registered to you."
+msgstr ""
+"El so ID CMP IAB rexistrada, si tien una. 0 (predetermináu) significa "
+"marcador de posición ensin rexistrar: el provisores que validen el ID de CMP"
+" van refugar la cadena de TC. Utiliza namá una identificación que tea "
+"rexistrada al so nome."
+
+msgid "Scheduled weekly scan"
+msgstr "Escanio selmanal programáu"
+
+msgid "Show the Do Not Sell link to"
+msgstr "Amuese l'enllaz Nun vender a"
+
+msgid "Auto-configure"
+msgstr "Configurar automáticamente"
+
+msgid "Last updated: %s"
+msgstr "Última actualización:  %s"
+
+msgid "%s loads before consent and matches no blocking category"
+msgstr ""
+"%scárgase antes del consentimientu y nun coincide con nenguna categoría de "
+"bloquéu"
+
+msgid "sent a Global Privacy Control signal"
+msgstr "unvió una señal de Control de Privacidá Global"
+
+msgid "6. Applicable regulations"
+msgstr "6. Normativa aplicable"
+
+msgid "Pro active"
+msgstr "Pro activu"
+
+msgid ""
+"The last scan could not fetch any page, so no comparison was made. The "
+"previous successful report is still the baseline."
+msgstr ""
+"El postreru escanio nun pudo recuperar nenguna páxina , polo que nun se "
+"realizó nenguna comparanza . L'informe esitosu anterior sigue siendo la base"
+" ."
+
+msgid ""
+"PN Cookies Manager free stays complete: every current feature keeps working "
+"without Pro, with nothing locked, time-limited or quota-limited."
+msgstr ""
+"La versión gratuita de PN Cookies Manager permanez completa: toles funciones"
+" actuales siguen funcionando ensin Pro, ensin nada bloquiáu, llindáu por "
+"tiempu o por cuota."
+
+msgid "Pages"
+msgstr "Páxines"
+
+msgid "Alert email address"
+msgstr "Dirección de corréu electrónicu d'alerta"
+
+msgid ""
+"PN Cookies Manager: the cross-subdomain cookie domain \"%s\" is not a valid "
+"parent domain of this site, so consent cookies stay host-only. Fix it under "
+"Regional Privacy & Cross-Subdomain in the plugin settings."
+msgstr ""
+"Alministrador de cookies de PN: el dominiu de cookies ente subdominios \" "
+"%s\" nun ye un dominiu principal válidu d'esti sitiu, polo que les cookies "
+"de consentimientu permanecen solo nel host. Corríxalo en Privacidá rexonal y"
+" subdominio cruzáu na configuración del complementu."
+
+msgid "recorded a cookie consent decision"
+msgstr "rexistró una decisión de consentimientu de cookies"
+
+msgid ""
+"Let AI search engines and user agents discover and safely use this site: "
+"WordPress Abilities (pn/consent-status, pn/cookie-scan-report), REST "
+"discovery at /wp-json/pn/v1/abilities and /wp-json/pn/v1/openapi.json, and a"
+" virtual /llms.txt with a privacy and consent summary. Admin operations "
+"require an administrator account (for example via an Application Password); "
+"no personal data is exposed to anonymous callers. AI crawlers (GPTBot, "
+"ClaudeBot, Google-Extended and similar) are not blocked by default. To opt "
+"out of AI crawling, add rules to your robots.txt file, for example: User-"
+"agent: GPTBot / Disallow: / (repeat per crawler), or return true from the "
+"pn_cookies_manager_ai_block_ai_crawlers filter and this plugin will append "
+"those rules to the virtual robots.txt. Nothing is written to robots.txt "
+"automatically."
+msgstr ""
+"Dexe que los motores de busca de IA y los axentes d'usuariu afayen y "
+"utilicen de forma segura esti sitiu: WordPress Abilities (pn/consent-status,"
+" pn/cookie-scan-report), descubrimientu REST en /wp-json/pn/v1/abilities y "
+"/wp-json/pn/v1/openapi.json, y un /llms.txt virtual con un resume de "
+"privacidá y consentimientu. Les operaciones d'alministración riquen una "
+"cunta d'alministrador (por casu, por aciu una contraseña d'aplicación); Nun "
+"s'esponen datos personales a persones que llamen anónimamente. Los "
+"rastreadores de IA (GPTBot, ClaudeBot, Google-Estendéi y similares) nun tán "
+"bloquiaos de forma predeterminada. Pa escluyise del rastrexu de IA, amiesta "
+"riegles al to arquivu robots.txt, por casu: User-agent: GPTBot / Disallow: /"
+" (repitir por rastreador), o devuelva verdaderu dende el filtru "
+"pn_cookies_manager_ai_block_ai_crawlers y esti complementu va amestar eses "
+"riegles al arquivu robots.txt virtual. Nun s'escribe nada automáticamente en"
+" robots.txt."
+
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Nun vienda nin comparta la mio información personal"
+
+msgid "Auto-configure failed. No settings were changed; please try again."
+msgstr ""
+"Erru na configuración automática . Nun se camudaron configuraciones; por "
+"favor inténtalo de nuevu ."
+
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+msgid "If you disable cookies, some website functionality may be affected."
+msgstr ""
+"Si desactiva les cookies, delles funciones del sitio web pueden vese "
+"afectaes."
+
+msgid "Failed"
+msgstr "Fallíu"
+
+msgid "CCPA/CPRA opt-out (Do Not Sell or Share)"
+msgstr "Esclusión voluntaria de CCPA/CPRA (nun vender nin compartir)"
+
+msgid "US visitors only (needs trusted proxy)"
+msgstr "Solo visitantes de EE. UU. (precisa un proxy fiable)"
+
+msgid "Configuring…"
+msgstr "Configurando…"
+
+msgid "Baseline"
+msgstr "Llínea de base"
+
+msgid "Displays the list of registered cookies with consent categories."
+msgstr ""
+"Amuesa la llista de cookies rexistraes con categoríes de consentimientu."
+
+msgid "Trigger"
+msgstr "Activador"
+
+msgid "You do not have permission to run a cookie scan."
+msgstr "Nun tien permisu pa executar un analís de cookies."
+
+msgid "Quick Setup complete: recommended GDPR defaults applied and saved."
+msgstr ""
+"Configuración rápida completa: valores predeterminaos de GDPR encamentaos "
+"aplicaos y guardaos."
+
+msgid "Other / server (X-Country, GeoIP)"
+msgstr "Otru/servidor (X-Country, GeoIP)"
+
+msgid "Script blocking before consent: enabled with the default patterns."
+msgstr ""
+"Bloquéu de scripts antes del consentimientu: habilitáu con el patrones "
+"predeterminaos."
+
+msgid "Necessary cookies:"
+msgstr "Cookies necesaries:"
+
+msgid "Quick Setup"
+msgstr "Configuración rápida"
+
+msgid "The scan timed out."
+msgstr "El tiempu d'escanio espiró."
+
+msgid ""
+"These cookies help us understand how visitors interact with the website by "
+"collecting and reporting information anonymously. They allow us to improve "
+"the site continuously."
+msgstr ""
+"Estes cookies ayúdennos a entender cómo los visitantes interactúen col sitiu"
+" web al arrexuntar y apurrir información de forma anónima. Déxennos ameyorar"
+" el sitiu de cutio."
+
+msgid ""
+"Everyone: the link is always visible (simplest, and what most sites do). US "
+"visitors only: the link appears only when the trusted-proxy geolocation "
+"above reports the US; with no trusted proxy the region is unknown and the "
+"link stays hidden. State-level detection (e.g. California only) is not "
+"available, because the geolocation headers used here carry the country only."
+msgstr ""
+"Toos: l'enllaz siempres ta visible (lo más senciello y lo que faen la "
+"mayoría de los sitios). Solo visitantes de EE. UU.: l'enllaz apaez solo "
+"cuando la xeolocalización del proxy fiable anterior informa sobre EE. UU.; "
+"ensin un proxy fiable, la rexón ye desconocida y l'enllaz permanez ocultu. "
+"La detección a nivel estatal (por casu, solo California) nun ta disponible "
+"porque les encabezadures de xeolocalización utilizaos equí solo inclúin el "
+"país."
+
+msgid "Cookie scan & compliance report"
+msgstr "Informe de cumplimientu y analís de cookies"
+
+msgid "4. How to manage cookies?"
+msgstr "4. ¿Cómo xestionar les cookies?"
+
+msgid "Scheduled"
+msgstr "Programáu"
+
+msgid "opted back in to the sale/sharing of personal data"
+msgstr "optó nuevamente pola vienta/intercambio de datos personales"
+
+msgid "TCF publisher country code"
+msgstr "Códigu de país del editor TCF"
+
+msgid "You do not have permission to auto-configure this plugin."
+msgstr "Nun tienes permisu pa configurar automáticamente esti complementu."
+
+msgid ""
+"Add the Do Not Sell link at the end of every page automatically, instead of "
+"placing the shortcode yourself. Check your theme footer layout after "
+"enabling. Off by default."
+msgstr ""
+"Amiesta l'enllaz Nun vender a la fin de cada páxina automáticamente, en "
+"llugar d'asitiar el códigu curtiu tu mesmu. Verifica el diseñu del pie de "
+"páxina de la to tema dempués d'habilitalo. Desactiváu de forma "
+"predeterminada."
+
+msgid ""
+"You can manage your cookie preferences at any time by clicking the cookie "
+"settings icon on our website, or through your browser settings:"
+msgstr ""
+"Puedes alministrar les tos preferencies de cookies en cualesquier momentu "
+"faciendo clic nel iconu de configuración de cookies en nuesu sitio web, o al"
+" traviés de la configuración del to navegador:"
+
+msgid "TCF CMP ID"
+msgstr "ID de TCF CMP"
+
+msgid ""
+"Cookie registry: %1$d preset(s) added, %2$d cookie(s) registered in total."
+msgstr ""
+"Rexistru de cookies: axustes preestablecíos de %1$d agregaos, cookies de "
+"%2$d rexistraes en total."
+
+msgid ""
+"PN Cookies Manager: experimental TCF is enabled but the vendor list is "
+"empty, so no vendor will receive consent through __tcfapi. Add vendors under"
+" Regional Privacy & Cross-Subdomain in the plugin settings, or turn TCF off."
+msgstr ""
+"Alministrador de cookies de PN: el TCF esperimental ta habilitáu pero la "
+"llista de provisores ta vacida, polo que nengún provisor va recibir el "
+"consentimientu al traviés de __tcfapi. Amiesta provisores en Privacidá "
+"rexonal y subdominio cruzáu na configuración del complementu o desactiva "
+"TCF."
+
+msgid "Weekly scan is on and will be scheduled shortly."
+msgstr "L'analís selmanal ta activáu y va programase en curtiu ."
+
+msgid "No relevant changes in the last scan."
+msgstr "Nun hai cambeos relevantes nel postreru escanio ."
+
+msgid ""
+"The consent proof log holds %s entries. Consider exporting it and purging "
+"old records; the daily automatic purge uses the retention set below."
+msgstr ""
+"El rexistru de prueba de consentimientu contien entraes %s. Considere "
+"esportalo y esaniciar rexistros antiguos; la purga automática diaria utiliza"
+" la retención establecida de siguío."
+
+msgid "Only http and https URLs can be scanned."
+msgstr "Namá pueden escaniase les URL http y https."
+
+msgid ""
+"Last scan: %1$s (%2$s) - %3$d page(s) scanned, %4$d cookie(s) detected."
+msgstr ""
+"Últimu escanio: %1$s(%2$s) - Páxina (s) %3$d escaniaes, cookies %4$d "
+"detectaes."
+
+msgid "The scheduled cookie scan found relevant changes: %s."
+msgstr "L'analís de cookies programáu atopó cambeos relevantes: %s."
+
+msgid "Changes"
+msgstr "Cambeos"
+
+msgid "Contact email:"
+msgstr "Corréu electrónicu de contactu :"
+
+msgid ""
+"You are receiving this because scheduled scan email alerts are enabled in PN"
+" Cookies Manager > Settings > Cookie Scanner. No email is sent when a weekly"
+" scan finds no relevant changes."
+msgstr ""
+"Ta recibiendo esto porque les alertes de corréu electrónicu d'analises "
+"programaos tán habilitaes en PN Cookies Manager > Configuración > Cookie "
+"Scanner. Nun s'unvia nengún corréu electrónicu cuando un analís selmanal nun"
+" atopa cambeos relevantes."
+
+msgid "%d script loading before consent"
+msgid_plural "%d scripts loading before consent"
+msgstr[0] "%d script cargando enantes del consentimientu"
+msgstr[1] "%d scripts cargando enantes del consentimientu"
+
+msgid "Changes need your attention"
+msgstr "Los cambeos precisen la to atención"
+
+msgid "%d unregistered cookie"
+msgid_plural "%d unregistered cookies"
+msgstr[0] "%d cookie non rexistrada"
+msgstr[1] "%d cookies non rexistraes"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For PN Cookies Manager it adds:"
+msgstr ""
+"PN Suite Pro ye un complementu independiente pa tola suite PN, vendíu ya "
+"instaláu fora de WordPress.org. Pa PN Cookies Manager añede:"
+
+msgid "Third-party hosts correctly blocked before consent:"
+msgstr "Hosts de terceros bloquiaos correchamente antes del consentimientu:"
+
+msgid "You do not have permission to access this page."
+msgstr "Nun tienes permisu p'aportar a esta páxina ."
+
+msgid "saved a custom cookie choice"
+msgstr "guardó una opción de cookie personalizada"
+
+msgid "Scan complete. Reloading the report..."
+msgstr "Escanio completu . Recargando l'informe..."
+
+msgid "Cookie Policy"
+msgstr "Política de cookies"
+
+msgid "Domain:"
+msgstr "Dominiu :"
+
+msgid "Automatic footer link"
+msgstr "Enllaz de pies de páxina automáticu"
+
+msgid ""
+"This Cookie Policy may be updated periodically to reflect changes in the "
+"cookies we use or due to legislative changes. We recommend reviewing this "
+"page regularly."
+msgstr ""
+"Esta Política de Cookies puede actualizase dacuando pa reflexar cambeos nes "
+"cookies qu'utilizamos o por cuenta de cambeos lexislativos. Encamentamos "
+"revisar esta páxina dacuando."
+
+msgid "Reloading to show the applied settings…"
+msgstr "Recargando p'amosar la configuración aplicada ..."
+
+msgid "Default title"
+msgstr "Títulu predetermináu"
+
+msgid "Analytics cookies"
+msgstr "Cookies analítiques"
+
+msgid ""
+"Copy this code and paste it in WordPress Editor > Options (⋮) > Code editor."
+msgstr ""
+"Copia esti códigu y péguelo n'Editor de WordPress > Opciones (⋮) > Editor de"
+" códigu."
+
+msgid "Analytics:"
+msgstr "Analítica :"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Default content"
+msgstr "Conteníu predetermináu"
+
+msgid "Necessary:"
+msgstr "Necesariu :"
+
+msgid "The processing of your data through cookies is based on:"
+msgstr "El tratamientu de los tos datos por aciu cookies básase en:"
+
+msgid "Cookies Registered"
+msgstr "Cookies rexistraes"
+
+msgid ""
+"No scheduled scan has run yet. The first run creates a baseline report; "
+"after that, each weekly run is compared with the previous one and you are "
+"only emailed when something relevant changes."
+msgstr ""
+"Entá nun s'executó nengún analís programáu. La primer execución crea un "
+"informe de referencia; dempués d'eso, cada execución selmanal compárase cola"
+" anterior y solo únviase-y un corréu electrónicu cuando camuda daqué "
+"relevante."
+
+msgid "Legitimate interest of the controller (Art. 6.1.f GDPR)."
+msgstr "Interés lexítimu del responsable del tratamientu (Art. 6.1.f RGPD)."
+
+msgid "rejected all non-necessary cookies"
+msgstr "refugó toles cookies non necesaries"
+
+msgid "Email alerts on changes"
+msgstr "Alertes per corréu electrónicu sobro cambiu"
+
+msgid "User consent (Art. 6.1.a GDPR), granted through the cookie banner."
+msgstr ""
+"Consentimientu del usuariu (Art. 6.1.a RGPD), otorgáu al traviés del banner "
+"de cookies."
+
+msgid ""
+"This is the baseline report. Future weekly scans will be compared against "
+"it."
+msgstr ""
+"Este ye l'informe de referencia. Los escaneos selmanales futuros van "
+"comparar con él."
+
+msgid "Cookie consent status"
+msgstr "Estáu de consentimientu de cookies"
+
+msgid "You do not have permission to view the scheduled scan report."
+msgstr "Nun tien permisu pa ver l'informe d'analís programáu ."
+
+msgid "No longer detected:"
+msgstr "Yá nun se detecta :"
+
+msgid ""
+"Two-letter country code of the publisher establishment encoded in the TC "
+"string (publisherCC). Leave empty for ES."
+msgstr ""
+"Códigu de país de dos lletres del establecimientu editorial codificáu na "
+"cadena TC (publisherCC). Déxalo vacíu para YE."
+
+msgid "accepted all cookies"
+msgstr "aceptáu toles cookies"
+
+msgid "Cookie Policy Generator"
+msgstr "Xenerador de política de cookies"
+
+msgid "Functional cookies"
+msgstr "Cookies funcionales"
+
+msgid "Cookies List"
+msgstr "Llista de cookies"

@@ -259,7 +259,7 @@
       // Build and show preview
       var previewHtml = pncmBuildPreview();
       $('#pn-cookies-manager-banner-preview-frame').html(previewHtml);
-      $('#pn-cookies-manager-banner-preview-overlay').fadeIn(200);
+      PN_COOKIES_MANAGER_Popups.open('pn-cookies-manager-banner-preview-overlay');
     }).fail(function() {
       savingLabel.hide();
       btn.prop('disabled', false);
@@ -296,20 +296,19 @@
   $(document).on('click', '#pn-cookies-manager-preview-settings-panel .pn-cookies-manager-banner-btn', function(e) {
     e.preventDefault();
     e.stopPropagation();
-    $('#pn-cookies-manager-banner-preview-overlay').fadeOut(200);
+    PN_COOKIES_MANAGER_Popups.close();
   });
 
   // Preview: Accept/Reject on banner just close preview
   $(document).on('click', '#pn-cookies-manager-preview-banner .pn-cookies-manager-banner-btn--accept, #pn-cookies-manager-preview-banner .pn-cookies-manager-banner-btn--reject', function(e) {
     e.preventDefault();
     e.stopPropagation();
-    $('#pn-cookies-manager-banner-preview-overlay').fadeOut(200);
+    PN_COOKIES_MANAGER_Popups.close();
   });
 
-  $(document).on('click', '#pn-cookies-manager-banner-preview-close, #pn-cookies-manager-banner-preview-overlay', function(e) {
-    if (e.target === this) {
-      $('#pn-cookies-manager-banner-preview-overlay').fadeOut(200);
-    }
+  $(document).on('click', '#pn-cookies-manager-banner-preview-close', function(e) {
+    e.preventDefault();
+    PN_COOKIES_MANAGER_Popups.close();
   });
 
   $(document).on('keydown', function(e) {
@@ -317,8 +316,8 @@
       if ($('#pn-cookies-manager-preview-settings-panel').hasClass('pn-cookies-manager-settings-panel--visible')) {
         $('#pn-cookies-manager-preview-settings-panel').removeClass('pn-cookies-manager-settings-panel--visible');
         $('#pn-cookies-manager-preview-banner').show();
-      } else {
-        $('#pn-cookies-manager-banner-preview-overlay').fadeOut(200);
+      } else if ($('#pn-cookies-manager-banner-preview-overlay').hasClass('pn-cookies-manager-popup-active')) {
+        PN_COOKIES_MANAGER_Popups.close();
       }
     }
   });

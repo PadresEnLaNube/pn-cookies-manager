@@ -324,7 +324,7 @@ class PN_COOKIES_MANAGER_Common {
     }
 
     if (!wp_style_is($this->plugin_name . '-selector', 'enqueued')) {
-			wp_enqueue_style($this->plugin_name . '-selector', PN_COOKIES_MANAGER_URL . 'assets/css/pn-cookies-manager-selector.css', [], $this->version, 'all');
+			wp_enqueue_style($this->plugin_name . '-selector', PN_COOKIES_MANAGER_URL . 'assets/css/pn-cookies-manager-selector.css', [], ( defined( 'PN_COOKIES_MANAGER_DIR' ) && file_exists( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager-selector.css' ) ? filemtime( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager-selector.css' ) : ( $this->version ) ), 'all');
     }
 
     if (!wp_style_is('wph-trumbowyg', 'enqueued')) {
@@ -339,7 +339,7 @@ class PN_COOKIES_MANAGER_Common {
 			wp_enqueue_style('wph-owl', PN_COOKIES_MANAGER_URL . 'assets/css/owl.min.css', [], $this->version, 'all');
     }
 
-		wp_enqueue_style($this->plugin_name, PN_COOKIES_MANAGER_URL . 'assets/css/pn-cookies-manager.css', [], $this->version, 'all');
+		wp_enqueue_style($this->plugin_name, PN_COOKIES_MANAGER_URL . 'assets/css/pn-cookies-manager.css', [], ( defined( 'PN_COOKIES_MANAGER_DIR' ) && file_exists( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager.css' ) ? filemtime( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager.css' ) : ( $this->version ) ), 'all');
 
 		// Inject dynamic color variables from options into :root
 		$colors_map = [

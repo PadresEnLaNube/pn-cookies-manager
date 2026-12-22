@@ -105,6 +105,24 @@ class PN_COOKIES_MANAGER_Ajax {
       }
 
       switch ($pn_cookies_manager_ajax_type) {
+        case 'pn_cookies_manager_settings_section_load':
+          if (!current_user_can('manage_options')) {
+            echo wp_json_encode(['error_key' => 'pn_cookies_manager_settings_section_load_unauthorized', 'error_content' => esc_html__('You are not authorized to perform this action.', 'pn-cookies-manager')]);
+            exit();
+          }
+          $pn_cookies_manager_section_id = isset($_POST['pn_cookies_manager_section_id']) ? sanitize_text_field(wp_unslash($_POST['pn_cookies_manager_section_id'])) : '';
+          $pn_cookies_manager_settings_obj = new PN_COOKIES_MANAGER_Settings();
+          $pn_cookies_manager_all_options = $pn_cookies_manager_settings_obj->pn_cookies_manager_get_options();
+          $pn_cookies_manager_section_html = PN_COOKIES_MANAGER_Forms::pn_cookies_manager_render_settings_section($pn_cookies_manager_all_options, $pn_cookies_manager_section_id);
+          if ($pn_cookies_manager_section_html === null) {
+            echo wp_json_encode(['error_key' => 'pn_cookies_manager_settings_section_not_found', 'error_content' => esc_html__('The requested settings section could not be found.', 'pn-cookies-manager')]);
+            exit();
+          }
+          echo wp_json_encode([
+            'error_key' => '',
+            'html' => $pn_cookies_manager_section_html,
+          ]);
+          exit();
         case 'pn_cookies_manager_assign_role':
           if (!current_user_can('manage_options')) {
             echo wp_json_encode([
@@ -886,7 +904,6 @@ class PN_COOKIES_MANAGER_Ajax {
           $completed = isset($_POST['completed']) && 'false' !== sanitize_text_field(wp_unslash($_POST['completed'])) && !empty($_POST['completed']);
           PN_COOKIES_MANAGER_Tutorial::mark_completed($completed);
           echo wp_json_encode(['success' => true]);
-          exit;
           exit;
           break;
       }

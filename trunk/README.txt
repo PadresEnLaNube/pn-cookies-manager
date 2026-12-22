@@ -4,11 +4,11 @@ Donate link: https://padresenlanube.com/
 Tags: cookie consent, gdpr, ccpa, privacy, cookie banner
 Requires at least: 6.3
 Tested up to: 7.2
-Stable tag: 1.0.80
+Stable tag: 1.0.90
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-GDPR and CCPA cookie consent for WordPress: automatic cookie scan, customizable banner and consent logs that prove compliance.
+GDPR and CCPA cookie consent for WordPress: automatic cookie scan, preventive script blocking, Google Consent Mode v2, customizable banner and consent logs that prove compliance.
 
 == Description ==
 
@@ -150,15 +150,25 @@ Display a fully customizable cookie consent banner, register the cookies your si
 * Outputs both Gutenberg block markup and raw HTML ready to paste into any WordPress page.
 * Available as a submenu page under Cookies Manager.
 
+= Lazy Settings Sections =
+
+* Settings sections load via AJAX on first open, keeping the page fast even with many options.
+* Each section fetches its content only when expanded, reducing initial page weight.
+
 = Lightweight & Developer Friendly =
 
 * No external dependencies for the front-end banner (jQuery only).
 * Deferred script loading for minimal performance impact.
 * Clean CSS class naming convention (pn-cookies-manager-*) for easy custom styling.
 * Hooks and filters for developer extensibility.
-* Key public methods: `PN_COOKIES_MANAGER_AI::enabled()`, `PN_COOKIES_MANAGER_Scheduled_Scan::enabled()`, `PN_COOKIES_MANAGER_Scheduled_Scan::ability_summary()`, `PN_COOKIES_MANAGER_Privacy_Extras::ccpa_enabled()`, `PN_COOKIES_MANAGER_Privacy_Extras::ccpa_opted_out()`, `PN_COOKIES_MANAGER_Privacy_Extras::tcf_enabled()`.
-* Key developer files: `class-pn-cookies-manager-ai.php` (AI layer), `class-pn-cookies-manager-scheduled-scan.php` (weekly scan), `class-pn-cookies-manager-privacy-extras.php` (CCPA/TCF/cross-subdomain), `class-pn-cookies-manager-notifications.php` (suite event emitter).
-* Filters: `pn_cookies_manager_public_suffixes`, `pn_cookies_manager_cookie_scan_report_cache_ttl`, `pn_cookies_manager_ai_block_ai_crawlers`, `pn_cookies_manager_force_admin_assets`, `pn_cookies_manager_force_front_assets`.
+
+= Key Developer Files =
+
+* class-pn-cookies-manager-ai.php – AI integrations layer (Abilities API, REST endpoints, llms.txt).
+* class-pn-cookies-manager-scheduled-scan.php – Scheduled weekly cookie scan and change reports.
+* class-pn-cookies-manager-privacy-extras.php – CCPA/CPRA opt-out, experimental TCF v2.2 and cross-subdomain consent.
+* class-pn-cookies-manager-script-blocker.php – Preventive script and iframe blocking before consent.
+* class-pn-cookies-manager-notifications.php – Suite notification events (consent_recorded, scan_alert).
 
 
 = AI & automation =
@@ -268,6 +278,38 @@ For support, visit the plugin's support forum on WordPress.org or contact us at 
 5. Generate a cookie policy page automatically from your registered cookies.
 
 == Changelog ==
+
+= 1.0.90 =
+* Fix: the Cookie Registry (html_multi) blank template row rendered each subfield without its row index, so the whole stored array reached esc_attr()/esc_textarea() and raised "Array to string conversion" warnings inside the field values; a later save could persist that warning text as the only registered cookie in every category. Field values are now forced scalar in the Forms builder and value getter, the blank row asks for a non-existent row index, the field sanitizer refuses arrays for scalar fields, and the cookies-list shortcode applies the same type guards as the banner template.
+
+= 1.0.89 =
+* Enhancement: the Cookies abilities now declare MCP metadata (meta.mcp.public, type tool), so the official WordPress MCP Adapter exposes them on its default server when AI integrations are enabled. Execution still requires the same capabilities as before.
+
+= 1.0.85 =
+* Fix: memory pattern in the Forms user role selector: it no longer loads every user as a full object (with all their usermeta) when rendering Settings; it now requests only ID, display name and email, and resolves role membership with a separate ids-only query. On sites with tens of thousands of users the old query could exhaust the PHP memory limit (same pattern fixed in PN Learning Manager 1.0.76 and MailPN 1.0.157). No behaviour changes.
+
+= 1.0.84 =
+* Fix: Plugin Check fixes: the four "not set" values in the configuration summary are now printed through wp_kses_post(), as the checker requires for unescaped output. The rendered HTML is identical.
+
+= 1.0.83 =
+* Improvement: the suite button classes (.pn-cookies-manager-btn, .pn-cookies-manager-btn-mini, .pn-cookies-manager-btn-transparent) now pin their essential properties (background, color, font, padding, border, radius, height) with !important in the plugin stylesheet, so themes can no longer restyle them, and they never render a text shadow (text-shadow: none !important).
+
+= 1.0.82 =
+* Fix: the plugin text domain is now actually loaded, so the plugin interface is translated again.
+
+
+= 1.0.81 =
+* Improvement: Tutorial navigation buttons (Get Started, Next, Finish Tutorial) are now text-only, with no icons. Icon-only buttons with tooltips are unchanged.
+* Note: This build is based on the local 1.0.78 copy; the version is numbered 1.0.81 to stay ahead of the 1.0.80 build already installed on the servers. Merge the server 1.0.80 changes before uploading.
+= 1.0.78 =
+* Unified all popups on the plugin popup system (PN_COOKIES_MANAGER_Popups): the admin banner preview no longer uses its own fixed overlay/close markup, CSS and fadeIn/fadeOut handling and now opens as a full-size plugin popup, and the Recommended Plugins popup in Settings lost its inline z-index, padding and colour styles. The consent banner itself is unchanged (it is not a popup).
+
+= 1.0.75 =
+* Buttons carry text only (no decorative icons); the booking configuration popup is titled Configuration with a plain Save button.
+
+
+= 1.0.74 =
+* Fix: buttons can no longer stretch to giant heights in flex column layouts (landscape phones).
 
 = 1.0.73 =
 * Mobile/tablet usability (360/768/1024px): banner buttons are at least 48px tall, the banner is capped to the viewport height and scrolls internally with safe-area padding, banner text is 15px, the settings panel uses the full viewport height (dvh) with a 44px close button, category headers are 56px with a larger toggle hit area, the cookie table scrolls sideways instead of squeezing, settings footer actions stack full-width on phones, and the keyboard focus ring uses a higher-contrast blue. Desktop layout is unchanged.

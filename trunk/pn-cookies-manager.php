@@ -12,8 +12,8 @@
  * @wordpress-plugin
  * Plugin Name:       PN Cookies Manager – GDPR Cookie Consent
  * Plugin URI:        https://padresenlanube.com/plugins/pn-cookies-manager/
- * Description:       GDPR and CCPA cookie consent for WordPress: automatic cookie scan, customizable banner and consent logs that prove compliance.
- * Version:           1.0.80
+ * Description:       GDPR and CCPA cookie consent for WordPress: automatic cookie scan, preventive script blocking, Google Consent Mode v2, customizable banner and consent logs that prove compliance.
+ * Version:           1.0.90
  * Requires at least: 6.3
  * Requires PHP:      7.2
  * Author:            Padres en la Nube
@@ -34,7 +34,7 @@ if (!defined('WPINC')) {
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('PN_COOKIES_MANAGER_VERSION', '1.0.80');
+define('PN_COOKIES_MANAGER_VERSION', '1.0.90');
 define('PN_COOKIES_MANAGER_DIR', plugin_dir_path(__FILE__));
 define('PN_COOKIES_MANAGER_URL', plugin_dir_url(__FILE__));
 /**

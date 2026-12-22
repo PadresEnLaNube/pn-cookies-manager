@@ -306,7 +306,7 @@ msgstr "Gutxienez 8 karaktere"
 #: includes/class-pn-cookies-manager-tutorial.php:242
 #: includes/class-pn-cookies-manager-tutorial.php:282
 msgid "Back"
-msgstr "atzera"
+msgstr "Atzera"
 
 #: includes/class-pn-cookies-manager-settings.php:686
 msgid "Banner background color"
@@ -2530,3 +2530,1199 @@ msgstr "Prestakuntza arduraduna"
 
 msgid "Cookies Manager Settings"
 msgstr "Cookie-kudeatzailearen ezarpenak"
+
+msgid ""
+"One line, entries separated by semicolons: id:name:purposes. The ID is the "
+"IAB Global Vendor List ID (1-4095), the name is optional, and purposes are "
+"TCF purpose IDs 1-10. Example: 755:Google Advertising Products:1,2,3,4,7. A "
+"vendor receives consent only when every purpose it declares is granted by "
+"the banner categories. This is a local list you maintain: nothing is fetched"
+" from IAB, vendor purposes are not verified against the Global Vendor List, "
+"and at most 200 vendors are kept. Invalid entries are dropped when saving."
+msgstr ""
+"Lerro bat, sarrerak puntu eta komaz bereizita: id:izena:helburuak. IDa IAB "
+"Global Vendor List ID (1-4095) da, izena hautazkoa da eta helburuak TCF "
+"helburu IDak 1-10 dira. Adibidea: 755:Google Publizitate-"
+"Produktuak:1,2,3,4,7. Saltzaile batek adostasuna jasotzen du deklaratzen "
+"duen helburu guztiak banner kategoriek ematen dituztenean soilik. Hau "
+"mantentzen duzun tokiko zerrenda da: IABtik ez da ezer lortzen, saltzaileen "
+"helburuak ez dira egiaztatzen Saltzaileen Zerrenda Globalarekin eta gehienez"
+" 200 saltzaile gordetzen dira. Sarrera baliogabeak ezabatzen dira "
+"gordetzean."
+
+msgid ""
+"A scan was run very recently. Please wait a few minutes before running "
+"another one."
+msgstr ""
+"Duela gutxi eskaneatu bat egin da. Mesedez, itxaron minutu batzuk beste bat "
+"exekutatu aurretik."
+
+msgid "Support"
+msgstr "Laguntza"
+
+msgid ""
+"Weekly scan is off. Turn it on above to get a change report and email alerts"
+" when new cookies or pre-consent scripts appear."
+msgstr ""
+"Asteko eskaneamendua desaktibatuta dago. Aktibatu goian aldaketa-txosten bat"
+" eta posta elektroniko bidezko alertak jasotzeko, cookie edo baimenaren "
+"aurreko script berriak agertzen direnean."
+
+msgid ""
+"How many pages each weekly scan samples, home page included (blog page, "
+"latest posts and recently modified pages fill the sample). Default: 6, "
+"maximum: 20."
+msgstr ""
+"Astero zenbat orrialde eskaneatzen dituzten laginak, hasierako orrialdeak "
+"barne (blog-orriak, azken argitalpenak eta berriki aldatutako orriek "
+"betetzen dute lagina). Lehenetsia: 6, gehienez: 20."
+
+msgid "PN Cookies Manager – Analytics"
+msgstr "PN Cookieen kudeatzailea - Analitika"
+
+msgid ""
+"A cookie scan is already running. Please wait a few minutes and try again."
+msgstr ""
+"Dagoeneko cookie-esneaketa bat martxan dago. Mesedez, itxaron minutu batzuk "
+"eta saiatu berriro."
+
+msgid ""
+"These cookies collect information about how users use the website, such as "
+"which pages they visit most often, to help us optimize website performance."
+msgstr ""
+"Cookie hauek erabiltzaileek webgunea nola erabiltzen dutenari buruzko "
+"informazioa biltzen dute, esate baterako, gehien bisitatzen dituzten "
+"orrialdeak, webgunearen errendimendua optimizatzen laguntzeko."
+
+msgid ""
+"No cookies registered yet. Run Quick Setup below to add the presets, or add "
+"cookies manually in the Cookie Registry section."
+msgstr ""
+"Oraindik ez dago cookierik erregistratu. Exekutatu Konfigurazio azkarra "
+"behean aurrezarpenak gehitzeko, edo gehitu cookieak eskuz Cookie-erregistroa"
+" atalean."
+
+msgid "Advertising cookies"
+msgstr "Publizitate cookieak"
+
+msgid "Disabled"
+msgstr "Desgaituta"
+
+msgid "You do not have permission to do this."
+msgstr "Ez duzu hori egiteko baimenik."
+
+msgid "Enabled"
+msgstr "Aktibatuta"
+
+msgid ""
+"Optional, off by default: CCPA/CPRA \"Do Not Sell or Share\" opt-out for "
+"California/US visitors, experimental (non-certified) IAB TCF v2.2 basics for"
+" programmatic advertising, and sharing one consent across your subdomains. "
+"Nothing here changes the banner, Google Consent Mode v2 or the consent log "
+"until you turn it on."
+msgstr ""
+"Aukerakoa, lehenespenez desaktibatuta: CCPA/CPRA \"Ez saldu edo partekatu\" "
+"aukera kentzea Kaliforniako/AEBetako bisitarientzat, IAB TCF v2.2 "
+"esperimentalaren (ziurtagiririk gabekoa) publizitate programatikorako "
+"oinarriak eta zure azpidomeinuetan baimen bat partekatzea. Hemen ezerk ez du"
+" aldatzen bannerra, Google Consent Mode v2 edo baimenaren erregistroa "
+"aktibatu arte."
+
+msgid ""
+"Enable the AI layer: abilities, REST discovery and llms.txt. Public read is "
+"on by default; turning this off removes this plugin's abilities, routes and "
+"llms.txt section (other PN plugins keep theirs)."
+msgstr ""
+"Gaitu AI geruza: gaitasunak, REST aurkikuntza eta llms.txt. Irakurketa "
+"publikoa lehenespenez aktibatuta dago; hau desaktibatuz gero, plugin honen "
+"gaitasunak, ibilbideak eta llms.txt atala kentzen dira (PN beste pluginek "
+"eurena mantentzen dute)."
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "AI integrations"
+msgstr "AI integrazioak"
+
+msgid "New cookies/scripts present before consent:"
+msgstr "Baimenaren aurretik dauden cookie/script berriak:"
+
+msgid "PN Suite"
+msgstr "PN Suite"
+
+msgid "Do Not Sell page URL"
+msgstr "Ez saldu orriaren URLa"
+
+msgid "Copy"
+msgstr "Kopiatu"
+
+msgid ""
+"Abilities provided by the PN suite of WordPress plugins (Padres en la Nube):"
+" CRM, email marketing, users, tasks/bookings, cookie consent and learning."
+msgstr ""
+"WordPress pluginen PN suiteak (Padres en la Nube) eskaintzen dituen "
+"gaitasunak: CRM, posta elektronikoko marketina, erabiltzaileak, "
+"zereginak/erreserbak, cookieen baimena eta ikaskuntza."
+
+msgid "Scheduled scan report"
+msgstr "Programatutako eskaneaketa txostena"
+
+msgid "Not in the cookie registry: %s"
+msgstr "Ez dago cookieen erregistroan:%s"
+
+msgid ""
+"These cookies enable the website to remember choices you make (such as your "
+"language or the region you are in) and provide enhanced, more personal "
+"features."
+msgstr ""
+"Cookie hauek webguneari aukera ematen diote egiten dituzun aukerak "
+"gogoratzeko (adibidez, zure hizkuntza edo zauden eskualdea) eta ezaugarri "
+"hobetuak eta pertsonalagoak eskaintzeko."
+
+msgid "New cookies detected:"
+msgstr "Cookie berriak detektatu dira:"
+
+msgid "Total cookies:"
+msgstr "Cookieak guztira:"
+
+msgid "The latest %d reports are kept; older ones are deleted automatically."
+msgstr ""
+"Azken%dtxostenak gordetzen dira; zaharragoak automatikoki ezabatzen dira."
+
+msgid "Trusted proxy for geolocation"
+msgstr "Geokokapenerako proxy fidagarria"
+
+msgid "Opt back in"
+msgstr "Aukeratu berriro"
+
+msgid "You %s on this site."
+msgstr "%sduzu gune honetan."
+
+msgid ""
+"Apply recommended defaults? This will populate cookie presets and enable "
+"privacy features."
+msgstr ""
+"Gomendatutako lehenetsiak aplikatu nahi dituzu? Honek cookieen aurrezarpenak"
+" beteko ditu eta pribatutasun-eginbideak gaitu."
+
+msgid "Scan completed. Found %1$d unique cookies on %2$d pages."
+msgstr ""
+"Eskaneatzea osatu da.%1$dcookie bereziak aurkitu dira%2$dorrialdeetan."
+
+msgid ""
+"Your browser is also sending a Global Privacy Control (GPC) signal, which we"
+" honor as an opt-out."
+msgstr ""
+"Zure arakatzailea Pribatutasun Kontrol Globala (GPC) seinale bat ere "
+"bidaltzen ari da, eta hori baztertzeko aukera ematen dugu."
+
+msgid "scheduled"
+msgstr "programatuta"
+
+msgid "Consent analytics: enabled."
+msgstr "Adostasun-analisia: gaituta."
+
+msgid ""
+"No consent data recorded yet. Once visitors accept, reject or customise "
+"cookies on the banner, their choices will appear here."
+msgstr ""
+"Oraindik ez da adostasun-daturik erregistratu. Bisitariek pankartako cookie-"
+"ak onartzen, baztertzen edo pertsonalizatzen dituztenean, haien aukerak "
+"hemen agertuko dira."
+
+msgid "Once weekly (PN Cookies Manager scan)"
+msgstr "Astean behin (PN Cookies Manager eskaneatzea)"
+
+msgid ""
+"Conditional CRM automations and generic OIDC single sign-on across the suite"
+msgstr ""
+"Baldintzapeko CRM automatizazioak eta OIDC saio-hasiera bakarra generikoa "
+"suite osoan"
+
+msgid ""
+"Cookies are small text files that websites store on your device (computer, "
+"tablet or mobile) when you visit them. They are widely used to make websites"
+" work more efficiently, as well as to provide information to the site "
+"owners."
+msgstr ""
+"Cookieak webguneek zure gailuan (ordenagailuan, tabletan edo mugikorrean) "
+"gordetzen dituzten testu-fitxategi txikiak dira haiek bisitatzen dituzunean."
+" Oso erabiliak dira webguneak eraginkorrago funtzionatzeko, baita guneen "
+"jabeei informazioa emateko ere."
+
+msgid ""
+"Note: some sampled pages could not be fetched in this run; the report lists "
+"the errors."
+msgstr ""
+"Oharra: lagindako orrialde batzuk ezin izan dira exekuzio honetan eskuratu; "
+"txostenak akatsak zerrendatzen ditu."
+
+msgid "Scanning is restricted to the standard http/https ports."
+msgstr "Eskaneatzea http/https portu estandaretara mugatuta dago."
+
+msgid "Performance cookies"
+msgstr "Errendimenduko cookieak"
+
+msgid ""
+"Once a week, scan the home page and a sample of key pages (anonymously, "
+"before consent) and compare with the previous scan. New cookies, cookies set"
+" before consent that are not registered as Necessary, and third-party "
+"scripts loading before consent are highlighted in the report below. On by "
+"default; the first run only creates a baseline."
+msgstr ""
+"Astean behin, eskaneatu hasierako orria eta orri nagusien lagin bat "
+"(anonimoki, baimena eman aurretik) eta alderatu aurreko eskaneatuarekin. "
+"Cookie berriak, baimenaren aurretik ezarritako cookieak, Beharrezko gisa "
+"erregistratuta ez daudenak eta baimenaren aurretik kargatzen diren "
+"hirugarrenen scriptak azpimarratzen dira beheko txostenean. Lehenespenez "
+"aktibatuta; lehen lasterketak oinarri-lerro bat besterik ez du sortzen."
+
+msgid "Consent recorded"
+msgstr "Adostasuna grabatuta"
+
+msgid "Not set"
+msgstr "Ez dago konfiguratuta"
+
+msgid ""
+"No scans yet. Select the pages to check above and click Start Scan to find "
+"the cookies your site sets."
+msgstr ""
+"Oraindik ez dago azterketarik. Hautatu goiko egiaztatzeko orriak eta egin "
+"klik Hasi Scan zure webguneak ezartzen dituen cookieak aurkitzeko."
+
+msgid "Scan complete. Found %1$d cookies on %2$d pages."
+msgstr "Eskaneatzea osatuta.%1$dcookieak aurkitu dira%2$dorrialdeetan."
+
+msgid "Cookie scan alert"
+msgstr "Cookieak eskaneatzeko alerta"
+
+msgid "%1$s role assigned to %2$d user(s) successfully."
+msgstr "%1$srola behar bezala esleitu zaio%2$derabiltzaileari."
+
+msgid "GCM v2:"
+msgstr "GCM v2:"
+
+msgid ""
+"Google Consent Mode v2: advanced, strict regional defaults, GPC enabled."
+msgstr ""
+"Google Consent Mode v2: aurreratua, eskualdeko lehenetsi zorrotzak, GPC "
+"gaituta."
+
+msgid "%d new cookie detected"
+msgid_plural "%d new cookies detected"
+msgstr[0] "%d cookie berri detektatu da"
+msgstr[1] "%d cookie berri detektatu dira"
+
+msgid "No longer detected: %s"
+msgstr "Jada ez da detektatu:%s"
+
+msgid "Owner:"
+msgstr "Jabea:"
+
+msgid ""
+"Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save "
+"scan history."
+msgstr ""
+"Eskaneatzea osatu da.%1$dcookieak aurkitu dira%2$dorrialdeetan. Abisua: Ezin"
+" izan da eskaneatu historia gorde."
+
+msgid "GDPR/CCPA cookie consent banner, cookie scanner and consent logs."
+msgstr ""
+"GDPR/CCPA cookieen baimenaren pankarta, cookie eskanerra eta baimenaren "
+"erregistroak."
+
+msgid ""
+"Auto-configure could not save the recommended settings. Please check that "
+"options can be written and try again."
+msgstr ""
+"Konfigurazio automatikoak ezin izan ditu gorde gomendatutako ezarpenak. "
+"Mesedez, egiaztatu aukerak idatz daitezkeela eta saiatu berriro."
+
+msgid "Manual"
+msgstr "Eskuzkoa"
+
+msgid "TCF vendor list (minimal, local)"
+msgstr "TCF saltzaileen zerrenda (gutxienekoa, tokikoa)"
+
+msgid "Scan completed. Found %1$d cookies on %2$d pages."
+msgstr "Eskaneatzea osatu da.%1$dcookieak aurkitu dira%2$dorrialdeetan."
+
+msgid "opted out of the sale/sharing of personal data"
+msgstr "datu pertsonalak saltzea/partekatzeari uko egin dio"
+
+msgid "Active categories:"
+msgstr "Kategoria aktiboak:"
+
+msgid ""
+"The scan could not fetch any page. Reloading to show the errors in the "
+"report (for example, sites resolving to a private IP cannot be scanned)."
+msgstr ""
+"Eskaneak ezin izan du orrialderik eskuratu. Berriro kargatzen txostenean "
+"akatsak erakusteko (adibidez, IP pribatu batera konpontzen diren guneak ezin"
+" dira eskaneatu)."
+
+msgid "[%s] Cookie scan: new cookies or pre-consent scripts detected"
+msgstr ""
+"[%s] Cookie-eskaneatzea: cookie berriak edo baimenaren aurretiko script-ak "
+"detektatu dira"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro aktibo dago gune honetan, beraz, ez dago ezer berritzerik "
+"hemen."
+
+msgid "Gutenberg Blocks"
+msgstr "Gutenberg blokeak"
+
+msgid ""
+"Copy this raw HTML and paste it inside an HTML block in your page editor."
+msgstr ""
+"Kopiatu HTML gordina eta itsatsi HTML bloke baten barruan zure orrialde-"
+"editorean."
+
+msgid ""
+"Auto-generate cookie policy page content based on your registered cookies. "
+"Copy the output and paste it into your WordPress page editor."
+msgstr ""
+"Sortu automatikoki cookie-politikaren orrialdeko edukia erregistratutako "
+"cookieetan oinarrituta. Kopiatu irteera eta itsatsi zure WordPress orriaren "
+"editorean."
+
+msgid "Detected cookies not in the registry:"
+msgstr "Erregistroan ez dauden cookieak hautematen:"
+
+msgid "Step %1$d of %2$d"
+msgstr "%1$d urratsa %2$d-tik"
+
+msgid "Cross-subdomain consent cookie domain"
+msgstr "Azpidomeinuen arteko baimen-cookie domeinua"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Prezioen leku-marka: planak eta prezioak padresenlanube.com helbidean "
+"argitaratuko dira."
+
+msgid ""
+"The weekly cookie scan on %s found changes that may need your attention."
+msgstr ""
+"%s-n astero cookie-en eskaneatzeak zure arreta behar izan dezakeen aldaketak"
+" aurkitu ditu."
+
+msgid "Pages sampled:"
+msgstr "Laginatutako orriak:"
+
+msgid ""
+"EXPERIMENTAL: this plugin is not a registered IAB CMP and this feature is "
+"not IAB-certified, so do not present its output as certified TCF consent and"
+" do not rely on it where a registered CMP is contractually required. When "
+"on, it provides a basic window.__tcfapi stub (ping, getTCData, "
+"addEventListener, removeEventListener, getVendorList), generates a "
+"simplified TC core string from the banner categories and the vendor list "
+"below, stores it in the euconsent-v2 cookie, and pushes it to the dataLayer "
+"alongside the existing Google Consent Mode signals. Purpose mapping: 1 = any"
+" non-necessary category, 2/3/4/7 = Advertising, 5/9 = Analytics, 6 = "
+"Functional, 8 = Analytics or Performance, 10 = Performance or Analytics; "
+"legitimate-interest purposes are always off. Off by default."
+msgstr ""
+"ESPERIMENTALA: plugin hau ez da erregistratutako IAB CMP bat eta eginbide "
+"hau ez dago IAB-ren ziurtagiria, beraz, ez aurkeztu bere irteera "
+"ziurtatutako TCF baimen gisa eta ez fidatu bertan erregistratutako CMP bat "
+"kontratuan eskatzen den tokian. Aktibatuta dagoenean, oinarrizko leiho bat "
+"eskaintzen du.__tcfapi zirriborroa (ping, getTCData, addEventListener, "
+"removeEventListener, getVendorList), TC core kate sinplifikatua sortzen du "
+"banner kategorietatik eta beheko saltzaileen zerrendatik, euconsent-v2 "
+"cookie-an gordetzen du eta dataLayer-era bultzatzen du Google-ren "
+"Seinaleekin batera. Helburuen mapaketa: 1 = beharrezkoa ez den edozein "
+"kategoria, 2/3/4/7 = Publizitatea, 5/9 = Analytics, 6 = Funtzionala, 8 = "
+"Analytics edo Performance, 10 = Performance edo Analytics; interes "
+"legitimoko helburuak beti desaktibatuta daude. Desaktibatuta lehenespenez."
+
+msgid "Recent scheduled scans"
+msgstr "Programatutako azken azterketak"
+
+msgid "Copied!"
+msgstr "Kopiatu!"
+
+msgid "You have opted out."
+msgstr "Baztertu egin duzu."
+
+msgid "1. What are cookies?"
+msgstr "1. Zer dira cookieak?"
+
+msgid "Go to Settings"
+msgstr "Joan Ezarpenak atalera"
+
+msgid "The scan could not be completed. Please try again."
+msgstr "Ezin izan da eskaneatzea osatu. Mesedez, saiatu berriro."
+
+msgid "%s is set before consent and is not in the cookie registry"
+msgstr "%sbaimenaren aurretik ezartzen da eta ez dago cookieen erregistroan"
+
+msgid "Scanning... this can take up to a minute."
+msgstr "Eskaneatzen... minutu bat behar izan daiteke."
+
+msgid ""
+"White-label cookie banner with your agency logo and colours (stored free "
+"settings untouched)"
+msgstr ""
+"Etiketa zuriko cookie-bandera zure agentziaren logotipoa eta koloreekin "
+"(doako ezarpenak ukitu gabe gordeta)"
+
+msgid "GPC:"
+msgstr "GPC:"
+
+msgid "New cookie detected: %s"
+msgstr "Cookie berria detektatu da:%s"
+
+msgid "Documentation"
+msgstr "Dokumentazioa"
+
+msgid ""
+"PN Cookies Manager: this site looks like it is behind %1$s, but no trusted "
+"proxy is configured, so geolocation headers are ignored and regional consent"
+" defaults use the geolocation fallback. If the site really is behind %1$s, "
+"enable it under Privacy &amp; Compliance &gt; Trusted proxy for geolocation "
+"in the <a href=\"%2$s\">plugin settings</a>."
+msgstr ""
+"PN cookieen kudeatzailea: gune honek%1$satzean dagoela dirudi, baina ez dago"
+" proxy fidagarririk konfiguratuta, beraz, geokokapen-goiburuak ez dira "
+"aintzat hartzen eta eskualdeko baimen lehenetsiek geokokapen-errepidea "
+"erabiltzen dute. Gunea benetan%1$satzean badago, gaitu Pribatutasuna eta "
+"betetzea > Geolokalizaziorako proxy fidagarria atalean,<a "
+"href=\"%2$s\">plugin-en</a>ezarpenetan."
+
+msgid "Pages per scheduled scan"
+msgstr "Programatutako eskaneatu bakoitzeko orrialdeak"
+
+msgid "Site admin email"
+msgstr "Gunearen administratzailearen posta elektronikoa"
+
+msgid ""
+"Send an email only when a weekly scan finds relevant changes (new cookies or"
+" new pre-consent cookies/scripts). No email is sent when nothing changes, "
+"and never for the first baseline scan."
+msgstr ""
+"Bidali mezu elektroniko bat asteko eskaneatze batek aldaketa garrantzitsuak "
+"aurkitzen dituenean soilik (cookie berriak edo baimenaren aurreko "
+"cookie/script berriak). Ez da mezu elektronikorik bidaltzen ezer aldatzen ez"
+" denean, eta inoiz ez lehen oinarrizko eskaneatzeko."
+
+msgid ""
+"One click applies the recommended GDPR defaults and saves them: cookie "
+"presets in the registry, script blocking before consent, Google Consent Mode"
+" v2 (advanced), strict regional defaults, GPC and consent analytics. You can"
+" review and change every setting afterwards."
+msgstr ""
+"Klik batek gomendatutako GDPR lehenetsiak aplikatzen ditu eta gorde egiten "
+"ditu: cookieen aurrezarpenak erregistroan, baimenaren aurretik script-en "
+"blokeoa, Google Consent Mode v2 (aurreratua), eskualdeko lehenetsi "
+"zorrotzak, GPC eta baimenaren analisiak. Ezarpen guztiak berrikusi eta alda "
+"ditzakezu ondoren."
+
+msgid "+%1$d new, -%2$d removed, %3$d pre-consent"
+msgstr "+%1$dberria, -%2$dkenduta,%3$daurretiazko baimena"
+
+msgid ""
+"Optional. Create a page containing the [pn-cookies-manager-ccpa-opt-out] "
+"shortcode and paste its URL here: the Do Not Sell link will point to that "
+"page. Leave empty and clicking the link opts the visitor out directly, with "
+"no page in between. Only http(s) URLs or paths starting with / are accepted."
+msgstr ""
+"Aukerakoa. Sortu[pn-cookies-manager-ccpa-opt-out]kode laburra duen orri bat "
+"eta itsatsi bere URLa hemen: Ez saldu estekak orrialde horretara zuzenduko "
+"du. Utzi hutsik eta estekan klik eginez gero, bisitaria zuzenean baztertzen "
+"da, tartean orririk gabe. /-rekin hasten diren http(k) URLak edo bideak "
+"soilik onartzen dira."
+
+msgid "Regional defaults:"
+msgstr "Eskualdeko lehenetsiak:"
+
+msgid "IAB TCF v2.2 (experimental, not certified)"
+msgstr "IAB TCF v2.2 (esperimentala, ziurtatu gabea)"
+
+msgid "Review banner settings"
+msgstr "Berrikusi pankartaren ezarpenak"
+
+msgid "Configured"
+msgstr "Konfiguratuta"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Ikusi PN Suite Pro padresenlanube.com helbidean"
+
+msgid "7. Updates"
+msgstr "7. Eguneraketak"
+
+msgid ""
+"<strong>PN Cookies Manager:</strong> the weekly cookie scan found %1$d new "
+"cookie(s) or pre-consent script(s). <a href=\"%2$s\">Review the change "
+"report</a> · <a href=\"%3$s\">Dismiss</a>"
+msgstr ""
+"<strong>PN Cookieen kudeatzailea:</strong>astero cookie-eskanak aurkitu "
+"ditu%1$dcookie berriak edo baimenaren aurreko gidoiak.<a "
+"href=\"%2$s\">Berrikusi aldaketa-txostena</a>·<a href=\"%3$s\">Baztertu</a>"
+
+msgid ""
+"These cookies are essential for the website to function properly. They "
+"cannot be disabled as they are required for basic site operations such as "
+"security, session management and accessibility."
+msgstr ""
+"Cookie hauek ezinbestekoak dira webguneak behar bezala funtziona dezan. Ezin"
+" dira desgaitu guneko oinarrizko eragiketetarako beharrezkoak baitira, hala "
+"nola segurtasuna, saioaren kudeaketa eta irisgarritasuna."
+
+msgid "Review the full change report and register or block anything new:"
+msgstr ""
+"Berrikusi aldaketa-txosten osoa eta erregistratu edo blokeatu ezer berria:"
+
+msgid "Status:"
+msgstr "Egoera:"
+
+msgid "Raw HTML"
+msgstr "HTML gordina"
+
+msgid "%1$s is set before consent but is registered as %2$s"
+msgstr "%1$sbaimenaren aurretik ezartzen da baina%2$sgisa erregistratuta dago"
+
+msgid "Online courses, lessons, quizzes and verifiable certificates (LMS)."
+msgstr ""
+"Lineako ikastaroak, ikasgaiak, galdetegiak eta egiazta daitezkeen "
+"ziurtagiriak (LMS)."
+
+msgid ""
+"Where change alerts are sent. Pre-filled with the site admin email address; "
+"change it to send alerts to a different address."
+msgstr ""
+"Aldaketen alertak non bidaltzen diren. Aurrez beteta guneko "
+"administratzailearen helbide elektronikoa; aldatu alertak beste helbide "
+"batera bidaltzeko."
+
+msgid "Save"
+msgstr "Gorde"
+
+msgid "Weekly scan is on. Next run: %s."
+msgstr "Asteko eskaneamendua aktibatuta dago. Hurrengo lasterketa:%s."
+
+msgid "Save your settings changes first, then run the scan."
+msgstr "Gorde lehenik ezarpenen aldaketak, eta exekutatu eskaneatu."
+
+msgid "manual"
+msgstr "eskuzkoa"
+
+msgid ""
+"Enable the \"Do Not Sell or Share My Personal Information\" opt-out. Place "
+"the link with the [pn-cookies-manager-do-not-sell] shortcode (footer or "
+"menu) and the opt-out control with [pn-cookies-manager-ccpa-opt-out] on your"
+" Do Not Sell page, or use the automatic footer link below. Opting out stores"
+" a persistent pncm_ccpa_optout cookie, forces the Advertising category off "
+"(including in Google Consent Mode) until the visitor opts back in on that "
+"page, and is recorded in the consent log. The GPC browser signal is honored "
+"as an opt-out too when GPC is enabled above. Off by default."
+msgstr ""
+"Gaitu \"Ez saldu edo partekatu nire informazio pertsonala\" aukera kentzeko "
+"aukera. Jarri esteka[pn-cookies-manager-do-not-sell]kode laburrarekin (oin-"
+"oina edo menua) eta[pn-cookies-manager-ccpa-opt-out]-rekin uzteko kontrola "
+"zure Ez saldu orrian, edo erabili beheko orri-oinaren esteka automatikoa. "
+"Desgaitzea aukeratzeak pncm_ccpa_optout cookie iraunkor bat gordetzen du, "
+"Publizitate kategoria desaktibatzen behartzen du (Google Baimen moduan "
+"barne) bisitariak orri horretan berriro aukeratzen duen arte, eta baimenaren"
+" erregistroan erregistratzen da. GPC arakatzailearen seinalea ezabatze gisa "
+"ere onartzen da goian GPC gaituta dagoenean. Desaktibatuta lehenespenez."
+
+msgid "Consent Analytics:"
+msgstr "Baimenaren analitika:"
+
+msgid "Necessary cookies"
+msgstr "Beharrezko cookieak"
+
+msgid "5. Legal basis"
+msgstr "5. Oinarri juridikoa"
+
+msgid "%1$s role removed from %2$d user(s) successfully."
+msgstr "%1$srola behar bezala kendu da%2$derabiltzaileari."
+
+msgid ""
+"No cookies are registered yet. Go to Settings and add your cookies to the "
+"registry first, then come back to generate the policy."
+msgstr ""
+"Oraindik ez dago cookierik erregistratuta. Joan Ezarpenak atalera eta gehitu"
+" zure cookieak erregistroan lehenik, gero itzuli politika sortzeko."
+
+msgid "Detected but not in the registry:"
+msgstr "Detektatu baina ez erregistroan:"
+
+msgid "2. Who uses cookies on this site?"
+msgstr "2. Nork erabiltzen ditu cookieak gune honetan?"
+
+msgid "Regional Privacy & Cross-Subdomain"
+msgstr "Eskualdeko pribatutasuna eta azpidomeinuen artean"
+
+msgid "Cookies"
+msgstr "Cookieak"
+
+msgid "You have not opted out on this browser yet."
+msgstr "Oraindik ez duzu ezabatu arakatzaile honetan."
+
+msgid "Note:"
+msgstr "Oharra:"
+
+msgid "Everyone (default)"
+msgstr "Guztiak (lehenetsia)"
+
+msgid "Scan errors"
+msgstr "Eskaneatu erroreak"
+
+msgid ""
+"Optional. Set your registrable parent domain (e.g. example.com for "
+"www.example.com, shop.example.com and blog.example.com) and the consent "
+"cookie, the CCPA opt-out cookie and the euconsent-v2 cookie are written for "
+"that domain, so one choice is shared by every subdomain. Requirements: the "
+"same plugin and the same value must be configured on every subdomain, all "
+"subdomains must be under the same registrable domain, and HTTPS is strongly "
+"recommended. The value is validated against this site host and rejected "
+"(cookies stay host-only) when it is not a parent domain of this site, is a "
+"public suffix such as co.uk, or is an IP/localhost. Leave empty for the "
+"default host-only cookies. Changing this later does not migrate existing "
+"host-only cookies; visitors choose again once."
+msgstr ""
+"Aukerakoa. Ezarri erregistra daitekeen domeinu nagusia (adibidez, "
+"example.com www.example.com, shop.example.com eta blog.example.com) eta "
+"adostasun cookiea, CCPA desaktibatzeko cookiea eta euconsent-v2 cookiea "
+"idazten dira domeinu horretarako, beraz, aukera bat partekatzen dute "
+"azpidomeinu bakoitzak. Baldintzak: plugin bera eta balio bera konfiguratu "
+"behar dira azpidomeinu guztietan, azpidomeinu guztiek erregistra daitekeen "
+"domeinu beraren pean egon behar dute eta HTTPS gomendagarria da. Balioa "
+"gunearen ostalari honen aurka balioztatu eta baztertzen da (cookieak "
+"ostalari gisa soilik geratzen dira) gune honetako domeinu nagusi bat ez "
+"denean, co.uk bezalako atzizki publikoa denean edo IP/localhost bat denean. "
+"Utzi hutsik ostalariaren cookie lehenetsietarako. Hau geroago aldatuz gero, "
+"ez dira lehendik dauden ostalariaren cookie-ak migratzen; bisitariek berriro"
+" aukeratzen dute."
+
+msgid ""
+"We use cookies to improve your experience. Choose which categories you "
+"accept; you can change your choice at any time."
+msgstr ""
+"Cookieak erabiltzen ditugu zure esperientzia hobetzeko. Aukeratu zein "
+"kategoria onartzen dituzun; edonoiz alda dezakezu zure aukera."
+
+msgid "%1$s (%2$s) loads before consent instead of being blocked"
+msgstr "%1$s(%2$s) baimenaren aurretik kargatzen da blokeatu beharrean"
+
+msgid "%1$d cookies imported successfully, %2$d skipped (already exist)."
+msgstr ""
+"%1$dcookieak behar bezala inportatu dira,%2$dsaltatu egin da (dagoeneko "
+"existitzen da)."
+
+msgid "Accepted categories: %s."
+msgstr "Onartutako kategoriak:%s."
+
+msgid "Performance:"
+msgstr "Errendimendua:"
+
+msgid ""
+"Agency reports with cookie-consent aggregates and proof-record totals, "
+"branded and printable (Print to PDF)"
+msgstr ""
+"Agentziaren txostenak cookieen adostasun agregatuak eta froga-erregistroen "
+"guztirakoak, markakoak eta inprimagarriak (inprimatu PDFan)"
+
+msgid "The URL redirected too many times."
+msgstr "URLa gehiegitan birbideratu da."
+
+msgid "Run scan now"
+msgstr "Exekutatu eskaneatu orain"
+
+msgid "Vercel (X-Vercel-IP-Country)"
+msgstr "Vercel (X-Vercel-IP-Herrialdea)"
+
+msgid ""
+"These cookies are used to deliver relevant advertisements and to track the "
+"performance of advertising campaigns. They may also be used to limit the "
+"number of times you see an ad."
+msgstr ""
+"Cookie hauek iragarki garrantzitsuak emateko eta publizitate-kanpainen "
+"errendimendua jarraitzeko erabiltzen dira. Iragarki bat ikusten duzun "
+"kopurua mugatzeko ere erabil daitezke."
+
+msgid "Other cookies:"
+msgstr "Beste cookie batzuk:"
+
+msgid "3. Types of cookies we use"
+msgstr "3. Erabiltzen ditugun cookie motak"
+
+msgid "Advertising:"
+msgstr "Publizitatea:"
+
+msgid ""
+"Under the California Consumer Privacy Act (CCPA), as amended by the CPRA, "
+"you have the right to opt out of the sale or sharing of your personal "
+"information, including for cross-context behavioral advertising. Use the "
+"button below to exercise that right on this website. Your choice is stored "
+"in a cookie on this device and applies until you change it here or clear "
+"your cookies."
+msgstr ""
+"Kaliforniako Kontsumitzaileen Pribatutasun Legearen (CCPA) arabera, CPRAk "
+"aldatutakoaren arabera, zure informazio pertsonala saltzeari edo "
+"partekatzeari uko egiteko eskubidea duzu, testuinguruen arteko jokabideen "
+"iragarkiak barne. Erabili beheko botoia webgune honetan eskubide hori "
+"erabiltzeko. Zure aukera gailu honetako cookie batean gordetzen da eta hemen"
+" aldatu edo cookieak garbitu arte aplikatzen da."
+
+msgid ""
+"Regional consent defaults only trust geolocation headers from the proxy "
+"selected here. Leave empty unless this site really sits behind that proxy: "
+"otherwise any visitor could spoof the header and change their regional "
+"defaults. With no trusted proxy, the geolocation fallback above applies."
+msgstr ""
+"Eskualdeko baimenak lehenespenez, hemen hautatutako proxyko geokokapen-"
+"goiburuetan soilik fidatzen dira. Utzi hutsik gune hau proxy horren atzean "
+"ez badago behintzat: bestela, edozein bisitariren goiburua faltsutu eta "
+"eskualdeko lehenetsiak alda ditzake. Proxy fidagarririk gabe, goiko "
+"geokokapen-erresistentzia aplikatzen da."
+
+msgid ""
+"We will not sell or share your personal information from this browser, and "
+"advertising cookies are disabled."
+msgstr ""
+"Ez dugu arakatzaile honetatik zure informazio pertsonala salduko edo "
+"partekatuko, eta publizitate-cookieak desgaituta daude."
+
+msgid "Present before consent (latest scan)"
+msgstr "Aurkeztu baimenaren aurretik (azken eskaneatzea)"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), plus priority "
+"support"
+msgstr ""
+"Suite osorako lizentzia bat (gune 1, 5 edo mugagabea), gehi lehentasunezko "
+"laguntza"
+
+msgid "Button text"
+msgstr "Botoiaren testua"
+
+msgid "The scheduled cookie scan found relevant changes."
+msgstr ""
+"Programatutako cookie-en azterketak aldaketa garrantzitsuak aurkitu ditu."
+
+msgid "None - do not trust proxy headers (default)"
+msgstr "Bat ere ez - ez fidatu proxy goiburuetan (lehenetsia)"
+
+msgid ""
+"Your registered IAB CMP ID, if you have one. 0 (default) means unregistered "
+"placeholder: vendors that validate the CMP ID will reject the TC string. "
+"Only use an ID that is registered to you."
+msgstr ""
+"Erregistratutako IAB CMP ID, baldin baduzu. 0 (lehenetsia) erregistratu "
+"gabeko leku-markak esan nahi du: CMP IDa baliozkotzen duten saltzaileek TC "
+"katea baztertuko dute. Erabili zurekin erregistratuta dagoen ID bat soilik."
+
+msgid "Scheduled weekly scan"
+msgstr "Programatutako asteko eskaneatzea"
+
+msgid "Show the Do Not Sell link to"
+msgstr "Erakutsi Ez saldu esteka"
+
+msgid "Auto-configure"
+msgstr "Automatikoki konfiguratu"
+
+msgid "Last updated: %s"
+msgstr "Azken eguneratzea:%s"
+
+msgid "%s loads before consent and matches no blocking category"
+msgstr ""
+"%sbaimena baino lehen kargatzen da eta ez dator bat blokeo-kategoriarik"
+
+msgid "sent a Global Privacy Control signal"
+msgstr "Pribatutasun Kontrol Globalaren seinalea bidali du"
+
+msgid "6. Applicable regulations"
+msgstr "6. Aplikatu beharreko araudia"
+
+msgid "Pro active"
+msgstr "Pro aktiboa"
+
+msgid ""
+"The last scan could not fetch any page, so no comparison was made. The "
+"previous successful report is still the baseline."
+msgstr ""
+"Azken eskaneak ezin izan du orrialderik eskuratu, beraz, ez da konparaziorik"
+" egin. Aurreko txosten arrakastatsua oinarria da oraindik."
+
+msgid ""
+"PN Cookies Manager free stays complete: every current feature keeps working "
+"without Pro, with nothing locked, time-limited or quota-limited."
+msgstr ""
+"PN Cookies Manager doakoa osatuta dago: uneko funtzio guztiek Pro gabe "
+"funtzionatzen jarraitzen dute, ezer blokeatuta, denbora mugatuta edo kuota "
+"mugatuta gabe."
+
+msgid "Pages"
+msgstr "Orriak"
+
+msgid "Alert email address"
+msgstr "Alerta helbide elektronikoa"
+
+msgid ""
+"PN Cookies Manager: the cross-subdomain cookie domain \"%s\" is not a valid "
+"parent domain of this site, so consent cookies stay host-only. Fix it under "
+"Regional Privacy & Cross-Subdomain in the plugin settings."
+msgstr ""
+"PN cookieen kudeatzailea: \"%s\" azpidomeinuen arteko cookie-domeinua ez da "
+"gune honen guraso-domeinu baliozkoa, beraz, baimen-cookieak ostalarien "
+"soilik geratzen dira. Konpondu eskualdeko pribatutasuna eta zeharkako "
+"azpidomeinua pluginaren ezarpenetan."
+
+msgid "recorded a cookie consent decision"
+msgstr "cookie-en baimenaren erabakia grabatu du"
+
+msgid ""
+"Let AI search engines and user agents discover and safely use this site: "
+"WordPress Abilities (pn/consent-status, pn/cookie-scan-report), REST "
+"discovery at /wp-json/pn/v1/abilities and /wp-json/pn/v1/openapi.json, and a"
+" virtual /llms.txt with a privacy and consent summary. Admin operations "
+"require an administrator account (for example via an Application Password); "
+"no personal data is exposed to anonymous callers. AI crawlers (GPTBot, "
+"ClaudeBot, Google-Extended and similar) are not blocked by default. To opt "
+"out of AI crawling, add rules to your robots.txt file, for example: User-"
+"agent: GPTBot / Disallow: / (repeat per crawler), or return true from the "
+"pn_cookies_manager_ai_block_ai_crawlers filter and this plugin will append "
+"those rules to the virtual robots.txt. Nothing is written to robots.txt "
+"automatically."
+msgstr ""
+"Utzi AI bilatzaileei eta erabiltzaile-agenteei gune hau deskubritu eta "
+"segurtasunez erabiltzen: WordPress Abilities (pn/consent-status, pn/cookie-"
+"scan-report), REST aurkikuntza /wp-json/pn/v1/abilities eta /wp-"
+"json/pn/v1/openapi.json helbidean, eta /llms.tx laburpen birtual bat "
+"pribatutasun eta adostasunarekin. Admin operazioek administratzaile kontu "
+"bat behar dute (adibidez, aplikazioaren pasahitz baten bidez); deitzaile "
+"anonimoei ez zaie datu pertsonalik azaltzen. AI arakatzaileak (GPTBot, "
+"ClaudeBot, Google-Extended eta antzekoak) ez daude lehenespenez blokeatuta. "
+"AI arakatzea ez aukeratzeko, gehitu arauak zure robots.txt fitxategian, "
+"adibidez: Erabiltzaile-agentea: GPTBot / Disallow: / (errepikatu arakatzaile"
+" bakoitzeko), edo itzuli true pn_cookies_manager_ai_block_ai_crawlers "
+"iragazkitik eta plugin honek arau horiek robots.txt birtualean erantsiko "
+"ditu. Robots.txt-en ez da ezer idazten automatikoki."
+
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Ez saldu edo partekatu nire informazio pertsonala"
+
+msgid "Auto-configure failed. No settings were changed; please try again."
+msgstr ""
+"Huts egin du automatikoki konfiguratu. Ez da ezarpenik aldatu; mesedez "
+"saiatu berriro."
+
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+msgid "If you disable cookies, some website functionality may be affected."
+msgstr ""
+"Cookieak desgaitzen badituzu, baliteke webgunearen funtzionalitate batzuk "
+"eragina izatea."
+
+msgid "Failed"
+msgstr "Huts eginda"
+
+msgid "CCPA/CPRA opt-out (Do Not Sell or Share)"
+msgstr "CCPA/CPRA hautatzea (Ez saldu edo partekatu)"
+
+msgid "US visitors only (needs trusted proxy)"
+msgstr "AEBetako bisitariak soilik (proxy fidagarria behar du)"
+
+msgid "Configuring…"
+msgstr "Konfiguratzen…"
+
+msgid "Baseline"
+msgstr "Oinarrizko lerroa"
+
+msgid "Displays the list of registered cookies with consent categories."
+msgstr ""
+"Erregistratutako cookieen zerrenda bistaratzen du adostasun kategoriekin."
+
+msgid "Trigger"
+msgstr "Aktibatzailea"
+
+msgid "You do not have permission to run a cookie scan."
+msgstr "Ez duzu cookie-ak eskaneatzeko baimenik."
+
+msgid "Quick Setup complete: recommended GDPR defaults applied and saved."
+msgstr ""
+"Konfigurazio azkarra osatu da: gomendatutako GDPR lehenetsiak aplikatu eta "
+"gorde dira."
+
+msgid "Other / server (X-Country, GeoIP)"
+msgstr "Bestela / zerbitzaria (X-Country, GeoIP)"
+
+msgid "Script blocking before consent: enabled with the default patterns."
+msgstr "Scripten blokeoa baimenaren aurretik: eredu lehenetsiekin gaituta."
+
+msgid "Necessary cookies:"
+msgstr "Beharrezko cookieak:"
+
+msgid "Quick Setup"
+msgstr "Konfigurazio azkarra"
+
+msgid "The scan timed out."
+msgstr "Eskaneatzea denbora-muga gainditu da."
+
+msgid ""
+"These cookies help us understand how visitors interact with the website by "
+"collecting and reporting information anonymously. They allow us to improve "
+"the site continuously."
+msgstr ""
+"Cookie hauek bisitariek webgunearekin nola elkarreragiten duten ulertzen "
+"laguntzen digute, informazioa modu anonimoan bilduz eta jakinaraziz. Gunea "
+"etengabe hobetzeko aukera ematen digute."
+
+msgid ""
+"Everyone: the link is always visible (simplest, and what most sites do). US "
+"visitors only: the link appears only when the trusted-proxy geolocation "
+"above reports the US; with no trusted proxy the region is unknown and the "
+"link stays hidden. State-level detection (e.g. California only) is not "
+"available, because the geolocation headers used here carry the country only."
+msgstr ""
+"Denek: esteka beti dago ikusgai (errazena, eta gune gehienek egiten dutena)."
+" AEBetako bisitariak soilik: esteka goiko proxy fidagarriaren geokokapenak "
+"AEBen berri ematen duenean soilik agertzen da; fidagarria den proxyrik gabe "
+"eskualdea ezezaguna da eta esteka ezkutuan geratzen da. Estatu mailako "
+"detekzioa (adibidez, Kalifornia soilik) ez dago erabilgarri, hemen "
+"erabiltzen diren geokokapen-goiburuek herrialdea soilik daramatelako."
+
+msgid "Cookie scan & compliance report"
+msgstr "Cookie eskaneatu eta betetze-txostena"
+
+msgid "4. How to manage cookies?"
+msgstr "4. Nola kudeatu cookieak?"
+
+msgid "Scheduled"
+msgstr "Programatua"
+
+msgid "opted back in to the sale/sharing of personal data"
+msgstr "datu pertsonalak saltzeko/partekatzeko aukera berriro hartu du"
+
+msgid "TCF publisher country code"
+msgstr "TCF argitaletxeko herrialde-kodea"
+
+msgid "You do not have permission to auto-configure this plugin."
+msgstr "Ez duzu plugin hau automatikoki konfiguratzeko baimenik."
+
+msgid ""
+"Add the Do Not Sell link at the end of every page automatically, instead of "
+"placing the shortcode yourself. Check your theme footer layout after "
+"enabling. Off by default."
+msgstr ""
+"Gehitu Ez saldu esteka orri bakoitzaren amaieran automatikoki, kode laburra "
+"zuk zeuk jarri beharrean. Egiaztatu gaiaren oinaren diseinua gaitu ondoren. "
+"Desaktibatuta lehenespenez."
+
+msgid ""
+"You can manage your cookie preferences at any time by clicking the cookie "
+"settings icon on our website, or through your browser settings:"
+msgstr ""
+"Zure cookie-hobespenak edonoiz kudea ditzakezu gure webguneko cookie-en "
+"ezarpenen ikonoan klik eginez edo zure arakatzailearen ezarpenen bidez:"
+
+msgid "TCF CMP ID"
+msgstr "TCF CMP ID"
+
+msgid ""
+"Cookie registry: %1$d preset(s) added, %2$d cookie(s) registered in total."
+msgstr ""
+"Cookie-erregistroa:%1$daurrezarpenak gehitu dira,%2$dcookie-ak guztira "
+"erregistratuta."
+
+msgid ""
+"PN Cookies Manager: experimental TCF is enabled but the vendor list is "
+"empty, so no vendor will receive consent through __tcfapi. Add vendors under"
+" Regional Privacy & Cross-Subdomain in the plugin settings, or turn TCF off."
+msgstr ""
+"PN cookieen kudeatzailea: TCF esperimentala gaituta dago baina saltzaileen "
+"zerrenda hutsik dago, beraz, saltzaile batek ez du baimenik jasoko "
+"__tcfapiren bidez. Gehitu saltzaileak Eskualdeko Pribatutasuna eta "
+"Azpidomeinuen artean pluginaren ezarpenetan, edo desaktibatu TCF."
+
+msgid "Weekly scan is on and will be scheduled shortly."
+msgstr "Asteko eskaneamendua aktibatuta dago eta laster programatuko da."
+
+msgid "No relevant changes in the last scan."
+msgstr "Ez dago aldaketa garrantzitsurik azken azterketan."
+
+msgid ""
+"The consent proof log holds %s entries. Consider exporting it and purging "
+"old records; the daily automatic purge uses the retention set below."
+msgstr ""
+"Baimenaren frogaren erregistroak%ssarrerak gordetzen ditu. Demagun "
+"esportatzea eta erregistro zaharrak garbitzea; eguneroko garbiketa "
+"automatikoak beheko atxikipen-multzoa erabiltzen du."
+
+msgid "Only http and https URLs can be scanned."
+msgstr "http eta https URLak soilik eskaneatu daitezke."
+
+msgid ""
+"Last scan: %1$s (%2$s) - %3$d page(s) scanned, %4$d cookie(s) detected."
+msgstr ""
+"Azken azterketa:%1$s(%2$s) -%3$dorrialdeak eskaneatu dira,%4$dcookieak "
+"detektatu dira."
+
+msgid "The scheduled cookie scan found relevant changes: %s."
+msgstr ""
+"Programatutako cookie-en azterketak aldaketa garrantzitsuak aurkitu ditu:%s."
+
+msgid "Changes"
+msgstr "Aldaketak"
+
+msgid "Contact email:"
+msgstr "Harremanetarako helbide elektronikoa:"
+
+msgid ""
+"You are receiving this because scheduled scan email alerts are enabled in PN"
+" Cookies Manager > Settings > Cookie Scanner. No email is sent when a weekly"
+" scan finds no relevant changes."
+msgstr ""
+"Hau jasotzen ari zara programatutako eskaneatu posta elektronikoko alertak "
+"gaituta daudelako PN Cookies Manager > Ezarpenak > Cookie eskanerra. Ez da "
+"mezu elektronikorik bidaltzen asteko eskaneatze batek aldaketa "
+"garrantzitsurik aurkitzen ez duenean."
+
+msgid "%d script loading before consent"
+msgid_plural "%d scripts loading before consent"
+msgstr[0] "%d script baimena eman aurretik kargatzen"
+msgstr[1] "%d script baimena eman aurretik kargatzen"
+
+msgid "Changes need your attention"
+msgstr "Aldaketek zure arreta behar dute"
+
+msgid "%d unregistered cookie"
+msgid_plural "%d unregistered cookies"
+msgstr[0] "%d erregistratu gabeko cookie"
+msgstr[1] "%d erregistratu gabeko cookie"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For PN Cookies Manager it adds:"
+msgstr ""
+"PN Suite Pro PN suite osorako gehigarri bat da, WordPress.org-etik kanpo "
+"saldu eta instalatuta. PN Cookies Manager-erako honako hau gehitzen du:"
+
+msgid "Third-party hosts correctly blocked before consent:"
+msgstr ""
+"Hirugarrenen ostalariak behar bezala blokeatu dira baimena eman aurretik:"
+
+msgid "You do not have permission to access this page."
+msgstr "Ez duzu orri honetara sartzeko baimenik."
+
+msgid "saved a custom cookie choice"
+msgstr "cookie pertsonalizatuaren aukera gorde du"
+
+msgid "Scan complete. Reloading the report..."
+msgstr "Eskaneatzea osatuta. Txostena berriro kargatzen..."
+
+msgid "Cookie Policy"
+msgstr "Cookie politika"
+
+msgid "Domain:"
+msgstr "Domeinua:"
+
+msgid "Automatic footer link"
+msgstr "Oinaren esteka automatikoa"
+
+msgid ""
+"This Cookie Policy may be updated periodically to reflect changes in the "
+"cookies we use or due to legislative changes. We recommend reviewing this "
+"page regularly."
+msgstr ""
+"Cookie-politika hau aldian-aldian eguneratu daiteke erabiltzen ditugun "
+"cookieetan izandako aldaketak islatzeko edo lege-aldaketak direla eta. "
+"Orrialde hau aldizka berrikustea gomendatzen dugu."
+
+msgid "Reloading to show the applied settings…"
+msgstr "Berriro kargatzen aplikatutako ezarpenak erakusteko…"
+
+msgid "Default title"
+msgstr "Izenburu lehenetsia"
+
+msgid "Analytics cookies"
+msgstr "Analytics cookieak"
+
+msgid ""
+"Copy this code and paste it in WordPress Editor > Options (⋮) > Code editor."
+msgstr ""
+"Kopiatu kode hau eta itsatsi WordPress Editor > Aukerak (⋮) > Kode editorea."
+
+msgid "Analytics:"
+msgstr "Analitika:"
+
+msgid "Preview"
+msgstr "Aurrebista"
+
+msgid "Default content"
+msgstr "Lehenetsitako edukia"
+
+msgid "Necessary:"
+msgstr "Beharrezkoa:"
+
+msgid "The processing of your data through cookies is based on:"
+msgstr "Cookieen bidez zure datuen tratamendua honako hauetan oinarritzen da:"
+
+msgid "Cookies Registered"
+msgstr "Erregistratutako cookieak"
+
+msgid ""
+"No scheduled scan has run yet. The first run creates a baseline report; "
+"after that, each weekly run is compared with the previous one and you are "
+"only emailed when something relevant changes."
+msgstr ""
+"Ez da exekutatu programatutako eskaneatzea oraindik. Lehenengo exekuzioak "
+"oinarrizko txosten bat sortzen du; horren ostean, asteko exekuzio bakoitza "
+"aurrekoarekin alderatzen da eta zerbait garrantzitsua aldatzen denean "
+"bakarrik bidaliko zaizu posta elektronikoz."
+
+msgid "Legitimate interest of the controller (Art. 6.1.f GDPR)."
+msgstr "Arduradunaren interes legitimoa (GDPR 6.1.f art.)."
+
+msgid "rejected all non-necessary cookies"
+msgstr "beharrezkoak ez diren cookie guztiak baztertu ditu"
+
+msgid "Email alerts on changes"
+msgstr "Aldaketei buruzko posta elektroniko bidezko alertak"
+
+msgid "User consent (Art. 6.1.a GDPR), granted through the cookie banner."
+msgstr ""
+"Erabiltzaileen baimena (GDPR 6.1.a. art.), cookieen banneraren bidez emana."
+
+msgid ""
+"This is the baseline report. Future weekly scans will be compared against "
+"it."
+msgstr ""
+"Hau da oinarrizko txostena. Etorkizuneko asteko eskaneaketak horrekin "
+"alderatuko dira."
+
+msgid "Cookie consent status"
+msgstr "Cookieen baimenaren egoera"
+
+msgid "You do not have permission to view the scheduled scan report."
+msgstr "Ez duzu programatutako eskaneaketa txostena ikusteko baimenik."
+
+msgid "No longer detected:"
+msgstr "Jada ez da detektatu:"
+
+msgid ""
+"Two-letter country code of the publisher establishment encoded in the TC "
+"string (publisherCC). Leave empty for ES."
+msgstr ""
+"Argitaletxe-establezimenduaren bi hizkiko herrialde-kodea TC katean kodetuta"
+" (publisherCC). Utzi hutsik ESrako."
+
+msgid "accepted all cookies"
+msgstr "cookie guztiak onartu ditu"
+
+msgid "Cookie Policy Generator"
+msgstr "Cookie Politika Sortzailea"
+
+msgid "Functional cookies"
+msgstr "Cookie funtzionalak"
+
+msgid "Cookies List"
+msgstr "Cookie zerrenda"

@@ -144,7 +144,11 @@ class PN_COOKIES_MANAGER_Public {
 			wp_enqueue_style('wph-material-icons-outlined', PN_COOKIES_MANAGER_URL . 'assets/css/material-icons-outlined.min.css', [], $this->version, 'all');
 		}
 		wp_enqueue_style($this->plugin_name . '-public', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-public.css', [], $this->version, 'all');
-		wp_enqueue_style($this->plugin_name . '-banner', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-banner.css', [], $this->version, 'all');
+		// Version by file mtime: a CSS-only fix must bust browser caches
+		// even when the plugin version has not changed.
+		$pn_cookies_manager_banner_css = PN_COOKIES_MANAGER_DIR . 'assets/css/public/pn-cookies-manager-banner.css';
+		$pn_cookies_manager_banner_ver = file_exists($pn_cookies_manager_banner_css) ? (string) filemtime($pn_cookies_manager_banner_css) : $this->version;
+		wp_enqueue_style($this->plugin_name . '-banner', PN_COOKIES_MANAGER_URL . 'assets/css/public/pn-cookies-manager-banner.css', [], $pn_cookies_manager_banner_ver, 'all');
 
 		$opts = self::get_banner_options();
 

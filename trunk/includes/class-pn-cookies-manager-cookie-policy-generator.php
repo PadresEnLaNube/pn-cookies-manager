@@ -272,15 +272,15 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 			<!-- Tab selector -->
 			<div class="pncm-generator-tabs pn-cookies-manager-mb-20" style="display:flex;gap:0;border-bottom:2px solid #e5e8ec;">
 				<button type="button" class="pncm-tab-btn pncm-tab-active" data-tab="gutenberg" style="padding:12px 24px;font-size:14px;font-weight:600;border:none;background:none;cursor:pointer;border-bottom:2px solid #FF6A00;margin-bottom:-2px;color:#0B2D59;">
-					<i class="material-icons-outlined" style="vertical-align:middle;font-size:18px;margin-right:4px;">widgets</i>
+					
 					<?php esc_html_e('Gutenberg Blocks', 'pn-cookies-manager'); ?>
 				</button>
 				<button type="button" class="pncm-tab-btn" data-tab="html" style="padding:12px 24px;font-size:14px;font-weight:600;border:none;background:none;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;color:#888;">
-					<i class="material-icons-outlined" style="vertical-align:middle;font-size:18px;margin-right:4px;">code</i>
+					
 					<?php esc_html_e('Raw HTML', 'pn-cookies-manager'); ?>
 				</button>
 				<button type="button" class="pncm-tab-btn" data-tab="preview" style="padding:12px 24px;font-size:14px;font-weight:600;border:none;background:none;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-2px;color:#888;">
-					<i class="material-icons-outlined" style="vertical-align:middle;font-size:18px;margin-right:4px;">visibility</i>
+					
 					<?php esc_html_e('Preview', 'pn-cookies-manager'); ?>
 				</button>
 			</div>
@@ -294,7 +294,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 				<div style="position:relative;">
 					<textarea id="pncm-gutenberg-output" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($gutenberg_content); ?></textarea>
 					<button type="button" class="button pncm-copy-btn" data-target="pncm-gutenberg-output" style="position:absolute;top:8px;right:8px;">
-						<i class="material-icons-outlined" style="vertical-align:middle;font-size:16px;margin-right:4px;">content_copy</i>
+						
 						<?php esc_html_e('Copy', 'pn-cookies-manager'); ?>
 					</button>
 				</div>
@@ -309,7 +309,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 				<div style="position:relative;">
 					<textarea id="pncm-html-output" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($html_content); ?></textarea>
 					<button type="button" class="button pncm-copy-btn" data-target="pncm-html-output" style="position:absolute;top:8px;right:8px;">
-						<i class="material-icons-outlined" style="vertical-align:middle;font-size:16px;margin-right:4px;">content_copy</i>
+						
 						<?php esc_html_e('Copy', 'pn-cookies-manager'); ?>
 					</button>
 				</div>

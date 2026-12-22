@@ -23,13 +23,7 @@ class PN_COOKIES_MANAGER_Tutorial
    */
   public static function should_display()
   {
-    // Migrate legacy installs: if the old completion flag exists but the new
-    // setting has never been saved, initialise it so the tutorial stays off.
-    if (get_option('pn_cookies_manager_tutorial_completed', false) && get_option('pn_cookies_manager_show_tutorial', null) === null) {
-      update_option('pn_cookies_manager_show_tutorial', '');
-    }
-
-    return get_option('pn_cookies_manager_show_tutorial', 'on') === 'on';
+    return !get_option('pn_cookies_manager_tutorial_completed', false);
   }
 
   /**
@@ -104,14 +98,17 @@ class PN_COOKIES_MANAGER_Tutorial
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Customizable cookie consent banner', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Cookie categorization and management', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('GDPR and privacy regulation compliance', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('One-click auto-configuration with recommended defaults', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Cookie policy page generator', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('User preference tracking and consent logs', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('One-click Auto-configure with recommended GDPR defaults', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Automatic cookie scanner and weekly compliance monitoring', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Google Consent Mode v2 and preventive script blocking', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Consent proof logs with CSV export for compliance audits', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
       <div class="pn-cookies-manager-tutorial-footer">
         <?php self::render_progress(1, 5); ?>
         <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-tutorial-next">
-          <?php esc_html_e('Get Started', 'pn-cookies-manager'); ?> <i class="material-icons-outlined">arrow_forward</i>
+          <?php esc_html_e('Get Started', 'pn-cookies-manager'); ?> 
         </button>
       </div>
     </div>
@@ -135,7 +132,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <p><?php esc_html_e('Configure the appearance and behavior of your cookie consent banner to match your website design.', 'pn-cookies-manager'); ?></p>
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">palette</i> <?php esc_html_e('Customize colors, fonts and styles', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">space_dashboard</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">position</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">text_fields</i> <?php esc_html_e('Edit consent messages and button labels', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
@@ -172,7 +169,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">shield</i> <?php esc_html_e('Essential cookies (always active)', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Analytics and performance cookies', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">campaign</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">ads</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">settings</i> <?php esc_html_e('Functional and preference cookies', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
@@ -204,6 +201,9 @@ class PN_COOKIES_MANAGER_Tutorial
           <li><i class="material-icons-outlined">history</i> <?php esc_html_e('Consent log and audit trail', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">policy</i> <?php esc_html_e('Privacy policy and cookie policy links', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">lock</i> <?php esc_html_e('Secure user preference storage', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">block</i> <?php esc_html_e('Third-party scripts are blocked before consent (Script Blocking)', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">code</i> <?php esc_html_e('Google Consent Mode v2 is built in and works with GA4 and Google Ads', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">public</i> <?php esc_html_e('CCPA opt-out and experimental TCF support available in Settings', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
           <i class="material-icons-outlined">info</i>
@@ -235,8 +235,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <p><?php esc_html_e('You now know the basics of PN Cookies Manager. Your website is ready to comply with cookie consent regulations.', 'pn-cookies-manager'); ?></p>
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">visibility</i> <?php esc_html_e('Preview your cookie banner on the frontend', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">bolt</i> <?php esc_html_e('Use Auto-Configure to apply recommended defaults instantly', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">description</i> <?php esc_html_e('Generate a cookie policy page from the Cookie Policy menu', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">tune</i> <?php esc_html_e('Fine-tune settings as needed', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">assessment</i> <?php esc_html_e('Monitor consent rates and user preferences', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
@@ -251,10 +250,10 @@ class PN_COOKIES_MANAGER_Tutorial
         <?php self::render_progress(5, 5); ?>
         <div class="pn-cookies-manager-tutorial-navigation">
           <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-btn-transparent pn-cookies-manager-tutorial-prev">
-            <i class="material-icons-outlined">arrow_back</i> <?php esc_html_e('Back', 'pn-cookies-manager'); ?>
+             <?php esc_html_e('Back', 'pn-cookies-manager'); ?>
           </button>
           <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-tutorial-finish">
-            <?php esc_html_e('Finish Tutorial', 'pn-cookies-manager'); ?> <i class="material-icons-outlined">done</i>
+            <?php esc_html_e('Finish Tutorial', 'pn-cookies-manager'); ?> 
           </button>
         </div>
       </div>
@@ -291,10 +290,10 @@ class PN_COOKIES_MANAGER_Tutorial
     ?>
     <div class="pn-cookies-manager-tutorial-navigation">
       <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-btn-transparent pn-cookies-manager-tutorial-prev">
-        <i class="material-icons-outlined">arrow_back</i> <?php esc_html_e('Back', 'pn-cookies-manager'); ?>
+         <?php esc_html_e('Back', 'pn-cookies-manager'); ?>
       </button>
       <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-tutorial-next">
-        <?php esc_html_e('Next', 'pn-cookies-manager'); ?> <i class="material-icons-outlined">arrow_forward</i>
+        <?php esc_html_e('Next', 'pn-cookies-manager'); ?> 
       </button>
     </div>
     <?php

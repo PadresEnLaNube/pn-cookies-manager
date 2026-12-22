@@ -42,16 +42,16 @@ class PN_COOKIES_MANAGER_Selector {
         }
         wp_enqueue_style(
             'pn-cookies-manager-selector',
-            plugin_dir_url(__FILE__) . 'assets/css/pn-cookies-manager-selector.css',
+            ( defined( 'PN_COOKIES_MANAGER_URL' ) ? PN_COOKIES_MANAGER_URL : plugin_dir_url( __FILE__ ) ) . 'assets/css/pn-cookies-manager-selector.css',
             array(),
-            '1.0.0'
+            ( defined( 'PN_COOKIES_MANAGER_DIR' ) && file_exists( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager-selector.css' ) ? filemtime( PN_COOKIES_MANAGER_DIR . 'assets/css/pn-cookies-manager-selector.css' ) : ( '1.0.0' ) )
         );
 
         wp_enqueue_script(
             'pn-cookies-manager-selector',
-            plugin_dir_url(__FILE__) . 'assets/js/pn-cookies-manager-selector.js',
+            ( defined( 'PN_COOKIES_MANAGER_URL' ) ? PN_COOKIES_MANAGER_URL : plugin_dir_url( __FILE__ ) ) . 'assets/js/pn-cookies-manager-selector.js',
             array('jquery'),
-            '1.0.0',
+            ( defined( 'PN_COOKIES_MANAGER_DIR' ) && file_exists( PN_COOKIES_MANAGER_DIR . 'assets/js/pn-cookies-manager-selector.js' ) ? filemtime( PN_COOKIES_MANAGER_DIR . 'assets/js/pn-cookies-manager-selector.js' ) : ( '1.0.0' ) ),
             true
         );
 

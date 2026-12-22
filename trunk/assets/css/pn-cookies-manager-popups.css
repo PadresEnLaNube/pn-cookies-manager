@@ -149,3 +149,17 @@
         border-radius: 0 !important;
     }
 }
+
+/* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
+.pn-cookies-manager-reopen-btn{z-index:999900!important}
+.pn-cookies-manager-banner-overlay{z-index:999910!important}
+.pn-cookies-manager-banner{z-index:999920!important}
+.pn-cookies-manager-settings-panel{z-index:999930!important}
+.pn-cookies-manager-popup-overlay{z-index:1000000!important}
+.pn-cookies-manager-popup{z-index:1000010!important}
+.pn-cookies-manager-popup-content{z-index:1000020!important}
+.pn-cookies-manager-tooltip-box,.hostpn-tooltip-box{z-index:1000100!important}
+.pn-cookies-manager-tutorial-overlay{z-index:1000200!important}
+.pn-cookies-manager-tutorial-spotlight{z-index:1000210!important}
+.pn-cookies-manager-tutorial-box{z-index:1000220!important}
+.pn-cookies-manager-main-message{z-index:1000300!important}

@@ -1202,7 +1202,7 @@ class PN_COOKIES_MANAGER_Scheduled_Scan {
 
 		echo '<p>';
 		echo '<button type="button" id="pncm-run-scheduled-scan" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini">';
-		echo '<span class="material-icons-outlined pn-cookies-manager-vertical-align-middle">schedule</span> ';
+		echo ' ';
 		esc_html_e( 'Run scan now', 'pn-cookies-manager' );
 		echo '</button> ';
 		echo '<span id="pncm-run-scheduled-scan-status" class="pn-cookies-manager-ml-10" role="status"></span>';

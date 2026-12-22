@@ -251,7 +251,7 @@ class PN_COOKIES_MANAGER_Scanner {
       if (empty($url)) {
         continue;
       }
-      @set_time_limit(30);
+      @set_time_limit(30); // phpcs:ignore WordPress.PHP.NoSilencedErrors.Discouraged,WordPress.PHP.DiscouragedPHPFunctions.runtime_configuration_set_time_limit -- Best effort for long scans on shared hosting.
 
       $page = $this->fetch_validated_page($url);
       if (is_wp_error($page)) {

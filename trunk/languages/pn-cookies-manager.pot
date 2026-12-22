@@ -1,3 +1,4 @@
+#
 #, fuzzy
 msgid ""
 msgstr ""
@@ -8,13 +9,13 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
 "Language: \n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: pn-cookies-manager\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Loco-Version: 2.8.0; wp-6.9; php-8.0.30\n"
-"X-Domain: pn-cookies-manager"
 
 #. 1: accepted count, 2: rejected count, 3: acceptance percentage
 #: includes/class-pn-cookies-manager-analytics.php:511
@@ -494,8 +495,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-tutorial.php:124
 msgid ""
-"Configure the appearance and behavior of your cookie consent banner to match "
-"your website design."
+"Configure the appearance and behavior of your cookie consent banner to match"
+" your website design."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:543
@@ -532,7 +533,8 @@ msgid "Connection error: Could not connect to server"
 msgstr ""
 
 #: includes/class-pn-cookies-manager-scanner.php:135
-msgid "Connects multiple page views by a user into a single session recording."
+msgid ""
+"Connects multiple page views by a user into a single session recording."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:1048
@@ -627,20 +629,21 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:823
 msgid ""
-"Cookies used to collect information about how visitors use the website, such "
-"as Google Analytics."
+"Cookies used to collect information about how visitors use the website, such"
+" as Google Analytics."
 msgstr ""
 
 #: templates/pn-cookies-manager-banner.php:81
 #: includes/class-pn-cookies-manager-shortcodes.php:105
 #: includes/admin/class-pn-cookies-manager-admin.php:74
-msgid "Cookies used to collect information about how visitors use the website."
+msgid ""
+"Cookies used to collect information about how visitors use the website."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:831
 msgid ""
-"Cookies used to deliver relevant ads and track ad campaign performance, such "
-"as Facebook Pixel."
+"Cookies used to deliver relevant ads and track ad campaign performance, such"
+" as Facebook Pixel."
 msgstr ""
 
 #: templates/pn-cookies-manager-banner.php:91
@@ -651,7 +654,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:827
 msgid ""
-"Cookies used to monitor and improve the performance and speed of the website."
+"Cookies used to monitor and improve the performance and speed of the "
+"website."
 msgstr ""
 
 #: templates/pn-cookies-manager-banner.php:86
@@ -726,8 +730,7 @@ msgid "Default: \"Reject all\" (translatable)."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:621
-msgid ""
-"Default: \"We use cookies to improve your experience...\" (translatable)."
+msgid "Default: \"We use cookies to improve your experience...\" (translatable)."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:611
@@ -935,8 +938,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:150
 msgid ""
-"Facebook Pixel cookie used to deliver, measure, and improve the relevance of "
-"ads."
+"Facebook Pixel cookie used to deliver, measure, and improve the relevance of"
+" ads."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-ajax.php:458
@@ -1008,8 +1011,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:174
 msgid ""
-"Google Ads conversion tracking cookie used to measure ad effectiveness after "
-"a user clicks an ad."
+"Google Ads conversion tracking cookie used to measure ad effectiveness after"
+" a user clicks an ad."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:144
@@ -1047,7 +1050,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:180
 msgid ""
-"Google Display & Video 360 cookie used to track conversions from display ads."
+"Google Display & Video 360 cookie used to track conversions from display "
+"ads."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-scanner.php:438
@@ -1056,8 +1060,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:186
 msgid ""
-"Google Merchant Center cookie used to store and track conversion information "
-"for Shopping campaigns."
+"Google Merchant Center cookie used to store and track conversion information"
+" for Shopping campaigns."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:192
@@ -1117,15 +1121,15 @@ msgstr ""
 #: includes/class-pn-cookies-manager-settings.php:587
 msgid ""
 "How many days the user consent cookie is stored. The GDPR (via CNIL/EDPB "
-"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days "
-"(6 months)."
+"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days"
+" (6 months)."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:977
 msgid ""
 "How to handle consent defaults based on user region. Strict: all denied "
-"everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted "
-"everywhere."
+"everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted"
+" everywhere."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:1002
@@ -1173,8 +1177,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:46
 msgid ""
-"Indicates when a user is logged in and who they are, for WordPress interface "
-"customization."
+"Indicates when a user is logged in and who they are, for WordPress interface"
+" customization."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-scanner.php:163
@@ -1597,7 +1601,8 @@ msgid "PN Cookies Manager Settings"
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:66
-msgid "Polylang plugin cookie that stores the language preference of the user."
+msgid ""
+"Polylang plugin cookie that stores the language preference of the user."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:34
@@ -1702,8 +1707,8 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:809
 msgid ""
-"Register each cookie used on your website and assign it to a category. Users "
-"will be able to accept or reject cookies by category."
+"Register each cookie used on your website and assign it to a category. Users"
+" will be able to accept or reject cookies by category."
 msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:318
@@ -2337,3 +2342,21 @@ msgstr ""
 #: includes/class-pn-cookies-manager-scanner.php:414
 msgid "YouTube video player cookie used to track video preferences."
 msgstr ""
+
+msgid "Cookies List"
+msgstr ""
+
+msgid "%d new cookie detected"
+msgid_plural "%d new cookies detected"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d script loading before consent"
+msgid_plural "%d scripts loading before consent"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "%d unregistered cookie"
+msgid_plural "%d unregistered cookies"
+msgstr[0] ""
+msgstr[1] ""

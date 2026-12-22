@@ -15,6 +15,83 @@ if (!defined('ABSPATH')) {
 }
 
 class PN_COOKIES_MANAGER_Forms {
+  // -- Lazy settings sections (AJAX on first open) -------------------------
+  // Opt-in mode used only by settings pages: when enabled, the wrapper
+  // renders each top-level collapsible section as header + official loader
+  // and skips its fields; the fields are rendered later, per section, by
+  // pn_cookies_manager_render_settings_section() in reply to the
+  // 'pn_cookies_manager_settings_section_load' AJAX action. Default off, so every other
+  // form (frontend, popups) renders exactly as before.
+  public static $pn_cookies_manager_deferred_sections = false;
+  public static $pn_cookies_manager_deferred_depth = 0;
+  public static $pn_cookies_manager_deferred_top = 0;
+  public static $pn_cookies_manager_deferred_current = '';
+  public static $pn_cookies_manager_deferred_autoload = false;
+
+  public static function pn_cookies_manager_set_deferred_sections($on) {
+    self::$pn_cookies_manager_deferred_sections = (bool) $on;
+    self::$pn_cookies_manager_deferred_depth = 0;
+    self::$pn_cookies_manager_deferred_top = 0;
+    self::$pn_cookies_manager_deferred_current = '';
+    self::$pn_cookies_manager_deferred_autoload = false;
+  }
+
+  /**
+   * Render only the fields of one top-level settings section (the slice
+   * between its 'start' marker and its matching 'end', nested sections
+   * included), with the normal wrapper machinery and saved values.
+   */
+  public static function pn_cookies_manager_render_settings_section($options, $section_id) {
+    $previous = self::$pn_cookies_manager_deferred_sections;
+    self::$pn_cookies_manager_deferred_sections = false;
+    $html = '';
+    $depth = 0;
+    $inside = false;
+    $top = 0;
+    $found = false;
+    foreach ((array) $options as $option) {
+      if (!is_array($option)) {
+        continue;
+      }
+      $marker = isset($option['section']) ? $option['section'] : '';
+      if (!$inside) {
+        if ($marker === 'start') {
+          if ($depth === 0) {
+            $top++;
+            $effective_id = isset($option['id']) && $option['id'] !== '' ? $option['id'] : 'pn_cookies_manager_auto_section_' . $top;
+            if ($effective_id === $section_id) {
+              $inside = true;
+              $found = true;
+              $depth = 1;
+              continue;
+            }
+          }
+          $depth++;
+        } elseif ($marker === 'end' && $depth > 0) {
+          $depth--;
+        }
+        continue;
+      }
+      if ($marker === 'start') {
+        $depth++;
+      } elseif ($marker === 'end') {
+        $depth--;
+        if ($depth === 0) {
+          break;
+        }
+      }
+      ob_start();
+      $returned = self::pn_cookies_manager_input_wrapper_builder($option, 'option', 0, 0, 'half');
+      $captured = ob_get_clean();
+      $html .= $captured;
+      if (is_string($returned)) {
+        $html .= $returned;
+      }
+    }
+    self::$pn_cookies_manager_deferred_sections = $previous;
+    return $found ? $html : null;
+  }
+
   /**
    * Plaform forms.
    *
@@ -91,12 +168,32 @@ class PN_COOKIES_MANAGER_Forms {
       $current_value = '';
     }
 
+    // A field read without a row index must never hand back a whole
+    // stored array: there is no single value to display, and passing
+    // the array on to esc_attr()/esc_html()/esc_textarea() raises
+    // "Array to string conversion" warnings whose printed text can
+    // later be re-saved as the field value (this is what corrupted
+    // the cookie registry options in 1.0.89 and earlier). Fields
+    // that legitimately hold several values declare 'multiple'.
+    if (!$pn_cookies_manager_meta_array && is_array($current_value) && empty($pn_cookies_manager_input['multiple'])) {
+      $current_value = '';
+    }
+
     return $current_value;
   }
 
   public static function pn_cookies_manager_input_builder($pn_cookies_manager_input, $pn_cookies_manager_type, $pn_cookies_manager_id = 0, $disabled = 0, $pn_cookies_manager_meta_array = 0, $pn_cookies_manager_array_index = 0) {
     // Get the current value using the new function
     $pn_cookies_manager_value = self::pn_cookies_manager_get_field_value($pn_cookies_manager_input['id'], $pn_cookies_manager_type, $pn_cookies_manager_id, $pn_cookies_manager_meta_array, $pn_cookies_manager_array_index, $pn_cookies_manager_input);
+
+    // Defense in depth: a scalar input must never receive an array or
+    // object value (see pn_cookies_manager_get_field_value()); feeding
+    // one to the esc_* calls below would raise "Array to string
+    // conversion" warnings. Only fields declaring 'multiple' may keep
+    // an array value (multiple selects).
+    if (!is_scalar($pn_cookies_manager_value) && !(is_array($pn_cookies_manager_value) && !empty($pn_cookies_manager_input['multiple']))) {
+      $pn_cookies_manager_value = '';
+    }
 
     $pn_cookies_manager_parent_block = (!empty($pn_cookies_manager_input['parent']) ? 'data-pn-cookies-manager-parent="' . $pn_cookies_manager_input['parent'] . '"' : '') . ' ' . (!empty($pn_cookies_manager_input['parent_option']) ? 'data-pn-cookies-manager-parent-option="' . $pn_cookies_manager_input['parent_option'] . '"' : '');
 
@@ -573,7 +670,17 @@ class PN_COOKIES_MANAGER_Forms {
                               <label><?php echo esc_html($html_multi_field['label']); ?></label>
                         <?php endif; ?>
 
-                        <?php self::pn_cookies_manager_input_builder($html_multi_field, $pn_cookies_manager_type); ?>
+                        <?php
+                        // Blank template row: there is no stored row to
+                        // show yet, so ask for a row index that cannot
+                        // exist (-1). Calling the builder without the
+                        // meta-array context made it return each
+                        // subfield's ENTIRE stored option (an array)
+                        // and feed it to esc_attr()/esc_textarea(),
+                        // raising "Array to string conversion"
+                        // warnings inside the field values.
+                        self::pn_cookies_manager_input_builder($html_multi_field, $pn_cookies_manager_type, $pn_cookies_manager_id, false, true, -1);
+                        ?>
                   <?php endforeach ?>
                 </div>
                 <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-10-percent pn-cookies-manager-text-align-center">
@@ -630,14 +737,14 @@ class PN_COOKIES_MANAGER_Forms {
               <div class="pn-cookies-manager-display-table pn-cookies-manager-width-100-percent">
                 <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center pn-cookies-manager-mb-20">
                   <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-primary pn-cookies-manager-start-recording" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                    <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">mic</i>
+                    
                     <?php esc_html_e('Start recording', 'pn-cookies-manager'); ?>
                   </button>
                 </div>
 
                 <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center pn-cookies-manager-mb-20">
                   <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-secondary pn-cookies-manager-stop-recording" style="display: none;" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                    <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">stop</i>
+                    
                     <?php esc_html_e('Stop recording', 'pn-cookies-manager'); ?>
                   </button>
                 </div>
@@ -646,14 +753,14 @@ class PN_COOKIES_MANAGER_Forms {
               <div class="pn-cookies-manager-display-table pn-cookies-manager-width-100-percent">
                 <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center pn-cookies-manager-mb-20">
                   <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-secondary pn-cookies-manager-play-audio" style="display: none;" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                    <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">play_arrow</i>
+                    
                     <?php esc_html_e('Play audio', 'pn-cookies-manager'); ?>
                   </button>
                 </div>
 
                 <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center pn-cookies-manager-mb-20">
                   <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-secondary pn-cookies-manager-stop-audio" style="display: none;" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                    <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">stop</i>
+                    
                     <?php esc_html_e('Stop audio', 'pn-cookies-manager'); ?>
                   </button>
                 </div>
@@ -671,14 +778,14 @@ class PN_COOKIES_MANAGER_Forms {
             <div class="pn-cookies-manager-audio-transcription-controls pn-cookies-manager-display-none-soft pn-cookies-manager-display-table pn-cookies-manager-width-100-percent pn-cookies-manager-mb-20">
               <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center">
                 <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-primary pn-cookies-manager-transcribe-audio" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                  <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">translate</i>
+                  
                   <?php esc_html_e('Transcribe Audio', 'pn-cookies-manager'); ?>
                 </button>
               </div>
 
               <div class="pn-cookies-manager-display-inline-table pn-cookies-manager-width-50-percent pn-cookies-manager-tablet-display-block pn-cookies-manager-tablet-width-100-percent pn-cookies-manager-text-align-center">
                 <button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-secondary pn-cookies-manager-clear-transcription" <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                  <i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">clear</i>
+                  
                   <?php esc_html_e('Clear', 'pn-cookies-manager'); ?>
                 </button>
               </div>
@@ -761,10 +868,17 @@ class PN_COOKIES_MANAGER_Forms {
           ?><div class="pn-cookies-manager-field"><p class="pn-cookies-manager-color-error"><?php esc_html_e('You do not have permission to manage user roles.', 'pn-cookies-manager'); ?></p></div><?php
           break;
         }
-        $users = get_users(['orderby' => 'display_name', 'order' => 'ASC']);
+        // Light query on purpose: this selector lists every user, so
+        // only the columns the template prints are requested. Loading
+        // full WP_User objects (with all their usermeta) for the whole
+        // user base exhausted the memory limit on large sites when
+        // opening Settings (same pattern as PN Learning Manager 1.0.76).
+        // Role membership comes from a separate ids-only query.
+        $users = get_users(['fields' => ['ID', 'display_name', 'user_email'], 'orderby' => 'display_name', 'order' => 'ASC']);
         $target_role = isset($pn_cookies_manager_input['role']) ? $pn_cookies_manager_input['role'] : 'pn_cookies_manager_role_manager';
         $role_label = isset($pn_cookies_manager_input['role_label']) ? $pn_cookies_manager_input['role_label'] : __('PN Cookies Manager', 'pn-cookies-manager');
-        $users_with_role = array_filter($users, function ($user) use ($target_role) { return in_array($target_role, (array) $user->roles); });
+        $role_user_ids = array_map('absint', (array) get_users(['fields' => 'ids', 'number' => -1, 'role' => $target_role]));
+        $users_with_role = array_filter($users, function ($user) use ($role_user_ids) { return in_array((int) $user->ID, $role_user_ids, true); });
         ?>
         <div class="pn-cookies-manager-user-role-selector-wrapper" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
           <?php if (!empty($users_with_role)): ?>
@@ -782,15 +896,15 @@ class PN_COOKIES_MANAGER_Forms {
           <div class="pn-cookies-manager-mb-20">
             <label for="pn_cookies_manager_user_select_<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-mb-10 pn-cookies-manager-display-block"><?php esc_html_e('Select Users', 'pn-cookies-manager'); ?></label>
             <select id="pn_cookies_manager_user_select_<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-select pn-cookies-manager-width-100-percent pn-cookies-manager-user-role-select" multiple size="10" data-role="<?php echo esc_attr($target_role); ?>" data-role-label="<?php echo esc_attr($role_label); ?>">
-              <?php foreach ($users as $user): $has_role = in_array($target_role, (array) $user->roles); ?>
+              <?php foreach ($users as $user): $has_role = in_array((int) $user->ID, $role_user_ids, true); ?>
                 <option value="<?php echo esc_attr($user->ID); ?>" <?php if ( $has_role ) { echo ' data-has-role="true"'; } ?>><?php echo esc_html($user->display_name . ' (' . $user->user_email . ')'); ?><?php if ($has_role): ?> ✓<?php endif; ?></option>
               <?php endforeach; ?>
             </select>
           </div>
           <div class="pn-cookies-manager-role-actions pn-cookies-manager-mb-20">
             <input type="hidden" class="pn-cookies-manager-role-nonce" value="<?php echo esc_attr(wp_create_nonce('pn-cookies-manager-role-assignment')); ?>">
-            <div class="pn-cookies-manager-display-inline-block pn-cookies-manager-mr-10"><button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-assign-role-btn" data-input-id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"><i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">person_add</i> <?php echo esc_html(sprintf(/* translators: %s: role name. */ __('Assign %s Role', 'pn-cookies-manager'), $role_label)); ?></button></div>
-            <div class="pn-cookies-manager-display-inline-block"><button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-remove-role-btn" data-input-id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"><i class="material-icons-outlined pn-cookies-manager-vertical-align-middle">person_remove</i> <?php echo esc_html(sprintf(/* translators: %s: role name. */ __('Remove %s Role', 'pn-cookies-manager'), $role_label)); ?></button></div>
+            <div class="pn-cookies-manager-display-inline-block pn-cookies-manager-mr-10"><button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-assign-role-btn" data-input-id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"> <?php echo esc_html(sprintf(/* translators: %s: role name. */ __('Assign %s Role', 'pn-cookies-manager'), $role_label)); ?></button></div>
+            <div class="pn-cookies-manager-display-inline-block"><button type="button" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-remove-role-btn" data-input-id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"> <?php echo esc_html(sprintf(/* translators: %s: role name. */ __('Remove %s Role', 'pn-cookies-manager'), $role_label)); ?></button></div>
           </div>
           <div class="pn-cookies-manager-role-message pn-cookies-manager-mt-20 pn-cookies-manager-display-none-soft"></div>
         </div>
@@ -801,15 +915,15 @@ class PN_COOKIES_MANAGER_Forms {
         <div class="pn-cookies-manager-cookie-scanner-wrapper" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
           <div class="pn-cookies-manager-scanner-controls pn-cookies-manager-mb-20">
             <button type="button" id="pn-cookies-manager-start-scan" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini">
-              <span class="material-icons-outlined pn-cookies-manager-vertical-align-middle">search</span>
+              
               <?php esc_html_e('Start Scan', 'pn-cookies-manager'); ?>
             </button>
             <button type="button" id="pn-cookies-manager-import-cookies" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini" disabled style="background-color: #28a745; color: white;">
-              <span class="material-icons-outlined pn-cookies-manager-vertical-align-middle">upload</span>
+              
               <?php esc_html_e('Import to Registry', 'pn-cookies-manager'); ?>
             </button>
             <button type="button" id="pn-cookies-manager-export-csv" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini" disabled>
-              <span class="material-icons-outlined pn-cookies-manager-vertical-align-middle">file_download</span>
+              
               <?php esc_html_e('Export CSV', 'pn-cookies-manager'); ?>
             </button>
             <span id="pn-cookies-manager-scan-progress" class="pn-cookies-manager-ml-10 pn-cookies-manager-display-none-soft">
@@ -904,17 +1018,43 @@ class PN_COOKIES_MANAGER_Forms {
         </div>
         <?php
         break;
-      case 'scheduled_scan_report':
-        ?>
-        <div class="pn-cookies-manager-scheduled-scan-wrapper" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-          <?php PN_COOKIES_MANAGER_Scheduled_Scan::render_admin_report(); ?>
-        </div>
-        <?php
-        break;
     }
   }
 
   public static function pn_cookies_manager_input_wrapper_builder($input_array, $type, $pn_cookies_manager_id = 0, $disabled = 0, $pn_cookies_manager_format = 'half'){
+    // Lazy settings sections: skip everything inside a deferred section.
+    $pn_cookies_manager_section_marker = (is_array($input_array) && isset($input_array['section'])) ? $input_array['section'] : '';
+    if (self::$pn_cookies_manager_deferred_sections) {
+      if ($pn_cookies_manager_section_marker === 'start') {
+        if (self::$pn_cookies_manager_deferred_depth > 0) {
+          self::$pn_cookies_manager_deferred_depth++;
+          return;
+        }
+        self::$pn_cookies_manager_deferred_depth = 1;
+        self::$pn_cookies_manager_deferred_top++;
+        self::$pn_cookies_manager_deferred_current = isset($input_array['id']) && $input_array['id'] !== '' ? $input_array['id'] : 'pn_cookies_manager_auto_section_' . self::$pn_cookies_manager_deferred_top;
+        self::$pn_cookies_manager_deferred_autoload = (self::$pn_cookies_manager_deferred_top === 1);
+      } elseif ($pn_cookies_manager_section_marker === 'end') {
+        if (self::$pn_cookies_manager_deferred_depth > 1) {
+          self::$pn_cookies_manager_deferred_depth--;
+          return;
+        }
+        if (self::$pn_cookies_manager_deferred_depth === 1) {
+          self::$pn_cookies_manager_deferred_depth = 0;
+          // The matching deferred 'start' already printed its closing
+          // markup decision: fall through and print the end markup, then
+          // clear the current-section flag below.
+        }
+      } elseif ($pn_cookies_manager_section_marker === 'label') {
+        if (self::$pn_cookies_manager_deferred_depth > 0) {
+          return;
+        }
+      } else {
+        if (self::$pn_cookies_manager_deferred_depth > 0) {
+          return;
+        }
+      }
+    }
     ?>
       <?php if (array_key_exists('section', $input_array) && !empty($input_array['section'])): ?>
         <?php if ($input_array['section'] == 'label'): ?>
@@ -927,6 +1067,7 @@ class PN_COOKIES_MANAGER_Forms {
           <div
             class="pn-cookies-manager-toggle-wrapper pn-cookies-manager-section-wrapper pn-cookies-manager-position-relative pn-cookies-manager-mb-10 <?php echo $section_color ? 'pn-cookies-manager-section-colored' : ''; ?> <?php echo array_key_exists('class', $input_array) ? esc_attr($input_array['class']) : ''; ?>"
             id="<?php echo array_key_exists('id', $input_array) ? esc_attr($input_array['id']) : ''; ?>"
+            <?php echo (self::$pn_cookies_manager_deferred_sections && self::$pn_cookies_manager_deferred_current !== '') ? ' data-pn_cookies_manager-section-lazy="' . esc_attr(self::$pn_cookies_manager_deferred_current) . '"' . (self::$pn_cookies_manager_deferred_autoload ? ' data-pn_cookies_manager-section-autoload="1"' : '') : ''; ?>
             <?php echo $section_color ? 'style="--pn-cookies-manager-section-color: ' . esc_attr($section_color) . '"' : ''; ?>>
             <a href="#" class="pn-cookies-manager-toggle pn-cookies-manager-width-100-percent pn-cookies-manager-text-decoration-none">
               <?php if ($section_color): ?>
@@ -947,6 +1088,9 @@ class PN_COOKIES_MANAGER_Forms {
             </a>
 
             <div class="pn-cookies-manager-content pn-cookies-manager-pl-10 pn-cookies-manager-toggle-content pn-cookies-manager-mb-20 pn-cookies-manager-display-none-soft">
+              <?php if (self::$pn_cookies_manager_deferred_sections && self::$pn_cookies_manager_deferred_current !== ''): ?>
+                <div class="pn_cookies_manager-section-lazy-placeholder" data-pn_cookies_manager-section-lazy-placeholder="<?php echo esc_attr(self::$pn_cookies_manager_deferred_current); ?>"><?php PN_COOKIES_MANAGER_Data::pn_cookies_manager_loader(true); ?></div>
+              <?php endif; ?>
               <?php if (array_key_exists('description', $input_array) && !empty($input_array['description'])): ?>
                 <div class="pn-cookies-manager-section-info-block pn-cookies-manager-mb-20">
                   <i class="material-icons-outlined pn-cookies-manager-section-info-icon">info</i>
@@ -1252,6 +1396,15 @@ class PN_COOKIES_MANAGER_Forms {
   }
 
   public static function pn_cookies_manager_sanitizer($value, $node = '', $type = '', $field_config = []) {
+    // Scalar fields (e.g. the html_multi subfields of the cookie
+    // registry) must never be sanitized from an array: the string
+    // sanitizers below would raise "Array to string conversion"
+    // warnings and could persist the literal text "Array". Only
+    // multiple selects legitimately sanitize an array, as a whole.
+    if (is_array($value) && !($node === 'select' && $type === 'select-multiple')) {
+      return '';
+    }
+
     // Use the new validation system
     $result = PN_COOKIES_MANAGER_Validation::pn_cookies_manager_validate_and_sanitize($value, $node, $type, $field_config);
     

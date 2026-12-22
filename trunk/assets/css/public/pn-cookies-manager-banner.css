@@ -658,3 +658,95 @@
   .pn-cookies-manager-banner { padding: 16px; }
   .pn-cookies-manager-banner-btn { padding: 12px 16px; font-size: 15px; }
 }
+
+/* RG/mobile fix: theme button styles must not inflate consent buttons.
+   Compact, equal-height buttons; two per row on phones when they fit. */
+.pn-cookies-manager-banner .pn-cookies-manager-banner-buttons,
+.pn-cookies-manager-settings-panel .pn-cookies-manager-settings-panel-footer{
+  display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;
+}
+.pn-cookies-manager-banner button.pn-cookies-manager-banner-btn,
+.pn-cookies-manager-settings-panel button.pn-cookies-manager-banner-btn{
+  box-sizing:border-box;width:auto;min-width:0;min-height:44px;height:auto;
+  padding:10px 16px;margin:0;font-size:14px;line-height:1.25;font-weight:600;
+  letter-spacing:normal;text-transform:none;flex:1 1 140px;
+}
+.pn-cookies-manager-reopen-btn{
+  border:2px solid var(--pn-cookies-manager-banner-reopen-color,#C5A059);
+  color:var(--pn-cookies-manager-banner-reopen-color,#C5A059);
+  background:#fffdf8;
+}
+@media (max-width:768px){
+  .pn-cookies-manager-banner .pn-cookies-manager-banner-buttons{flex-direction:row}
+  .pn-cookies-manager-banner button.pn-cookies-manager-banner-btn{flex:1 1 calc(50% - 4px);width:auto}
+  .pn-cookies-manager-settings-panel .pn-cookies-manager-settings-panel-footer{flex-direction:row}
+  .pn-cookies-manager-settings-panel button.pn-cookies-manager-banner-btn{flex:1 1 calc(50% - 4px);width:auto}
+}
+@media (max-width:360px){
+  .pn-cookies-manager-banner button.pn-cookies-manager-banner-btn,
+  .pn-cookies-manager-settings-panel button.pn-cookies-manager-banner-btn{padding:9px 10px;font-size:13px;flex-basis:calc(50% - 4px)}
+}
+
+/* Mobile consent buttons: never full-width giants. The banner has three
+   buttons and the settings footer two plus a reset link; a flex row let
+   the last button stretch across the whole panel, and theme button rules
+   loaded after this sheet could inflate padding/font. A two-column grid
+   with capped height keeps every button compact on phones. */
+.pn-cookies-manager-settings-panel button.pn-cookies-manager-settings-panel-close{
+  box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;
+  padding:0;margin:0;flex:0 0 44px;font-size:24px;line-height:1;
+  display:inline-flex;align-items:center;justify-content:center;
+}
+@media (max-width:768px){
+  .pn-cookies-manager-banner .pn-cookies-manager-banner-buttons,
+  .pn-cookies-manager-settings-panel .pn-cookies-manager-settings-panel-footer{
+    display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;align-items:stretch;
+  }
+  .pn-cookies-manager-banner button.pn-cookies-manager-banner-btn,
+  .pn-cookies-manager-settings-panel button.pn-cookies-manager-banner-btn{
+    width:100%;max-width:100%;min-width:0;min-height:44px;height:auto;max-height:56px;
+    padding:9px 8px;font-size:13px;line-height:1.2;flex:none;
+    display:inline-flex;align-items:center;justify-content:center;text-align:center;
+    white-space:normal;overflow-wrap:break-word;
+  }
+  /* Third banner button (settings) sits centred at half width, not stretched. */
+  .pn-cookies-manager-banner .pn-cookies-manager-banner-buttons button.pn-cookies-manager-banner-btn--settings{
+    grid-column:1 / -1;justify-self:center;width:min(100%,220px);
+  }
+  .pn-cookies-manager-settings-panel .pn-cookies-manager-settings-reset{
+    grid-column:1 / -1;justify-self:center;margin:2px 0 0;min-height:36px;
+    display:inline-flex;align-items:center;font-size:12px;
+  }
+}
+
+/* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
+.pn-cookies-manager-reopen-btn{z-index:999900!important}
+.pn-cookies-manager-banner-overlay{z-index:999910!important}
+.pn-cookies-manager-banner{z-index:999920!important}
+.pn-cookies-manager-settings-panel{z-index:999930!important}
+.pn-cookies-manager-popup-overlay{z-index:1000000!important}
+.pn-cookies-manager-popup{z-index:1000010!important}
+.pn-cookies-manager-popup-content{z-index:1000020!important}
+.pn-cookies-manager-tooltip-box,.hostpn-tooltip-box{z-index:1000100!important}
+.pn-cookies-manager-tutorial-overlay{z-index:1000200!important}
+.pn-cookies-manager-tutorial-spotlight{z-index:1000210!important}
+.pn-cookies-manager-tutorial-box{z-index:1000220!important}
+.pn-cookies-manager-main-message{z-index:1000300!important}
+
+/* pn-suite-button-flex-stretch-guard-20261220: action buttons can never be inflated by a flex column
+   (flex-basis becomes height) or by theme button rules. */
+.pn-cookies-manager-banner-btn { height: auto; max-height: 72px; box-sizing: border-box; }
+
+/* pn-suite-button-flex-stretch-guard-20261220: consent buttons capped at every width, not only <=768px. */
+.pn-cookies-manager-banner button.pn-cookies-manager-banner-btn,
+.pn-cookies-manager-settings-panel button.pn-cookies-manager-banner-btn { height: auto; max-height: 56px; }
+
+/* pn-suite-no-icons-in-text-buttons-20261220: buttons carry text only; decorative icons inside text
+   buttons are hidden. Icon-only buttons (aria-label/title) keep theirs. */
+button:not([aria-label]):not([title]) > .material-icons-outlined:not(:only-child),
+button:not([aria-label]):not([title]) > .material-symbols-outlined:not(:only-child),
+button:not([aria-label]):not([title]) > .material-icons:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons-outlined:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-symbols-outlined:not(:only-child),
+a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-child) { display: none !important; }

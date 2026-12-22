@@ -225,7 +225,7 @@ msgstr "xa engadido"
 
 #: includes/class-pn-cookies-manager-settings.php:1115
 msgid "Alternative background color"
-msgstr "Fondo alternativo"
+msgstr "Cor de fondo alternativa"
 
 #: includes/class-pn-cookies-manager-settings.php:1125
 msgid "Alternative border color"
@@ -306,7 +306,7 @@ msgstr "Polo menos 8 caracteres"
 #: includes/class-pn-cookies-manager-tutorial.php:242
 #: includes/class-pn-cookies-manager-tutorial.php:282
 msgid "Back"
-msgstr "atrás"
+msgstr "Atrás"
 
 #: includes/class-pn-cookies-manager-settings.php:686
 msgid "Banner background color"
@@ -363,7 +363,7 @@ msgstr "privacidade"
 #: includes/class-pn-cookies-manager-settings.php:901
 msgid "Block scripts and iframes from loading before user consent is given."
 msgstr ""
-"Bloquee a carga de scripts e iframes antes de que o usuario dea o seu "
+"Bloquea a carga de scripts e iframes antes de que o usuario dea o seu "
 "consentimento."
 
 #: assets/js/blocks/block.json:1
@@ -419,7 +419,7 @@ msgid ""
 "Check our documentation or use the tooltips throughout the interface for "
 "guidance."
 msgstr ""
-"Consulte a nosa documentación ou use as suxestións dispoñibles na interface "
+"Consulta a nosa documentación ou usa as suxestións dispoñibles na interface "
 "para obter axuda."
 
 #: includes/class-pn-cookies-manager-settings.php:362
@@ -428,7 +428,7 @@ msgstr "Páxina de pago"
 
 #: includes/class-pn-cookies-manager-tutorial.php:127
 msgid "Choose banner position and layout"
-msgstr "Escolla a posición e o deseño do banner."
+msgstr "Escolle a posición e o deseño do banner."
 
 #: includes/class-pn-cookies-manager-forms.php:671
 msgid "Clear"
@@ -510,7 +510,7 @@ msgid ""
 "Scripts matching these patterns will be blocked until the user grants "
 "consent for the corresponding category."
 msgstr ""
-"Configure o bloqueo preventivo de scripts e iframes antes do consentimento "
+"Configura o bloqueo preventivo de scripts e iframes antes do consentimento "
 "do usuario. Os scripts que coincidan con estes patróns bloquearanse ata que "
 "o usuario outorgue o consentimento para a categoría correspondente."
 
@@ -542,12 +542,12 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:1067
 msgid "Configure the design of the plugin."
-msgstr "Configure o deseño do complemento."
+msgstr "Configura o deseño do complemento."
 
 #: includes/class-pn-cookies-manager-settings.php:485
 msgid "Configure the position and layout of the cookie consent banner."
 msgstr ""
-"Configure a posición e a disposición do banner de consentimento das cookies."
+"Configura a posición e a disposición do banner de consentimento das cookies."
 
 #: includes/class-pn-cookies-manager-settings.php:444
 msgid ""
@@ -914,7 +914,7 @@ msgstr "Activa o bloqueo de scripts"
 #: includes/class-pn-cookies-manager-settings.php:1351
 msgid "Enhance your workflow with these companion plugins."
 msgstr ""
-"Optimice o seu fluxo de traballo con estes complementos complementarios."
+"Optimiza o teu fluxo de traballo con estes complementos complementarios."
 
 #: includes/class-pn-cookies-manager-tutorial.php:190
 msgid ""
@@ -1030,7 +1030,7 @@ msgstr "Non se puideron exportar os resultados da exploración."
 
 #: includes/class-pn-cookies-manager-tutorial.php:227
 msgid "Fine-tune settings as needed"
-msgstr "Axuste a configuración segundo sexa necesario."
+msgstr "Axusta a configuración segundo sexa necesario."
 
 #: includes/class-pn-cookies-manager-tutorial.php:245
 msgid "Finish Tutorial"
@@ -1270,7 +1270,7 @@ msgid ""
 "deactivation. Please, be careful. This process cannot be undone."
 msgstr ""
 "Se activas esta opción, o complemento eliminará todas as opcións tras a "
-"desactivación. Teña coidado. Este proceso é irreversible."
+"desactivación. Ten coidado. Este proceso é irreversible."
 
 #: includes/class-pn-cookies-manager-settings.php:1327
 msgid "Import settings"
@@ -1375,7 +1375,7 @@ msgstr ""
 
 #: includes/class-pn-cookies-manager-settings.php:632
 msgid "Link to your privacy policy page."
-msgstr "Ligazón á páxina da súa política de privacidade."
+msgstr "Ligazón á páxina da túa política de privacidade."
 
 #: includes/class-pn-cookies-manager-settings.php:162
 msgid ""
@@ -1645,7 +1645,7 @@ msgstr "Pais na nube"
 
 #: includes/class-pn-cookies-manager-settings.php:366
 msgid "Page"
-msgstr "Páx"
+msgstr "Páxina"
 
 #: includes/class-pn-cookies-manager-settings.php:785
 msgid "Pages to scan"
@@ -1704,15 +1704,15 @@ msgstr "Introduce un URL válido."
 
 #: includes/class-pn-cookies-manager-validation.php:148
 msgid "Please select a valid option."
-msgstr "Seleccione unha opción válida."
+msgstr "Selecciona unha opción válida."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:103
 msgid "Please select at least one page to scan."
-msgstr "Seleccione polo menos unha páxina para escanear."
+msgstr "Selecciona polo menos unha páxina para escanear."
 
 #: includes/class-pn-cookies-manager-validation.php:165
 msgid "Please select valid options."
-msgstr "Seleccione opcións válidas."
+msgstr "Selecciona opcións válidas."
 
 #: includes/class-pn-cookies-manager-settings.php:1224
 #: includes/class-pn-cookies-manager-settings.php:1225
@@ -1751,7 +1751,7 @@ msgstr "Vista previa do banner"
 
 #: includes/class-pn-cookies-manager-tutorial.php:226
 msgid "Preview your cookie banner on the frontend"
-msgstr "Vista previa do seu banner de cookies na interface de usuario."
+msgstr "Vista previa do teu banner de cookies na interface de usuario."
 
 #: includes/class-pn-cookies-manager-settings.php:954
 msgid "Privacy & Compliance"
@@ -2025,7 +2025,7 @@ msgstr "Fallou a comprobación de seguridade: non é válido."
 #: includes/class-pn-cookies-manager-ajax.php:25
 #: includes/class-pn-cookies-manager-ajax-nopriv.php:24
 msgid "Security check failed: Nonce is required."
-msgstr "Fallou a comprobación de seguranza: non se precisa ningunha."
+msgstr "Fallou a comprobación de seguranza: non se precisas ningunha."
 
 #: includes/admin/class-pn-cookies-manager-admin.php:123
 msgid "Select All"
@@ -2037,7 +2037,7 @@ msgstr "Selecciona todo"
 
 #: includes/class-pn-cookies-manager-common.php:196
 msgid "Select audio"
-msgstr "Seleccione audio"
+msgstr "Selecciona un audio"
 
 #: includes/class-pn-cookies-manager-common.php:197
 msgid "Select audios"
@@ -2045,7 +2045,7 @@ msgstr "Selecciona audios"
 
 #: includes/class-pn-cookies-manager-common.php:200
 msgid "Select file"
-msgstr "Seleccione o ficheiro"
+msgstr "Selecciona un ficheiro"
 
 #: includes/class-pn-cookies-manager-common.php:201
 msgid "Select files"
@@ -2064,7 +2064,7 @@ msgid ""
 "Select one or more pages to scan for cookies. Hold Ctrl (Windows) or Cmd "
 "(Mac) to select multiple pages."
 msgstr ""
-"Seleccione unha ou máis páxinas para buscar cookies. Mantén premido Ctrl "
+"Selecciona unha ou máis páxinas para buscar cookies. Mantén premido Ctrl "
 "(Windows) ou Cmd (Mac) para seleccionar varias páxinas."
 
 #: includes/class-pn-cookies-manager-common.php:203
@@ -2077,23 +2077,23 @@ msgstr ""
 #: includes/class-pn-cookies-manager-settings.php:978
 #: includes/class-pn-cookies-manager-settings.php:1003
 msgid "Select option"
-msgstr "Seleccione opción"
+msgstr "Selecciona unha opción"
 
 #: includes/class-pn-cookies-manager-common.php:204
 msgid "Select options"
-msgstr "Seleccione opcións"
+msgstr "Selecciona opcións"
 
 #: includes/class-pn-cookies-manager-settings.php:466
 msgid "Select the horizontal position of the cookie icon."
-msgstr "Seleccione a posición horizontal da icona da cookie."
+msgstr "Selecciona a posición horizontal da icona da cookie."
 
 #: includes/class-pn-cookies-manager-settings.php:508
 msgid "Select the layout style for the banner."
-msgstr "Seleccione o estilo de deseño para o banner."
+msgstr "Selecciona o estilo de deseño para o banner."
 
 #: includes/class-pn-cookies-manager-settings.php:452
 msgid "Select the vertical position of the cookie icon."
-msgstr "Seleccione a posición vertical da icona da cookie."
+msgstr "Selecciona a posición vertical da icona da cookie."
 
 #: includes/class-pn-cookies-manager-forms.php:772
 msgid "Select Users"
@@ -2109,7 +2109,7 @@ msgstr "Selecciona vídeos"
 
 #: includes/class-pn-cookies-manager-settings.php:493
 msgid "Select where the cookie banner will be displayed on the page."
-msgstr "Seleccione onde se mostrará o banner das cookies na páxina."
+msgstr "Selecciona onde se mostrará o banner das cookies na páxina."
 
 #: includes/class-pn-cookies-manager-common.php:222
 msgid "Server error: Internal server problem"
@@ -2333,7 +2333,7 @@ msgstr "Erro descoñecido"
 msgid ""
 "Use the live preview to see how your banner will look before publishing."
 msgstr ""
-"Use a vista previa en directo para ver como será o seu banner antes de "
+"Usa a vista previa en directo para ver como será o teu banner antes de "
 "publicalo."
 
 #: includes/class-pn-cookies-manager-scanner.php:314
@@ -2534,3 +2534,1210 @@ msgstr "Responsable de formación"
 
 msgid "Cookies Manager Settings"
 msgstr "Configuración do xestor de cookies"
+
+msgid ""
+"One line, entries separated by semicolons: id:name:purposes. The ID is the "
+"IAB Global Vendor List ID (1-4095), the name is optional, and purposes are "
+"TCF purpose IDs 1-10. Example: 755:Google Advertising Products:1,2,3,4,7. A "
+"vendor receives consent only when every purpose it declares is granted by "
+"the banner categories. This is a local list you maintain: nothing is fetched"
+" from IAB, vendor purposes are not verified against the Global Vendor List, "
+"and at most 200 vendors are kept. Invalid entries are dropped when saving."
+msgstr ""
+"Unha liña, entradas separadas por punto e coma: id:name:purposes. O ID é o "
+"ID da lista global de provedores de IAB (1-4095), o nome é opcional e os "
+"propósitos son os ID do propósito TCF 1-10. Exemplo: 755:Produtos "
+"publicitarios de Google:1,2,3,4,7. Un provedor recibe o consentimento só "
+"cando cada propósito que declara é concedido polas categorías de banner. "
+"Esta é unha lista local que mantés: non se obtén nada de IAB, os propósitos "
+"dos provedores non se verifican contra a Lista global de provedores e "
+"gárdanse como máximo 200 provedores. As entradas non válidas quítanse ao "
+"gardar."
+
+msgid ""
+"A scan was run very recently. Please wait a few minutes before running "
+"another one."
+msgstr ""
+"Realizouse unha exploración recentemente. Agarda uns minutos antes de "
+"executar outro."
+
+msgid "Support"
+msgstr "Apoio"
+
+msgid ""
+"Weekly scan is off. Turn it on above to get a change report and email alerts"
+" when new cookies or pre-consent scripts appear."
+msgstr ""
+"A exploración semanal está desactivada. Actívao arriba para recibir un "
+"informe de cambios e alertas por correo electrónico cando aparezan novas "
+"cookies ou scripts de consentimento previo."
+
+msgid ""
+"How many pages each weekly scan samples, home page included (blog page, "
+"latest posts and recently modified pages fill the sample). Default: 6, "
+"maximum: 20."
+msgstr ""
+"Cantas páxinas cada semana escanean mostras, páxina de inicio incluída "
+"(páxina de blog, publicacións máis recentes e páxinas modificadas "
+"recentemente enchen a mostra). Por defecto: 6, máximo: 20."
+
+msgid "PN Cookies Manager – Analytics"
+msgstr "Xestor de cookies PN - Analítica"
+
+msgid ""
+"A cookie scan is already running. Please wait a few minutes and try again."
+msgstr ""
+"Xa se está a realizar unha exploración de cookies. Agarda uns minutos e "
+"ténteo de novo."
+
+msgid ""
+"These cookies collect information about how users use the website, such as "
+"which pages they visit most often, to help us optimize website performance."
+msgstr ""
+"Estas cookies recollen información sobre como usan os usuarios o sitio web, "
+"como as páxinas que visitan con máis frecuencia, para axudarnos a optimizar "
+"o rendemento do sitio web."
+
+msgid ""
+"No cookies registered yet. Run Quick Setup below to add the presets, or add "
+"cookies manually in the Cookie Registry section."
+msgstr ""
+"Aínda non hai cookies rexistradas. Executa a configuración rápida a "
+"continuación para engadir os predefinidos ou engade cookies manualmente na "
+"sección Rexistro de cookies."
+
+msgid "Advertising cookies"
+msgstr "Cookies publicitarias"
+
+msgid "Disabled"
+msgstr "Desactivado"
+
+msgid "You do not have permission to do this."
+msgstr "Non tes permiso para facelo."
+
+msgid "Enabled"
+msgstr "Activado"
+
+msgid ""
+"Optional, off by default: CCPA/CPRA \"Do Not Sell or Share\" opt-out for "
+"California/US visitors, experimental (non-certified) IAB TCF v2.2 basics for"
+" programmatic advertising, and sharing one consent across your subdomains. "
+"Nothing here changes the banner, Google Consent Mode v2 or the consent log "
+"until you turn it on."
+msgstr ""
+"Opcional, desactivado de forma predeterminada: desactivación de CCPA/CPRA "
+"\"Non vender nin compartir\" para os visitantes de California/EE. Nada aquí "
+"cambia o banner, o Modo de consentimento de Google v2 ou o rexistro de "
+"consentimento ata que o actives."
+
+msgid ""
+"Enable the AI layer: abilities, REST discovery and llms.txt. Public read is "
+"on by default; turning this off removes this plugin's abilities, routes and "
+"llms.txt section (other PN plugins keep theirs)."
+msgstr ""
+"Activa a capa de IA: habilidades, descubrimento REST e llms.txt. A lectura "
+"pública está activada por defecto; ao desactivar isto, elimínase as "
+"habilidades, as rutas e a sección llms.txt deste complemento (outros "
+"complementos de PN conservan as súas)."
+
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+msgid "AI integrations"
+msgstr "Integracións de IA"
+
+msgid "New cookies/scripts present before consent:"
+msgstr "Novas cookies/scripts presentes antes do consentimento:"
+
+msgid "PN Suite"
+msgstr "Suite PN"
+
+msgid "Do Not Sell page URL"
+msgstr "Non venda o URL da páxina"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid ""
+"Abilities provided by the PN suite of WordPress plugins (Padres en la Nube):"
+" CRM, email marketing, users, tasks/bookings, cookie consent and learning."
+msgstr ""
+"Capacidades proporcionadas pola suite PN de complementos de WordPress "
+"(Padres en la Nube): CRM, email marketing, usuarios, tarefas/reservas, "
+"consentimento de cookies e aprendizaxe."
+
+msgid "Scheduled scan report"
+msgstr "Informe de escaneo programado"
+
+msgid "Not in the cookie registry: %s"
+msgstr "Non está no rexistro de cookies:%s"
+
+msgid ""
+"These cookies enable the website to remember choices you make (such as your "
+"language or the region you are in) and provide enhanced, more personal "
+"features."
+msgstr ""
+"Estas cookies permiten que o sitio web recorde as opcións que fas (como o "
+"teu idioma ou a rexión na que te atopas) e proporcionan funcións melloradas "
+"e máis persoais."
+
+msgid "New cookies detected:"
+msgstr "Novas cookies detectadas:"
+
+msgid "Total cookies:"
+msgstr "Total de cookies:"
+
+msgid "The latest %d reports are kept; older ones are deleted automatically."
+msgstr ""
+"Consérvanse os últimos informes%d; os máis antigos elimínanse "
+"automaticamente."
+
+msgid "Trusted proxy for geolocation"
+msgstr "Proxy de confianza para xeolocalización"
+
+msgid "Opt back in"
+msgstr "Volve participar"
+
+msgid "You %s on this site."
+msgstr "Ti%sneste sitio."
+
+msgid ""
+"Apply recommended defaults? This will populate cookie presets and enable "
+"privacy features."
+msgstr ""
+"Queres aplicar os valores predeterminados recomendados? Isto encherá a "
+"configuración predeterminada de cookies e activará as funcións de "
+"privacidade."
+
+msgid "Scan completed. Found %1$d unique cookies on %2$d pages."
+msgstr ""
+"Escaneo completado. Atopáronse cookies únicas de%1$dnas páxinas de%2$d."
+
+msgid ""
+"Your browser is also sending a Global Privacy Control (GPC) signal, which we"
+" honor as an opt-out."
+msgstr ""
+"O teu navegador tamén está a enviar un sinal de control global de "
+"privacidade (GPC), que respectamos como desactivación."
+
+msgid "scheduled"
+msgstr "programado"
+
+msgid "Consent analytics: enabled."
+msgstr "Analítica de consentimento: activada."
+
+msgid ""
+"No consent data recorded yet. Once visitors accept, reject or customise "
+"cookies on the banner, their choices will appear here."
+msgstr ""
+"Aínda non se rexistraron datos de consentimento. Unha vez que os visitantes "
+"aceptan, rexeitan ou personalizan as cookies no banner, as súas opcións "
+"aparecerán aquí."
+
+msgid "Once weekly (PN Cookies Manager scan)"
+msgstr "Unha vez á semana (escaneo de PN Cookies Manager)"
+
+msgid ""
+"Conditional CRM automations and generic OIDC single sign-on across the suite"
+msgstr ""
+"Automatizacións CRM condicionais e inicio de sesión único OIDC xenérico en "
+"toda a suite"
+
+msgid ""
+"Cookies are small text files that websites store on your device (computer, "
+"tablet or mobile) when you visit them. They are widely used to make websites"
+" work more efficiently, as well as to provide information to the site "
+"owners."
+msgstr ""
+"As cookies son pequenos ficheiros de texto que os sitios web almacenan no "
+"teu dispositivo (ordenador, tableta ou móbil) cando os visita. Son "
+"amplamente utilizados para facer que os sitios web funcionen de forma máis "
+"eficiente, así como para proporcionar información aos propietarios do sitio."
+
+msgid ""
+"Note: some sampled pages could not be fetched in this run; the report lists "
+"the errors."
+msgstr ""
+"Nota: algunhas páxinas mostradas non se puideron obter nesta execución; o "
+"informe enumera os erros."
+
+msgid "Scanning is restricted to the standard http/https ports."
+msgstr "A dixitalización está restrinxida aos portos estándar http/https."
+
+msgid "Performance cookies"
+msgstr "Cookies de rendemento"
+
+msgid ""
+"Once a week, scan the home page and a sample of key pages (anonymously, "
+"before consent) and compare with the previous scan. New cookies, cookies set"
+" before consent that are not registered as Necessary, and third-party "
+"scripts loading before consent are highlighted in the report below. On by "
+"default; the first run only creates a baseline."
+msgstr ""
+"Unha vez á semana, escanea a páxina de inicio e unha mostra de páxinas clave"
+" (de forma anónima, antes do consentimento) e compara coa exploración "
+"anterior. No informe a continuación destacan as novas cookies, as cookies "
+"establecidas antes do consentimento que non están rexistradas como "
+"necesarias e os scripts de terceiros que se cargan antes do consentimento. "
+"Activado por defecto; a primeira carreira só crea unha liña de base."
+
+msgid "Consent recorded"
+msgstr "Consentimento rexistrado"
+
+msgid "Not set"
+msgstr "Non está configurado"
+
+msgid ""
+"No scans yet. Select the pages to check above and click Start Scan to find "
+"the cookies your site sets."
+msgstr ""
+"Aínda non hai escaneos. Selecciona as páxinas para comprobar arriba e preme "
+"en Iniciar a exploración para atopar as cookies que establece o teu sitio."
+
+msgid "Scan complete. Found %1$d cookies on %2$d pages."
+msgstr "Escaneo completo. Atopáronse cookies%1$dnas páxinas%2$d."
+
+msgid "Cookie scan alert"
+msgstr "Alerta de exploración de cookies"
+
+msgid "%1$s role assigned to %2$d user(s) successfully."
+msgstr "A función%1$sasignouse correctamente aos usuarios de%2$d."
+
+msgid "GCM v2:"
+msgstr "GCM v2:"
+
+msgid ""
+"Google Consent Mode v2: advanced, strict regional defaults, GPC enabled."
+msgstr ""
+"Modo de consentimento de Google v2: avanzado, predeterminados rexionais "
+"estritos, GPC activado."
+
+msgid "%d new cookie detected"
+msgid_plural "%d new cookies detected"
+msgstr[0] "%d cookie nova detectada"
+msgstr[1] "%d cookies novas detectadas"
+
+msgid "No longer detected: %s"
+msgstr "Xa non se detecta:%s"
+
+msgid "Owner:"
+msgstr "Propietario:"
+
+msgid ""
+"Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save "
+"scan history."
+msgstr ""
+"Escaneo completado. Atopáronse cookies%1$dnas páxinas%2$d. Aviso: non se "
+"puido gardar o historial de exploración."
+
+msgid "GDPR/CCPA cookie consent banner, cookie scanner and consent logs."
+msgstr ""
+"Banner de consentimento de cookies GDPR/CCPA, escáner de cookies e rexistros"
+" de consentimento."
+
+msgid ""
+"Auto-configure could not save the recommended settings. Please check that "
+"options can be written and try again."
+msgstr ""
+"A configuración automática non puido gardar a configuración recomendada. "
+"Comproba que se poden escribir opcións e téntao de novo."
+
+msgid "Manual"
+msgstr "Manual"
+
+msgid "TCF vendor list (minimal, local)"
+msgstr "Lista de provedores de TCF (mínima, local)"
+
+msgid "Scan completed. Found %1$d cookies on %2$d pages."
+msgstr "Escaneo completado. Atopáronse cookies%1$dnas páxinas%2$d."
+
+msgid "opted out of the sale/sharing of personal data"
+msgstr "optou por non vender/compartir datos persoais"
+
+msgid "Active categories:"
+msgstr "Categorías activas:"
+
+msgid ""
+"The scan could not fetch any page. Reloading to show the errors in the "
+"report (for example, sites resolving to a private IP cannot be scanned)."
+msgstr ""
+"A exploración non puido recuperar ningunha páxina. Volve cargar para mostrar"
+" os erros no informe (por exemplo, os sitios que resolven unha IP privada "
+"non se poden escanear)."
+
+msgid "[%s] Cookie scan: new cookies or pre-consent scripts detected"
+msgstr ""
+"[%s] Exploración de cookies: detectáronse novas cookies ou scripts previos "
+"ao consentimento"
+
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro está activo neste sitio, polo que non hai nada que actualizar "
+"aquí."
+
+msgid "Gutenberg Blocks"
+msgstr "Bloques Gutenberg"
+
+msgid ""
+"Copy this raw HTML and paste it inside an HTML block in your page editor."
+msgstr ""
+"Copia este HTML en bruto e pégao nun bloque HTML no teu editor de páxinas."
+
+msgid ""
+"Auto-generate cookie policy page content based on your registered cookies. "
+"Copy the output and paste it into your WordPress page editor."
+msgstr ""
+"Xera automaticamente contido da páxina da política de cookies en función das"
+" cookies rexistradas. Copia a saída e pégaa no teu editor de páxinas de "
+"WordPress."
+
+msgid "Detected cookies not in the registry:"
+msgstr "Cookies detectadas que non están no rexistro:"
+
+msgid "Step %1$d of %2$d"
+msgstr "Paso %1$d desde %2$d"
+
+msgid "Cross-subdomain consent cookie domain"
+msgstr "Dominio de cookies de consentimento entre subdominios"
+
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Marcador de posición de prezos: os plans e os prezos publicaranse en "
+"padresenlanube.com."
+
+msgid ""
+"The weekly cookie scan on %s found changes that may need your attention."
+msgstr ""
+"A exploración semanal de cookies en%satopou cambios que poden necesitar a "
+"túa atención."
+
+msgid "Pages sampled:"
+msgstr "Páxinas mostradas:"
+
+msgid ""
+"EXPERIMENTAL: this plugin is not a registered IAB CMP and this feature is "
+"not IAB-certified, so do not present its output as certified TCF consent and"
+" do not rely on it where a registered CMP is contractually required. When "
+"on, it provides a basic window.__tcfapi stub (ping, getTCData, "
+"addEventListener, removeEventListener, getVendorList), generates a "
+"simplified TC core string from the banner categories and the vendor list "
+"below, stores it in the euconsent-v2 cookie, and pushes it to the dataLayer "
+"alongside the existing Google Consent Mode signals. Purpose mapping: 1 = any"
+" non-necessary category, 2/3/4/7 = Advertising, 5/9 = Analytics, 6 = "
+"Functional, 8 = Analytics or Performance, 10 = Performance or Analytics; "
+"legitimate-interest purposes are always off. Off by default."
+msgstr ""
+"EXPERIMENTAL: este complemento non é un CMP IAB rexistrado e esta función "
+"non está certificado por IAB, polo que non presente a súa saída como "
+"consentimento certificado de TCF e non confíes nel cando se requira "
+"contractualmente un CMP rexistrado. Cando está activado, ofrece unha xanela "
+"básica.__tcfapi stub (ping, getTCData, addEventListener, "
+"removeEventListener, getVendorList), xera unha cadea básica de TC "
+"simplificada a partir das categorías de banners e da lista de provedores a "
+"continuación, gárdaa na cookie euconsent-v2 e empúxaa ao DataLayer xunto cos"
+" sinais de consentimento existentes de Google. Mapeo de fins: 1 = calquera "
+"categoría non necesaria, 2/3/4/7 = Publicidade, 5/9 = Analítica, 6 = "
+"Funcional, 8 = Análise ou Rendemento, 10 = Rendemento ou Analítica; os "
+"propósitos de interese lexítimo están sempre desactivados. Desactivado por "
+"defecto."
+
+msgid "Recent scheduled scans"
+msgstr "Exploracións programadas recentes"
+
+msgid "Copied!"
+msgstr "Copiado!"
+
+msgid "You have opted out."
+msgstr "Desactivaches."
+
+msgid "1. What are cookies?"
+msgstr "1. Que son as cookies?"
+
+msgid "Go to Settings"
+msgstr "Vai a Configuración"
+
+msgid "The scan could not be completed. Please try again."
+msgstr "Non se puido completar a exploración. Téntao de novo."
+
+msgid "%s is set before consent and is not in the cookie registry"
+msgstr ""
+"%sestablécese antes do consentimento e non está no rexistro de cookies"
+
+msgid "Scanning... this can take up to a minute."
+msgstr "Escaneando... isto pode levar ata un minuto."
+
+msgid ""
+"White-label cookie banner with your agency logo and colours (stored free "
+"settings untouched)"
+msgstr ""
+"Banner de galletas de marca branca co logotipo e as cores da túa axencia (a "
+"configuración gratuíta gardada sen tocar)"
+
+msgid "GPC:"
+msgstr "GPC:"
+
+msgid "New cookie detected: %s"
+msgstr "Nova cookie detectada:%s"
+
+msgid "Documentation"
+msgstr "Documentación"
+
+msgid ""
+"PN Cookies Manager: this site looks like it is behind %1$s, but no trusted "
+"proxy is configured, so geolocation headers are ignored and regional consent"
+" defaults use the geolocation fallback. If the site really is behind %1$s, "
+"enable it under Privacy &amp; Compliance &gt; Trusted proxy for geolocation "
+"in the <a href=\"%2$s\">plugin settings</a>."
+msgstr ""
+"Xestor de cookies PN: este sitio parece estar detrás de%1$s, pero non se "
+"configura ningún proxy de confianza, polo que se ignoran as cabeceiras de "
+"xeolocalización e os valores predeterminados de consentimento rexional usan "
+"a alternativa de xeolocalización. Se o sitio realmente está detrás de%1$s, "
+"actívao en Privacidade e conformidade > Proxy de confianza para "
+"xeolocalización na configuración do complemento<a href=\"%2$s\"></a>."
+
+msgid "Pages per scheduled scan"
+msgstr "Páxinas por exploración programada"
+
+msgid "Site admin email"
+msgstr "Correo electrónico do administrador do sitio"
+
+msgid ""
+"Send an email only when a weekly scan finds relevant changes (new cookies or"
+" new pre-consent cookies/scripts). No email is sent when nothing changes, "
+"and never for the first baseline scan."
+msgstr ""
+"Envía un correo electrónico só cando unha exploración semanal atope cambios "
+"relevantes (cookies novas ou novas cookies/scripts previos ao "
+"consentimento). Non se envía ningún correo electrónico cando nada cambia, e "
+"nunca para a primeira análise de referencia."
+
+msgid ""
+"One click applies the recommended GDPR defaults and saves them: cookie "
+"presets in the registry, script blocking before consent, Google Consent Mode"
+" v2 (advanced), strict regional defaults, GPC and consent analytics. You can"
+" review and change every setting afterwards."
+msgstr ""
+"Un clic aplica os valores predeterminados recomendados do GDPR e gárdaos: "
+"configuración predeterminada de cookies no rexistro, bloqueo de scripts "
+"antes do consentimento, Modo de consentimento de Google v2 (avanzado), "
+"valores predeterminados rexionais estritos, GPC e análise de consentimento. "
+"Podes revisar e cambiar cada configuración despois."
+
+msgid "+%1$d new, -%2$d removed, %3$d pre-consent"
+msgstr "+%1$dnovo, -%2$deliminado,%3$dconsentimento previo"
+
+msgid ""
+"Optional. Create a page containing the [pn-cookies-manager-ccpa-opt-out] "
+"shortcode and paste its URL here: the Do Not Sell link will point to that "
+"page. Leave empty and clicking the link opts the visitor out directly, with "
+"no page in between. Only http(s) URLs or paths starting with / are accepted."
+msgstr ""
+"Opcional. Crea unha páxina que conteña o código curto[pn-cookies-manager-"
+"ccpa-opt-out]e pega o seu URL aquí: a ligazón Non vender apuntará a esa "
+"páxina. Déixao baleiro e ao facer clic na ligazón desactivarase o visitante "
+"directamente, sen páxina intermedia. Só se aceptan URL ou rutas http(s) que "
+"comezan por /."
+
+msgid "Regional defaults:"
+msgstr "Valores rexionais predeterminados:"
+
+msgid "IAB TCF v2.2 (experimental, not certified)"
+msgstr "IAB TCF v2.2 (experimental, non certificado)"
+
+msgid "Review banner settings"
+msgstr "Revisa a configuración do banner"
+
+msgid "Configured"
+msgstr "Configurado"
+
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Consulta PN Suite Pro en padresenlanube.com"
+
+msgid "7. Updates"
+msgstr "7. Actualizacións"
+
+msgid ""
+"<strong>PN Cookies Manager:</strong> the weekly cookie scan found %1$d new "
+"cookie(s) or pre-consent script(s). <a href=\"%2$s\">Review the change "
+"report</a> · <a href=\"%3$s\">Dismiss</a>"
+msgstr ""
+"<strong>PN Xestor de cookies:</strong>a exploración semanal de cookies "
+"atopou%1$dnovas cookies ou scripts de consentimento previo.<a "
+"href=\"%2$s\">Revisa o informe de cambios</a>·<a href=\"%3$s\">Ignorar</a>"
+
+msgid ""
+"These cookies are essential for the website to function properly. They "
+"cannot be disabled as they are required for basic site operations such as "
+"security, session management and accessibility."
+msgstr ""
+"Estas cookies son esenciais para que o sitio web funcione correctamente. Non"
+" se poden desactivar xa que son necesarios para operacións básicas do sitio,"
+" como seguridade, xestión de sesións e accesibilidade."
+
+msgid "Review the full change report and register or block anything new:"
+msgstr ""
+"Revisa o informe de cambios completo e rexistra ou bloquea calquera cousa "
+"nova:"
+
+msgid "Status:"
+msgstr "Estado:"
+
+msgid "Raw HTML"
+msgstr "HTML en bruto"
+
+msgid "%1$s is set before consent but is registered as %2$s"
+msgstr "%1$sestablécese antes do consentimento, pero está rexistrado como%2$s"
+
+msgid "Online courses, lessons, quizzes and verifiable certificates (LMS)."
+msgstr ""
+"Cursos en liña, clases, cuestionarios e certificados verificables (LMS)."
+
+msgid ""
+"Where change alerts are sent. Pre-filled with the site admin email address; "
+"change it to send alerts to a different address."
+msgstr ""
+"Onde se envían as alertas de cambio. Completado previamente co enderezo de "
+"correo electrónico do administrador do sitio; cámbiao para enviar alertas a "
+"un enderezo diferente."
+
+msgid "Save"
+msgstr "Gardar"
+
+msgid "Weekly scan is on. Next run: %s."
+msgstr "A exploración semanal está activada. Próxima execución:%s."
+
+msgid "Save your settings changes first, then run the scan."
+msgstr ""
+"Garda primeiro os cambios na configuración e, a continuación, executa a "
+"exploración."
+
+msgid "manual"
+msgstr "manual"
+
+msgid ""
+"Enable the \"Do Not Sell or Share My Personal Information\" opt-out. Place "
+"the link with the [pn-cookies-manager-do-not-sell] shortcode (footer or "
+"menu) and the opt-out control with [pn-cookies-manager-ccpa-opt-out] on your"
+" Do Not Sell page, or use the automatic footer link below. Opting out stores"
+" a persistent pncm_ccpa_optout cookie, forces the Advertising category off "
+"(including in Google Consent Mode) until the visitor opts back in on that "
+"page, and is recorded in the consent log. The GPC browser signal is honored "
+"as an opt-out too when GPC is enabled above. Off by default."
+msgstr ""
+"Activa a desactivación de \"Non vender nin compartir a miña información "
+"persoal\". Coloca a ligazón co código abreviado[pn-cookies-manager-do-not-"
+"sell](pé de páxina ou menú) e o control de desactivación con[pn-cookies-"
+"manager-ccpa-opt-out]na túa páxina Non vender, ou utiliza a ligazón "
+"automática ao pé de páxina que aparece a continuación. A desactivación "
+"almacena unha cookie pncm_ccpa_optout persistente, forza a desactivación da "
+"categoría Publicidade (incluído no modo de consentimento de Google) ata que "
+"o visitante volva entrar nesa páxina e se rexistra no rexistro de "
+"consentimento. O sinal do navegador GPC tamén se acepta como opción de "
+"exclusión cando GPC está activado anteriormente. Desactivado por defecto."
+
+msgid "Consent Analytics:"
+msgstr "Analítica de consentimento:"
+
+msgid "Necessary cookies"
+msgstr "Cookies necesarias"
+
+msgid "5. Legal basis"
+msgstr "5. Base xurídica"
+
+msgid "%1$s role removed from %2$d user(s) successfully."
+msgstr "Eliminouse a función%1$sdos usuarios de%2$dcorrectamente."
+
+msgid ""
+"No cookies are registered yet. Go to Settings and add your cookies to the "
+"registry first, then come back to generate the policy."
+msgstr ""
+"Aínda non hai cookies rexistradas. Vai a Configuración e engade as cookies "
+"ao rexistro primeiro, despois volve para xerar a política."
+
+msgid "Detected but not in the registry:"
+msgstr "Detectado pero non no rexistro:"
+
+msgid "2. Who uses cookies on this site?"
+msgstr "2. Quen usa cookies neste sitio?"
+
+msgid "Regional Privacy & Cross-Subdomain"
+msgstr "Privacidade rexional e subdominio cruzado"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "You have not opted out on this browser yet."
+msgstr "Aínda non desactivaches este navegador."
+
+msgid "Note:"
+msgstr "Nota:"
+
+msgid "Everyone (default)"
+msgstr "Todos (predeterminado)"
+
+msgid "Scan errors"
+msgstr "Erros de dixitalización"
+
+msgid ""
+"Optional. Set your registrable parent domain (e.g. example.com for "
+"www.example.com, shop.example.com and blog.example.com) and the consent "
+"cookie, the CCPA opt-out cookie and the euconsent-v2 cookie are written for "
+"that domain, so one choice is shared by every subdomain. Requirements: the "
+"same plugin and the same value must be configured on every subdomain, all "
+"subdomains must be under the same registrable domain, and HTTPS is strongly "
+"recommended. The value is validated against this site host and rejected "
+"(cookies stay host-only) when it is not a parent domain of this site, is a "
+"public suffix such as co.uk, or is an IP/localhost. Leave empty for the "
+"default host-only cookies. Changing this later does not migrate existing "
+"host-only cookies; visitors choose again once."
+msgstr ""
+"Opcional. Establece o teu dominio principal rexistrable (por exemplo, "
+"example.com para www.example.com, shop.example.com e blog.example.com) e a "
+"cookie de consentimento, a cookie de exclusión de CCPA e a cookie "
+"euconsent-v2 escríbense para ese dominio, polo que cada subdominio comparte "
+"unha opción. Requisitos: debe configurarse o mesmo complemento e o mesmo "
+"valor en todos os subdominios, todos os subdominios deben estar baixo o "
+"mesmo dominio rexistrable e recoméndase encarecidamente HTTPS. O valor "
+"validase para este sitio e rexéitase (as cookies permanecen só como host) "
+"cando non é un dominio pai deste sitio, é un sufixo público como co.uk ou é "
+"unha IP/localhost. Deixa o campo baleiro para as cookies predeterminadas só "
+"para host. Cambiando isto máis tarde non se migran as cookies existentes só "
+"de host; os visitantes elixen de novo unha vez."
+
+msgid ""
+"We use cookies to improve your experience. Choose which categories you "
+"accept; you can change your choice at any time."
+msgstr ""
+"Usamos cookies para mellorar a túa experiencia. Escolle as categorías que "
+"aceptas; pode cambiar a túa elección en calquera momento."
+
+msgid "%1$s (%2$s) loads before consent instead of being blocked"
+msgstr "%1$s(%2$s) cárgase antes do consentimento en lugar de bloquearse"
+
+msgid "%1$d cookies imported successfully, %2$d skipped (already exist)."
+msgstr "As cookies%1$dimportáronse correctamente,%2$domitiuse (xa existe)."
+
+msgid "Accepted categories: %s."
+msgstr "Categorías aceptadas:%s."
+
+msgid "Performance:"
+msgstr "Rendemento:"
+
+msgid ""
+"Agency reports with cookie-consent aggregates and proof-record totals, "
+"branded and printable (Print to PDF)"
+msgstr ""
+"Informes da axencia con agregados de consentimento de cookies e totais de "
+"rexistro de proba, marcados e imprimibles (imprimir en PDF)"
+
+msgid "The URL redirected too many times."
+msgstr "O URL redirixiuse demasiadas veces."
+
+msgid "Run scan now"
+msgstr "Executa o escaneo agora"
+
+msgid "Vercel (X-Vercel-IP-Country)"
+msgstr "Vercel (X-Vercel-IP-Country)"
+
+msgid ""
+"These cookies are used to deliver relevant advertisements and to track the "
+"performance of advertising campaigns. They may also be used to limit the "
+"number of times you see an ad."
+msgstr ""
+"Estas cookies úsanse para entregar anuncios relevantes e para rastrexar o "
+"rendemento das campañas publicitarias. Tamén se poden usar para limitar o "
+"número de veces que ve un anuncio."
+
+msgid "Other cookies:"
+msgstr "Outras cookies:"
+
+msgid "3. Types of cookies we use"
+msgstr "3. Tipos de cookies que utilizamos"
+
+msgid "Advertising:"
+msgstr "Publicidade:"
+
+msgid ""
+"Under the California Consumer Privacy Act (CCPA), as amended by the CPRA, "
+"you have the right to opt out of the sale or sharing of your personal "
+"information, including for cross-context behavioral advertising. Use the "
+"button below to exercise that right on this website. Your choice is stored "
+"in a cookie on this device and applies until you change it here or clear "
+"your cookies."
+msgstr ""
+"Segundo a Lei de privacidade do consumidor de California (CCPA), modificada "
+"pola CPRA, tes dereito a optar por non vender ou compartir a túa información"
+" persoal, incluso para a publicidade comportamental entre contextos. Usa o "
+"botón de abaixo para exercer ese dereito neste sitio web. A túa elección "
+"gárdase nunha cookie neste dispositivo e aplícase ata que a cambies aquí ou "
+"borras as cookies."
+
+msgid ""
+"Regional consent defaults only trust geolocation headers from the proxy "
+"selected here. Leave empty unless this site really sits behind that proxy: "
+"otherwise any visitor could spoof the header and change their regional "
+"defaults. With no trusted proxy, the geolocation fallback above applies."
+msgstr ""
+"Os valores predeterminados do consentimento rexional só confían nas "
+"cabeceiras de xeolocalización do proxy seleccionado aquí. Déixao baleiro a "
+"menos que este sitio estea realmente detrás dese proxy: se non, calquera "
+"visitante podería falsificar a cabeceira e cambiar os seus valores "
+"predeterminados rexionais. Sen un proxy de confianza, aplícase a alternativa"
+" de xeolocalización anterior."
+
+msgid ""
+"We will not sell or share your personal information from this browser, and "
+"advertising cookies are disabled."
+msgstr ""
+"Non venderemos nin compartiremos a túa información persoal deste navegador e"
+" as cookies publicitarias están desactivadas."
+
+msgid "Present before consent (latest scan)"
+msgstr "Presente antes do consentimento (última exploración)"
+
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), plus priority "
+"support"
+msgstr ""
+"Unha licenza para toda a suite (1, 5 ou sitios ilimitados), máis soporte "
+"prioritario"
+
+msgid "Button text"
+msgstr "Texto do botón"
+
+msgid "The scheduled cookie scan found relevant changes."
+msgstr "A exploración de cookies programada atopou cambios relevantes."
+
+msgid "None - do not trust proxy headers (default)"
+msgstr "Ningún: non confíes nas cabeceiras do proxy (predeterminado)"
+
+msgid ""
+"Your registered IAB CMP ID, if you have one. 0 (default) means unregistered "
+"placeholder: vendors that validate the CMP ID will reject the TC string. "
+"Only use an ID that is registered to you."
+msgstr ""
+"O teu ID CMP IAB rexistrado, se tes un. 0 (predeterminado) significa "
+"marcador de posición non rexistrado: os provedores que validan o ID de CMP "
+"rexeitarán a cadea TC. Usa só unha identificación que estea rexistrada para "
+"ti."
+
+msgid "Scheduled weekly scan"
+msgstr "Exploración semanal programada"
+
+msgid "Show the Do Not Sell link to"
+msgstr "Mostra a ligazón Non vender a"
+
+msgid "Auto-configure"
+msgstr "Auto-configuración"
+
+msgid "Last updated: %s"
+msgstr "Última actualización:%s"
+
+msgid "%s loads before consent and matches no blocking category"
+msgstr ""
+"%scárgase antes do consentimento e non coincide con ningunha categoría de "
+"bloqueo"
+
+msgid "sent a Global Privacy Control signal"
+msgstr "enviou un sinal de control global de privacidade"
+
+msgid "6. Applicable regulations"
+msgstr "6. Normativa aplicable"
+
+msgid "Pro active"
+msgstr "Pro activo"
+
+msgid ""
+"The last scan could not fetch any page, so no comparison was made. The "
+"previous successful report is still the baseline."
+msgstr ""
+"A última exploración non puido recuperar ningunha páxina, polo que non se "
+"fixo ningunha comparación. O informe exitoso anterior segue sendo a liña de "
+"base."
+
+msgid ""
+"PN Cookies Manager free stays complete: every current feature keeps working "
+"without Pro, with nothing locked, time-limited or quota-limited."
+msgstr ""
+"PN Cookies Manager gratuíto segue completo: todas as funcións actuais seguen"
+" funcionando sen Pro, sen nada bloqueado, limitado por tempo ou cota "
+"limitada."
+
+msgid "Pages"
+msgstr "Páxinas"
+
+msgid "Alert email address"
+msgstr "Enderezo de correo electrónico de alerta"
+
+msgid ""
+"PN Cookies Manager: the cross-subdomain cookie domain \"%s\" is not a valid "
+"parent domain of this site, so consent cookies stay host-only. Fix it under "
+"Regional Privacy & Cross-Subdomain in the plugin settings."
+msgstr ""
+"Xestor de cookies PN: o dominio de cookies entre subdominios \"%s\" non é un"
+" dominio principal válido deste sitio, polo que as cookies de consentimento "
+"permanecen só para o host. Corríxao en Privacidade rexional e subdominio "
+"cruzado na configuración do complemento."
+
+msgid "recorded a cookie consent decision"
+msgstr "rexistrou unha decisión de consentimento de cookies"
+
+msgid ""
+"Let AI search engines and user agents discover and safely use this site: "
+"WordPress Abilities (pn/consent-status, pn/cookie-scan-report), REST "
+"discovery at /wp-json/pn/v1/abilities and /wp-json/pn/v1/openapi.json, and a"
+" virtual /llms.txt with a privacy and consent summary. Admin operations "
+"require an administrator account (for example via an Application Password); "
+"no personal data is exposed to anonymous callers. AI crawlers (GPTBot, "
+"ClaudeBot, Google-Extended and similar) are not blocked by default. To opt "
+"out of AI crawling, add rules to your robots.txt file, for example: User-"
+"agent: GPTBot / Disallow: / (repeat per crawler), or return true from the "
+"pn_cookies_manager_ai_block_ai_crawlers filter and this plugin will append "
+"those rules to the virtual robots.txt. Nothing is written to robots.txt "
+"automatically."
+msgstr ""
+"Permite que os buscadores de intelixencia artificial e os axentes de "
+"usuarios descubran e utilicen con seguridade este sitio: WordPress Abilities"
+" (pn/consent-status, pn/cookie-scan-report), REST discovery en /wp-"
+"json/pn/v1/abilities e /wp-json/pn/v1/openapi.json e un /llms.tx virtual cun"
+" resumo de privacidade e consentimento. As operacións de administración "
+"requiren unha conta de administrador (por exemplo, mediante un contrasinal "
+"de aplicación); ningún dato persoal está exposto a chamadas anónimas. Os "
+"rastrexadores de intelixencia artificial (GPTBot, ClaudeBot, Google-Extended"
+" e similares) non están bloqueados por defecto. Para desactivar a "
+"exploración de intelixencia artificial, engade regras ao teu ficheiro "
+"robots.txt, por exemplo: User-agent: GPTBot / Disallow: / (repetir por "
+"explorador) ou devolve true desde o filtro "
+"pn_cookies_manager_ai_block_ai_crawlers e este complemento engadirá esas "
+"regras ao robots.txt virtual. Non se escribe nada en robots.txt "
+"automaticamente."
+
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Non venda nin comparta a miña información persoal"
+
+msgid "Auto-configure failed. No settings were changed; please try again."
+msgstr ""
+"Fallou a configuración automática. Non se cambiou ningunha configuración; "
+"téntao de novo."
+
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+msgid "If you disable cookies, some website functionality may be affected."
+msgstr ""
+"Se desactivas as cookies, algunhas funcionalidades do sitio web poden verse "
+"afectadas."
+
+msgid "Failed"
+msgstr "Fallido"
+
+msgid "CCPA/CPRA opt-out (Do Not Sell or Share)"
+msgstr "Desactivación de CCPA/CPRA (non vender nin compartir)"
+
+msgid "US visitors only (needs trusted proxy)"
+msgstr "Só visitantes estadounidenses (necesita un proxy de confianza)"
+
+msgid "Configuring…"
+msgstr "Configurando…"
+
+msgid "Baseline"
+msgstr "Liña base"
+
+msgid "Displays the list of registered cookies with consent categories."
+msgstr ""
+"Mostra a lista de cookies rexistradas con categorías de consentimento."
+
+msgid "Trigger"
+msgstr "Activador"
+
+msgid "You do not have permission to run a cookie scan."
+msgstr "Non tes permiso para executar unha exploración de cookies."
+
+msgid "Quick Setup complete: recommended GDPR defaults applied and saved."
+msgstr ""
+"Configuración rápida completada: aplicáronse e gardáronse os valores "
+"predeterminados do GDPR recomendados."
+
+msgid "Other / server (X-Country, GeoIP)"
+msgstr "Outro / servidor (X-Country, GeoIP)"
+
+msgid "Script blocking before consent: enabled with the default patterns."
+msgstr ""
+"Bloqueo de scripts antes do consentimento: habilitado cos patróns "
+"predeterminados."
+
+msgid "Necessary cookies:"
+msgstr "Cookies necesarias:"
+
+msgid "Quick Setup"
+msgstr "Configuración rápida"
+
+msgid "The scan timed out."
+msgstr "Esgotouse o tempo da exploración."
+
+msgid ""
+"These cookies help us understand how visitors interact with the website by "
+"collecting and reporting information anonymously. They allow us to improve "
+"the site continuously."
+msgstr ""
+"Estas cookies axúdannos a comprender como interactúan os visitantes co sitio"
+" web recollendo e informando de forma anónima. Permítennos mellorar o sitio "
+"continuamente."
+
+msgid ""
+"Everyone: the link is always visible (simplest, and what most sites do). US "
+"visitors only: the link appears only when the trusted-proxy geolocation "
+"above reports the US; with no trusted proxy the region is unknown and the "
+"link stays hidden. State-level detection (e.g. California only) is not "
+"available, because the geolocation headers used here carry the country only."
+msgstr ""
+"Todos: a ligazón é sempre visible (o máis sinxelo e o que fan a maioría dos "
+"sitios). Só para visitantes de EE. UU.: a ligazón só aparece cando a "
+"xeolocalización do proxy de confianza anterior indica os EUA; sen un proxy "
+"de confianza, a rexión é descoñecida e a ligazón permanece oculta. A "
+"detección a nivel estatal (por exemplo, só California) non está dispoñible, "
+"porque as cabeceiras de xeolocalización que se usan aquí levan só o país."
+
+msgid "Cookie scan & compliance report"
+msgstr "Escaneo de cookies e informe de conformidade"
+
+msgid "4. How to manage cookies?"
+msgstr "4. Como xestionar as cookies?"
+
+msgid "Scheduled"
+msgstr "Programado"
+
+msgid "opted back in to the sale/sharing of personal data"
+msgstr "volveu optar á venda/compartimento de datos persoais"
+
+msgid "TCF publisher country code"
+msgstr "Código do país do editor TCF"
+
+msgid "You do not have permission to auto-configure this plugin."
+msgstr "Non tes permiso para configurar automaticamente este complemento."
+
+msgid ""
+"Add the Do Not Sell link at the end of every page automatically, instead of "
+"placing the shortcode yourself. Check your theme footer layout after "
+"enabling. Off by default."
+msgstr ""
+"Engade a ligazón Non vender ao final de cada páxina automaticamente, en "
+"lugar de colocar o código curto ti mesmo. Comproba o deseño do pé de páxina "
+"do tema despois de activalo. Desactivado por defecto."
+
+msgid ""
+"You can manage your cookie preferences at any time by clicking the cookie "
+"settings icon on our website, or through your browser settings:"
+msgstr ""
+"Podes xestionar as túas preferencias de cookies en calquera momento facendo "
+"clic na icona de configuración de cookies do noso sitio web ou a través da "
+"configuración do teu navegador:"
+
+msgid "TCF CMP ID"
+msgstr "ID CMP TCF"
+
+msgid ""
+"Cookie registry: %1$d preset(s) added, %2$d cookie(s) registered in total."
+msgstr ""
+"Rexistro de cookies:%1$dpredefinidos engadidos, cookies%2$drexistradas en "
+"total."
+
+msgid ""
+"PN Cookies Manager: experimental TCF is enabled but the vendor list is "
+"empty, so no vendor will receive consent through __tcfapi. Add vendors under"
+" Regional Privacy & Cross-Subdomain in the plugin settings, or turn TCF off."
+msgstr ""
+"Xestor de cookies PN: o TCF experimental está activado pero a lista de "
+"provedores está baleira, polo que ningún provedor recibirá o seu "
+"consentimento a través de __tcfapi. Engade provedores en Privacidade "
+"rexional e subdominio cruzado na configuración do complemento ou desactiva "
+"TCF."
+
+msgid "Weekly scan is on and will be scheduled shortly."
+msgstr "A exploración semanal está activada e programarase en breve."
+
+msgid "No relevant changes in the last scan."
+msgstr "Non hai cambios relevantes na última exploración."
+
+msgid ""
+"The consent proof log holds %s entries. Consider exporting it and purging "
+"old records; the daily automatic purge uses the retention set below."
+msgstr ""
+"O rexistro de proba de consentimento contén entradas%s. Considera exportalo "
+"e purgar rexistros antigos; a purga automática diaria utiliza o establecido "
+"a continuación."
+
+msgid "Only http and https URLs can be scanned."
+msgstr "Só se poden escanear URL http e https."
+
+msgid ""
+"Last scan: %1$s (%2$s) - %3$d page(s) scanned, %4$d cookie(s) detected."
+msgstr ""
+"Última exploración:%1$s(%2$s) - páxina(s)%3$descaneadas, "
+"cookie(s)%4$ddetectadas."
+
+msgid "The scheduled cookie scan found relevant changes: %s."
+msgstr "A exploración de cookies programada atopou cambios relevantes:%s."
+
+msgid "Changes"
+msgstr "Cambios"
+
+msgid "Contact email:"
+msgstr "Correo electrónico de contacto:"
+
+msgid ""
+"You are receiving this because scheduled scan email alerts are enabled in PN"
+" Cookies Manager > Settings > Cookie Scanner. No email is sent when a weekly"
+" scan finds no relevant changes."
+msgstr ""
+"Estás a recibir isto porque as alertas de correo electrónico de exploración "
+"programada están habilitadas en Xestor de cookies de PN > Configuración > "
+"Escáner de cookies. Non se envía ningún correo electrónico cando unha "
+"exploración semanal non atopa cambios relevantes."
+
+msgid "%d script loading before consent"
+msgid_plural "%d scripts loading before consent"
+msgstr[0] "%d script cargando antes do consentimento"
+msgstr[1] "%d scripts cargando antes do consentimento"
+
+msgid "Changes need your attention"
+msgstr "Os cambios precisan da túa atención"
+
+msgid "%d unregistered cookie"
+msgid_plural "%d unregistered cookies"
+msgstr[0] "%d cookie sen rexistrar"
+msgstr[1] "%d cookies sen rexistrar"
+
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For PN Cookies Manager it adds:"
+msgstr ""
+"PN Suite Pro é un complemento separado para toda a suite PN, vendido e "
+"instalado fóra de WordPress.org. Para PN Cookies Manager engade:"
+
+msgid "Third-party hosts correctly blocked before consent:"
+msgstr ""
+"Anfitrións de terceiros bloqueados correctamente antes do consentimento:"
+
+msgid "You do not have permission to access this page."
+msgstr "Non tes permiso para acceder a esta páxina."
+
+msgid "saved a custom cookie choice"
+msgstr "gardou unha opción de cookie personalizada"
+
+msgid "Scan complete. Reloading the report..."
+msgstr "Escaneo completo. Recargando o informe..."
+
+msgid "Cookie Policy"
+msgstr "Política de cookies"
+
+msgid "Domain:"
+msgstr "Dominio:"
+
+msgid "Automatic footer link"
+msgstr "Ligazón ao pé de páxina automática"
+
+msgid ""
+"This Cookie Policy may be updated periodically to reflect changes in the "
+"cookies we use or due to legislative changes. We recommend reviewing this "
+"page regularly."
+msgstr ""
+"Esta Política de cookies pódese actualizar periodicamente para reflectir "
+"cambios nas cookies que utilizamos ou debido a cambios lexislativos. "
+"Recomendamos revisar esta páxina regularmente."
+
+msgid "Reloading to show the applied settings…"
+msgstr "Recargando para mostrar a configuración aplicada..."
+
+msgid "Default title"
+msgstr "Título predeterminado"
+
+msgid "Analytics cookies"
+msgstr "Cookies analíticas"
+
+msgid ""
+"Copy this code and paste it in WordPress Editor > Options (⋮) > Code editor."
+msgstr ""
+"Copia este código e pégao no Editor de WordPress > Opcións (⋮) > Editor de "
+"código."
+
+msgid "Analytics:"
+msgstr "Analítica:"
+
+msgid "Preview"
+msgstr "Vista previa"
+
+msgid "Default content"
+msgstr "Contido predeterminado"
+
+msgid "Necessary:"
+msgstr "Necesario:"
+
+msgid "The processing of your data through cookies is based on:"
+msgstr "O tratamento dos teus datos mediante cookies baséase en:"
+
+msgid "Cookies Registered"
+msgstr "Cookies rexistradas"
+
+msgid ""
+"No scheduled scan has run yet. The first run creates a baseline report; "
+"after that, each weekly run is compared with the previous one and you are "
+"only emailed when something relevant changes."
+msgstr ""
+"Aínda non se realizou ningunha exploración programada. A primeira execución "
+"crea un informe de referencia; despois diso, cada carreira semanal compárase"
+" coa anterior e só recibes un correo electrónico cando cambia algo "
+"relevante."
+
+msgid "Legitimate interest of the controller (Art. 6.1.f GDPR)."
+msgstr "Interese lexítimo do responsable do tratamento (Art. 6.1.f GDPR)."
+
+msgid "rejected all non-necessary cookies"
+msgstr "rexeitou todas as cookies non necesarias"
+
+msgid "Email alerts on changes"
+msgstr "Alertas por correo electrónico sobre cambios"
+
+msgid "User consent (Art. 6.1.a GDPR), granted through the cookie banner."
+msgstr ""
+"Consentimento do usuario (Art. 6.1.a GDPR), outorgado a través do banner de "
+"cookies."
+
+msgid ""
+"This is the baseline report. Future weekly scans will be compared against "
+"it."
+msgstr ""
+"Este é o informe de referencia. As futuras exploracións semanais "
+"compararanse con el."
+
+msgid "Cookie consent status"
+msgstr "Estado do consentimento das cookies"
+
+msgid "You do not have permission to view the scheduled scan report."
+msgstr "Non tes permiso para ver o informe de dixitalización programado."
+
+msgid "No longer detected:"
+msgstr "Xa non se detecta:"
+
+msgid ""
+"Two-letter country code of the publisher establishment encoded in the TC "
+"string (publisherCC). Leave empty for ES."
+msgstr ""
+"Código de país de dúas letras do establecemento editorial codificado na "
+"cadea TC (publisherCC). Deixar baleiro para ES."
+
+msgid "accepted all cookies"
+msgstr "aceptou todas as cookies"
+
+msgid "Cookie Policy Generator"
+msgstr "Xerador de políticas de cookies"
+
+msgid "Functional cookies"
+msgstr "Cookies funcionais"
+
+msgid "Cookies List"
+msgstr "Lista de cookies"

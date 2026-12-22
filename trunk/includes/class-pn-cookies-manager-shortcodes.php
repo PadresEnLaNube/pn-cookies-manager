@@ -132,6 +132,19 @@ class PN_COOKIES_MANAGER_Shortcodes {
         $cookie_durations = get_option('pn_cookies_manager_cookies_' . $cat_key . '_duration', []);
         $cookie_descriptions = get_option('pn_cookies_manager_cookies_' . $cat_key . '_description', []);
 
+        // Same type guards as templates/pn-cookies-manager-banner.php:
+        // corrupt or legacy option values must never reach esc_html()
+        // as arrays or objects ("Array to string conversion").
+        if (!is_array($cookie_ids)) {
+          $cookie_ids = [];
+        }
+        if (!is_array($cookie_durations)) {
+          $cookie_durations = [];
+        }
+        if (!is_array($cookie_descriptions)) {
+          $cookie_descriptions = [];
+        }
+
         // Skip empty categories if show_empty is 'no'
         if (empty($cookie_ids) && $show_empty === 'no') {
           continue;
@@ -159,15 +172,29 @@ class PN_COOKIES_MANAGER_Shortcodes {
               </thead>
               <tbody>
                 <?php foreach ($cookie_ids as $index => $cookie_id): ?>
+                  <?php
+                  // Skip rows whose ID is not a non-empty string, and
+                  // never print a non-string duration/description
+                  // (same guards as the banner template).
+                  if (!is_string($cookie_id) || '' === trim($cookie_id)) {
+                    continue;
+                  }
+                  $cookie_duration = isset($cookie_durations[$index])
+                    ? (is_string($cookie_durations[$index]) ? $cookie_durations[$index] : '')
+                    : __('Unknown', 'pn-cookies-manager');
+                  $cookie_description = isset($cookie_descriptions[$index])
+                    ? (is_string($cookie_descriptions[$index]) ? $cookie_descriptions[$index] : '')
+                    : __('No description available', 'pn-cookies-manager');
+                  ?>
                   <tr>
                     <td class="pn-cookies-manager-cookie-name" data-label="<?php esc_attr_e('Cookie Name', 'pn-cookies-manager'); ?>">
                       <strong><?php echo esc_html($cookie_id); ?></strong>
                     </td>
                     <td class="pn-cookies-manager-cookie-duration" data-label="<?php esc_attr_e('Duration', 'pn-cookies-manager'); ?>">
-                      <?php echo esc_html(isset($cookie_durations[$index]) ? $cookie_durations[$index] : __('Unknown', 'pn-cookies-manager')); ?>
+                      <?php echo esc_html($cookie_duration); ?>
                     </td>
                     <td class="pn-cookies-manager-cookie-description" data-label="<?php esc_attr_e('Description', 'pn-cookies-manager'); ?>">
-                      <?php echo esc_html(isset($cookie_descriptions[$index]) ? $cookie_descriptions[$index] : __('No description available', 'pn-cookies-manager')); ?>
+                      <?php echo esc_html($cookie_description); ?>
                     </td>
                   </tr>
                 <?php endforeach; ?>

@@ -364,8 +364,7 @@ class PN_COOKIES_MANAGER_AI {
 		if ( self::$category_registered || ! function_exists( 'wp_register_ability_category' ) ) {
 			return;
 		}
-		if ( ( function_exists( 'wp_has_ability_category' ) && wp_has_ability_category( 'pn-suite' ) )
-			|| ( function_exists( 'wp_get_ability_category' ) && wp_get_ability_category( 'pn-suite' ) ) ) {
+		if ( ( function_exists( 'wp_has_ability_category' ) && wp_has_ability_category( 'pn-suite' ) ) ) {
 			self::$category_registered = true;
 			return;
 		}
@@ -400,8 +399,7 @@ class PN_COOKIES_MANAGER_AI {
 			if ( isset( self::$registered_abilities[ $id ] ) ) {
 				continue;
 			}
-			if ( ( function_exists( 'wp_has_ability' ) && wp_has_ability( $id ) )
-				|| ( function_exists( 'wp_get_ability' ) && wp_get_ability( $id ) ) ) {
+			if ( ( function_exists( 'wp_has_ability' ) && wp_has_ability( $id ) ) ) {
 				self::$registered_abilities[ $id ] = true;
 				continue;
 			}
@@ -417,6 +415,7 @@ class PN_COOKIES_MANAGER_AI {
 					'permission_callback' => $ability['permission_callback'],
 					'meta'                => array(
 						'show_in_rest' => true,
+						'mcp'         => array( 'public' => true, 'type' => 'tool' ),
 						'annotations' => array(
 							'readonly'    => true,
 							'destructive' => false,

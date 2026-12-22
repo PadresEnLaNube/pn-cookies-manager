@@ -17,6 +17,21 @@ if (!defined('ABSPATH')) {
 
 class PN_COOKIES_MANAGER_Settings
 {
+  /**
+   * Enqueue the lazy settings-sections script (settings page only).
+   */
+  public function pn_cookies_manager_enqueue_settings_lazy() {
+    wp_enqueue_script('pn-cookies-manager-settings-lazy', PN_COOKIES_MANAGER_URL . 'assets/js/pn-cookies-manager-settings-lazy.js', ['jquery'], PN_COOKIES_MANAGER_VERSION, true);
+    wp_localize_script('pn-cookies-manager-settings-lazy', 'pn_cookies_managerSettingsLazy', [
+      'ajaxUrl' => admin_url('admin-ajax.php'),
+      'nonce' => wp_create_nonce('pn-cookies-manager-nonce'),
+      'mode' => 'dispatcher',
+      'prefix' => 'pn_cookies_manager',
+      'slug' => 'pn-cookies-manager',
+      'errorMessage' => __('An error has occurred. Please try again in a few minutes.', 'pn-cookies-manager'),
+    ]);
+  }
+
 
   /**
    * Get predefined cookie presets organized by category.
@@ -272,7 +287,7 @@ class PN_COOKIES_MANAGER_Settings
   }
 
   /**
-   * Render the banner preview button and overlay.
+   * Render the banner preview button and popup.
    *
    * @since    1.0.0
    */
@@ -291,9 +306,12 @@ class PN_COOKIES_MANAGER_Settings
     </div>
 
     <div id="pn-cookies-manager-banner-preview-overlay"
-      class="pn-cookies-manager-banner-preview-overlay pn-cookies-manager-display-none-soft">
-      <div id="pn-cookies-manager-banner-preview-close" class="pn-cookies-manager-banner-preview-close">&times;</div>
-      <div id="pn-cookies-manager-banner-preview-frame" class="pn-cookies-manager-banner-preview-frame"></div>
+      class="pn-cookies-manager-popup pn-cookies-manager-popup-size-full-size pn-cookies-manager-display-none-soft">
+      <div class="pn-cookies-manager-popup-overlay"></div>
+      <div class="pn-cookies-manager-popup-content">
+        <button type="button" id="pn-cookies-manager-banner-preview-close" class="pn-cookies-manager-popup-close-wrapper" aria-label="<?php esc_attr_e('Close', 'pn-cookies-manager'); ?>"><i class="material-icons-outlined" aria-hidden="true">close</i></button>
+        <div id="pn-cookies-manager-banner-preview-frame" class="pn-cookies-manager-banner-preview-frame"></div>
+      </div>
     </div>
 
     <?php
@@ -851,57 +869,6 @@ class PN_COOKIES_MANAGER_Settings
       'format' => 'full',
     ];
 
-    // Scheduled weekly scan (change report + email alerts)
-    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_enabled'] = [
-      'id' => 'pn_cookies_manager_scheduled_scan_enabled',
-      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
-      'input' => 'input',
-      'type' => 'checkbox',
-      'label' => __('Scheduled weekly scan', 'pn-cookies-manager'),
-      'description' => __('Once a week, scan the home page and a sample of key pages (anonymously, before consent) and compare with the previous scan. New cookies, cookies set before consent that are not registered as Necessary, and third-party scripts loading before consent are highlighted in the report below. On by default; the first run only creates a baseline.', 'pn-cookies-manager'),
-      'value' => 'on',
-    ];
-
-    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_max_urls'] = [
-      'id' => 'pn_cookies_manager_scheduled_scan_max_urls',
-      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
-      'input' => 'input',
-      'type' => 'number',
-      'label' => __('Pages per scheduled scan', 'pn-cookies-manager'),
-      'value' => '6',
-      'min' => '1',
-      'max' => '20',
-      'step' => '1',
-      'description' => __('How many pages each weekly scan samples, home page included (blog page, latest posts and recently modified pages fill the sample). Default: 6, maximum: 20.', 'pn-cookies-manager'),
-    ];
-
-    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email_enabled'] = [
-      'id' => 'pn_cookies_manager_scheduled_scan_email_enabled',
-      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
-      'input' => 'input',
-      'type' => 'checkbox',
-      'label' => __('Email alerts on changes', 'pn-cookies-manager'),
-      'description' => __('Send an email only when a weekly scan finds relevant changes (new cookies or new pre-consent cookies/scripts). No email is sent when nothing changes, and never for the first baseline scan.', 'pn-cookies-manager'),
-      'value' => 'on',
-    ];
-
-    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_email'] = [
-      'id' => 'pn_cookies_manager_scheduled_scan_email',
-      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
-      'input' => 'input',
-      'type' => 'email',
-      'label' => __('Alert email address', 'pn-cookies-manager'),
-      'placeholder' => __('Site admin email', 'pn-cookies-manager'),
-      'description' => __('Where change alerts are sent. Leave empty to use the site admin email address.', 'pn-cookies-manager'),
-    ];
-
-    $pn_cookies_manager_options['pn_cookies_manager_scheduled_scan_report'] = [
-      'id' => 'pn_cookies_manager_scheduled_scan_report',
-      'input' => 'scheduled_scan_report',
-      'label' => __('Scheduled scan report', 'pn-cookies-manager'),
-      'format' => 'full',
-    ];
-
     $pn_cookies_manager_options['pn_cookies_manager_scanner_section_end'] = [
       'id' => 'pn_cookies_manager_scanner_section_end',
       'section' => 'end',
@@ -1275,16 +1242,6 @@ class PN_COOKIES_MANAGER_Settings
       'description' => __('Configure the system settings.', 'pn-cookies-manager'),
     ];
 
-    $pn_cookies_manager_options['pn_cookies_manager_show_tutorial'] = [
-      'id' => 'pn_cookies_manager_show_tutorial',
-      'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
-      'input' => 'input',
-      'type' => 'checkbox',
-      'label' => __('Show tutorial on settings page load', 'pn-cookies-manager'),
-      'description' => __('Show the interactive onboarding tutorial when loading the plugin settings page.', 'pn-cookies-manager'),
-      'default' => 'on',
-    ];
-
     $pn_cookies_manager_options['pn_cookies_manager_show_banner'] = [
       'id' => 'pn_cookies_manager_show_banner',
       'class' => 'pn-cookies-manager-input pn-cookies-manager-width-100-percent',
@@ -1577,15 +1534,15 @@ class PN_COOKIES_MANAGER_Settings
           </div>
           <div class="pncm-config-block-item">
             <span class="pncm-config-block-label"><?php esc_html_e('Analytics:', 'pn-cookies-manager'); ?></span>
-            <span class="pncm-config-block-value"><?php echo !empty($sb_analytics) ? esc_html__('Configured', 'pn-cookies-manager') : $not_set; ?></span>
+            <span class="pncm-config-block-value"><?php echo !empty($sb_analytics) ? esc_html__('Configured', 'pn-cookies-manager') : wp_kses_post( $not_set ); ?></span>
           </div>
           <div class="pncm-config-block-item">
             <span class="pncm-config-block-label"><?php esc_html_e('Advertising:', 'pn-cookies-manager'); ?></span>
-            <span class="pncm-config-block-value"><?php echo !empty($sb_advertising) ? esc_html__('Configured', 'pn-cookies-manager') : $not_set; ?></span>
+            <span class="pncm-config-block-value"><?php echo !empty($sb_advertising) ? esc_html__('Configured', 'pn-cookies-manager') : wp_kses_post( $not_set ); ?></span>
           </div>
           <div class="pncm-config-block-item">
             <span class="pncm-config-block-label"><?php esc_html_e('Performance:', 'pn-cookies-manager'); ?></span>
-            <span class="pncm-config-block-value"><?php echo !empty($sb_performance) ? esc_html__('Configured', 'pn-cookies-manager') : $not_set; ?></span>
+            <span class="pncm-config-block-value"><?php echo !empty($sb_performance) ? esc_html__('Configured', 'pn-cookies-manager') : wp_kses_post( $not_set ); ?></span>
           </div>
         </div>
       </div>
@@ -1606,7 +1563,7 @@ class PN_COOKIES_MANAGER_Settings
           </div>
           <div class="pncm-config-block-item">
             <span class="pncm-config-block-label"><?php esc_html_e('Regional defaults:', 'pn-cookies-manager'); ?></span>
-            <span class="pncm-config-block-value"><?php echo !empty($regional) ? esc_html(ucfirst($regional)) : $not_set; ?></span>
+            <span class="pncm-config-block-value"><?php echo !empty($regional) ? esc_html(ucfirst($regional)) : wp_kses_post( $not_set ); ?></span>
           </div>
           <div class="pncm-config-block-item">
             <span class="pncm-config-block-label"><?php esc_html_e('Consent Analytics:', 'pn-cookies-manager'); ?></span>
@@ -1736,7 +1693,9 @@ class PN_COOKIES_MANAGER_Settings
           <?php
           $options = self::pn_cookies_manager_get_options();
 
-          foreach ($options as $pn_cookies_manager_option) {
+          PN_COOKIES_MANAGER_Forms::pn_cookies_manager_set_deferred_sections(true);
+                              $this->pn_cookies_manager_enqueue_settings_lazy();
+                              foreach ($options as $pn_cookies_manager_option) {
             // Render the banner preview button
             if (isset($pn_cookies_manager_option['input']) && $pn_cookies_manager_option['input'] === 'banner_preview_button') {
               self::pn_cookies_manager_render_banner_preview_button();
@@ -1751,7 +1710,8 @@ class PN_COOKIES_MANAGER_Settings
             PN_COOKIES_MANAGER_Forms::pn_cookies_manager_input_wrapper_builder($pn_cookies_manager_option, 'option', 0, 0, $format);
           }
           ?>
-          <input type="submit" name="pn_cookies_manager_submit" id="pn_cookies_manager_submit"
+          <?php PN_COOKIES_MANAGER_Forms::pn_cookies_manager_set_deferred_sections(false); ?>
+                              <input type="submit" name="pn_cookies_manager_submit" id="pn_cookies_manager_submit"
             class="pn-cookies-manager-settings-hidden-submit" data-pn-cookies-manager-type="option"
             value="<?php esc_attr_e('Save options', 'pn-cookies-manager'); ?>">
         </form>
@@ -1777,7 +1737,7 @@ class PN_COOKIES_MANAGER_Settings
         'name' => 'MailPN',
         'desc' => __('Email campaigns, automations, SMTP and newsletter management.', 'pn-cookies-manager'),
         'file' => 'mailpn/mailpn.php',
-        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 840 720"><path d="m558-240-170-170 56-56 114 114 226-226 56 56zM400-680 720-880H80zm0 80-320-200v400h206l80 80H80Q47-320 23.5-343.5 0-367 0-400V-880Q0-913 23.5-936.5 47-960 80-960h640q33 0 56.5 23.5 23.5 23.5 23.5 56.5v174l-80 80v-174zm0 0zm0-80zm0 80z" fill="#ffcc00"/></svg>',
+        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 840 720"><path d="m558-240-170-170 56-56 114 114 226-226 56 56zM400-680 720-880H80zm0 80-320-200v400h206l80 80H80Q47-320 23.5-343.5 0-367 0-400V-880Q0-913 23.5-936.5 47-960 80-960h640q33 0 56.5 23.5 23.5 23.5 56.5v174l-80 80v-174zm0 0zm0-80zm0 80z" fill="#ffcc00"/></svg>',
         'settings' => 'admin.php?page=mailpn_options',
       ],
       'userspn' => [
@@ -1798,14 +1758,14 @@ class PN_COOKIES_MANAGER_Settings
         'name' => 'PN Cookies Manager',
         'desc' => __('GDPR/CCPA cookie consent banner, cookie scanner and consent logs.', 'pn-cookies-manager'),
         'file' => 'pn-cookies-manager/pn-cookies-manager.php',
-        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960"><circle cx="480" cy="480" r="360" fill="#b45309"/><circle cx="350" cy="370" r="55" fill="#fff7ed"/><circle cx="590" cy="330" r="45" fill="#fff7ed"/><circle cx="520" cy="570" r="60" fill="#fff7ed"/><circle cx="330" cy="610" r="40" fill="#fff7ed"/></svg>',
+        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M480-80Q397-80 324-111.5 251-143 197-197 143-251 111.5-324 80-397 80-480q0-75 29-147 29-72 81-128.5 52-56.5 125-91 73-34.5 160-34.5 21 0 43 2 22 2 45 7-9 45 6 85 15 40 45 66.5 30 26.5 71.5 36.5 41.5 10 85.5-5-26 59 7.5 113 33.5 54 99.5 56 1 11 1.5 20.5.5 9.5.5 20.5 0 82-31.5 154.5-31.5 72.5-85.5 127-54 54.5-127 86Q563-80 480-80Zm-60-480q25 0 42.5-17.5Q480-595 480-620q0-25-17.5-42.5T420-680q-25 0-42.5 17.5T360-620q0 25 17.5 42.5T420-560Zm-80 200q25 0 42.5-17.5Q400-395 400-420q0-25-17.5-42.5T340-480q-25 0-42.5 17.5T280-420q0 25 17.5 42.5T340-360Zm260 40q17 0 28.5-11.5Q640-343 640-360q0-17-11.5-28.5T600-400q-17 0-28.5 11.5T560-360q0 17 11.5 28.5T600-320ZM480-160q122 0 216.5-84 94.5-84 103.5-214-50-22-78.5-60-28.5-38-38.5-85-77-11-132-66-55-55-68-132-80-2-140.5 29-60.5 31-101 79.5-40.5 48.5-61 105.5-20.5 57-20.5 107 0 133 93.5 226.5T480-160Zm0-324Z" fill="#803300"/></svg>',
         'settings' => 'admin.php?page=pn_cookies_manager_options',
       ],
       'pn-learning-manager' => [
         'name' => 'PN Learning Manager',
         'desc' => __('Online courses, lessons, quizzes and verifiable certificates (LMS).', 'pn-cookies-manager'),
         'file' => 'pn-learning-manager/pn-learning-manager.php',
-        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 960"><path d="M480 240C380 150 240 130 120 160v560c120-30 260-10 360 80 100-90 240-110 360-80V160c-120-30-260-10-360 80z" fill="#0e7490"/><path d="M480 240v560" stroke="#ecfeff" stroke-width="36"/></svg>',
+        'icon' => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82zM12 3 1 9l11 6 9-4.91V17h2V9L12 3z" fill="#16ecff"/></svg>',
         'settings' => 'admin.php?page=pn-learning-manager-options',
       ],
     ];
@@ -1838,8 +1798,7 @@ class PN_COOKIES_MANAGER_Settings
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-rp-btn pn-cookies-manager-tooltip"
             title="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>"
             aria-label="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>">
-            <span class="material-icons-outlined" aria-hidden="true">add</span>
-            <span class="pn-cookies-manager-rp-btn-label"><?php esc_html_e('Recommended plugins', 'pn-cookies-manager'); ?></span>
+            
             <?php if ($rp_badge_count > 0): ?>
               <span class="pn-cookies-manager-rp-badge"><?php echo (int) $rp_badge_count; ?></span>
             <?php endif; ?>
@@ -1848,30 +1807,29 @@ class PN_COOKIES_MANAGER_Settings
             accept=".json">
           <button type="button" id="pn-cookies-manager-settings-import"
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-tooltip"
-            title="<?php esc_attr_e('Import settings', 'pn-cookies-manager'); ?>">
+            title="<?php esc_attr_e('Import settings', 'pn-cookies-manager'); ?>" aria-label="<?php esc_attr_e('Import settings', 'pn-cookies-manager'); ?>">
             <span class="material-icons-outlined">file_upload</span>
           </button>
           <button type="button" id="pn-cookies-manager-settings-export"
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-tooltip"
-            title="<?php esc_attr_e('Export settings', 'pn-cookies-manager'); ?>">
+            title="<?php esc_attr_e('Export settings', 'pn-cookies-manager'); ?>" aria-label="<?php esc_attr_e('Export settings', 'pn-cookies-manager'); ?>">
             <span class="material-icons-outlined">file_download</span>
           </button>
           <button type="button" id="pn-cookies-manager-settings-save"
             class="pn-cookies-manager-btn pn-cookies-manager-btn-mini">
-            <?php esc_html_e('Save options', 'pn-cookies-manager'); ?>
+            <?php esc_html_e('Save', 'pn-cookies-manager'); ?>
           </button>
         </div>
       </div>
     </div>
 
     <!-- Recommended plugins popup -->
-    <div class="pn-cookies-manager-popup-overlay pn-cookies-manager-display-none-soft" style="z-index:1000000;"></div>
+    <div class="pn-cookies-manager-popup-overlay pn-cookies-manager-display-none-soft"></div>
     <div id="pn-cookies-manager-recommended-plugins"
-      class="pn-cookies-manager-popup pn-cookies-manager-popup-size-medium pn-cookies-manager-display-none-soft"
-      style="z-index:1000001;">
-      <div class="pn-cookies-manager-popup-content" style="padding:30px;">
-        <h3 style="margin:0 0 8px;"><?php esc_html_e('Recommended Plugins', 'pn-cookies-manager'); ?></h3>
-        <p style="color:#787c82;margin:0 0 20px;">
+      class="pn-cookies-manager-popup pn-cookies-manager-popup-size-medium pn-cookies-manager-display-none-soft">
+      <div class="pn-cookies-manager-popup-content pn-cookies-manager-p-30">
+        <h3><?php esc_html_e('Recommended Plugins', 'pn-cookies-manager'); ?></h3>
+        <p>
           <?php esc_html_e('Enhance your workflow with these companion plugins.', 'pn-cookies-manager'); ?>
         </p>
         <div class="pn-cookies-manager-rp-list">
