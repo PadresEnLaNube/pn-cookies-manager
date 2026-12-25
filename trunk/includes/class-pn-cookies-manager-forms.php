@@ -182,6 +182,98 @@ class PN_COOKIES_MANAGER_Forms {
     return $current_value;
   }
 
+  private static function pn_cookies_manager_upload_icon_for($pn_cookies_manager_attachment_id) {
+    $pn_cookies_manager_mime = (string) get_post_mime_type($pn_cookies_manager_attachment_id);
+    if (strpos($pn_cookies_manager_mime, 'video/') === 0) {
+      return 'movie';
+    }
+    if (strpos($pn_cookies_manager_mime, 'audio/') === 0) {
+      return 'audiotrack';
+    }
+    if (strpos($pn_cookies_manager_mime, 'image/') === 0) {
+      return 'image';
+    }
+    if ($pn_cookies_manager_mime === 'application/pdf') {
+      return 'picture_as_pdf';
+    }
+    return 'insert_drive_file';
+  }
+
+  private static function pn_cookies_manager_upload_item_html($pn_cookies_manager_attachment_id, $pn_cookies_manager_type) {
+    $pn_cookies_manager_attachment_id = (int) $pn_cookies_manager_attachment_id;
+    if (!$pn_cookies_manager_attachment_id) {
+      return '';
+    }
+    $pn_cookies_manager_name = get_the_title($pn_cookies_manager_attachment_id);
+    $pn_cookies_manager_file = get_attached_file($pn_cookies_manager_attachment_id);
+    if ($pn_cookies_manager_name === '' && $pn_cookies_manager_file) {
+      $pn_cookies_manager_name = basename($pn_cookies_manager_file);
+    }
+    if ($pn_cookies_manager_name === '') {
+      $pn_cookies_manager_name = basename((string) wp_get_attachment_url($pn_cookies_manager_attachment_id));
+    }
+    $pn_cookies_manager_size = '';
+    if ($pn_cookies_manager_file && file_exists($pn_cookies_manager_file)) {
+      $pn_cookies_manager_size = size_format(filesize($pn_cookies_manager_file));
+    }
+    /* translators: %s: File name. */
+    $pn_cookies_manager_remove_label = sprintf(__('Remove %s', 'pn-cookies-manager'), $pn_cookies_manager_name);
+    ob_start();
+    ?>
+      <div class="pn-cookies-manager-upload-item" data-pn-cookies-manager-upload-id="<?php echo esc_attr($pn_cookies_manager_attachment_id); ?>">
+        <span class="pn-cookies-manager-upload-item-icon">
+          <?php if ($pn_cookies_manager_type === 'image'): ?>
+            <?php echo wp_get_attachment_image($pn_cookies_manager_attachment_id, 'thumbnail', false, ['class' => 'pn-cookies-manager-upload-item-thumb', 'alt' => '']); ?>
+          <?php else: ?>
+            <i class="material-icons-outlined" aria-hidden="true"><?php echo esc_html(self::pn_cookies_manager_upload_icon_for($pn_cookies_manager_attachment_id)); ?></i>
+          <?php endif ?>
+        </span>
+        <span class="pn-cookies-manager-upload-item-meta">
+          <span class="pn-cookies-manager-upload-item-name"><?php echo esc_html($pn_cookies_manager_name); ?></span>
+          <?php if ($pn_cookies_manager_size !== ''): ?>
+            <span class="pn-cookies-manager-upload-item-size"><?php echo esc_html($pn_cookies_manager_size); ?></span>
+          <?php endif ?>
+        </span>
+        <button type="button" class="pn-cookies-manager-upload-remove pn-cookies-manager-tooltip" data-pn-cookies-manager-upload-remove title="<?php echo esc_attr($pn_cookies_manager_remove_label); ?>" aria-label="<?php echo esc_attr($pn_cookies_manager_remove_label); ?>"><i class="material-icons-outlined" aria-hidden="true">close</i></button>
+      </div>
+    <?php
+    return ob_get_clean();
+  }
+
+  private static function pn_cookies_manager_upload_field($pn_cookies_manager_input, $pn_cookies_manager_value, $pn_cookies_manager_type, $pn_cookies_manager_parent_block, $disabled = 0) {
+    $pn_cookies_manager_blocks = ['image' => 'images', 'video' => 'videos', 'audio' => 'audios', 'file' => 'files'];
+    $pn_cookies_manager_block = $pn_cookies_manager_blocks[$pn_cookies_manager_type];
+    $pn_cookies_manager_multiple = !empty($pn_cookies_manager_input['multiple']);
+    $pn_cookies_manager_labels = [
+      'image' => [__('Upload an image', 'pn-cookies-manager'), __('Upload images', 'pn-cookies-manager'), __('Edit image', 'pn-cookies-manager'), __('Edit images', 'pn-cookies-manager'), 'image'],
+      'video' => [__('Upload a video', 'pn-cookies-manager'), __('Upload videos', 'pn-cookies-manager'), __('Edit video', 'pn-cookies-manager'), __('Edit videos', 'pn-cookies-manager'), 'movie'],
+      'audio' => [__('Upload an audio file', 'pn-cookies-manager'), __('Upload audio files', 'pn-cookies-manager'), __('Edit audio', 'pn-cookies-manager'), __('Edit audios', 'pn-cookies-manager'), 'audiotrack'],
+      'file' => [__('Upload a file', 'pn-cookies-manager'), __('Upload files', 'pn-cookies-manager'), __('Edit file', 'pn-cookies-manager'), __('Edit files', 'pn-cookies-manager'), 'upload_file'],
+    ];
+    list($pn_cookies_manager_add_label, $pn_cookies_manager_add_label_multiple, $pn_cookies_manager_edit_label, $pn_cookies_manager_edit_label_multiple, $pn_cookies_manager_zone_icon) = $pn_cookies_manager_labels[$pn_cookies_manager_type];
+    $pn_cookies_manager_add_text = $pn_cookies_manager_multiple ? $pn_cookies_manager_add_label_multiple : $pn_cookies_manager_add_label;
+    $pn_cookies_manager_edit_text = $pn_cookies_manager_multiple ? $pn_cookies_manager_edit_label_multiple : $pn_cookies_manager_edit_label;
+    $pn_cookies_manager_has_value = !empty($pn_cookies_manager_value);
+    ?>
+      <div class="pn-cookies-manager-field pn-cookies-manager-<?php echo esc_attr($pn_cookies_manager_block); ?>-block pn-cookies-manager-upload<?php echo $disabled ? ' pn-cookies-manager-upload-disabled' : ''; ?>" data-pn-cookies-manager-upload-type="<?php echo esc_attr($pn_cookies_manager_type); ?>" data-pn-cookies-manager-upload-multiple="<?php echo $pn_cookies_manager_multiple ? 'true' : 'false'; ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?><?php echo $pn_cookies_manager_type === 'image' ? ' data-pn-cookies-manager-multiple="' . ($pn_cookies_manager_multiple ? 'true' : 'false') . '"' : ''; ?>>
+        <div class="pn-cookies-manager-upload-list pn-cookies-manager-<?php echo esc_attr($pn_cookies_manager_block); ?>">
+          <?php if ($pn_cookies_manager_has_value): ?>
+            <?php foreach (explode(',', $pn_cookies_manager_value) as $pn_cookies_manager_attachment_id): ?>
+              <?php echo self::pn_cookies_manager_upload_item_html($pn_cookies_manager_attachment_id, $pn_cookies_manager_type); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Item markup is built internally by the upload item renderer from escaped values. ?>
+            <?php endforeach ?>
+          <?php endif ?>
+        </div>
+        <div class="pn-cookies-manager-upload-zone pn-cookies-manager-<?php echo esc_attr($pn_cookies_manager_type); ?>-btn" role="button" tabindex="0" aria-label="<?php echo esc_attr($pn_cookies_manager_has_value ? $pn_cookies_manager_edit_text : $pn_cookies_manager_add_text); ?>" data-pn-cookies-manager-upload-add="<?php echo esc_attr($pn_cookies_manager_add_text); ?>" data-pn-cookies-manager-upload-edit="<?php echo esc_attr($pn_cookies_manager_edit_text); ?>">
+          <i class="material-icons-outlined pn-cookies-manager-upload-zone-icon" aria-hidden="true"><?php echo esc_html($pn_cookies_manager_zone_icon); ?></i>
+          <span class="pn-cookies-manager-upload-zone-label"><?php echo esc_html($pn_cookies_manager_has_value ? $pn_cookies_manager_edit_text : $pn_cookies_manager_add_text); ?></span>
+          <span class="pn-cookies-manager-upload-zone-hint"><?php echo esc_html($pn_cookies_manager_multiple ? __('Click to choose or drag and drop the files here', 'pn-cookies-manager') : __('Click to choose or drag and drop the file here', 'pn-cookies-manager')); ?></span>
+        </div>
+        <?php if (class_exists('PN_COOKIES_MANAGER_Data')) { PN_COOKIES_MANAGER_Data::pn_cookies_manager_loader(); } ?>
+        <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-display-none pn-cookies-manager-<?php echo esc_attr($pn_cookies_manager_type); ?>-input pn-cookies-manager-upload-value" type="text" value="<?php echo esc_attr($pn_cookies_manager_value); ?>"/>
+      </div>
+    <?php
+  }
+
   public static function pn_cookies_manager_input_builder($pn_cookies_manager_input, $pn_cookies_manager_type, $pn_cookies_manager_id = 0, $disabled = 0, $pn_cookies_manager_meta_array = 0, $pn_cookies_manager_array_index = 0) {
     // Get the current value using the new function
     $pn_cookies_manager_value = self::pn_cookies_manager_get_field_value($pn_cookies_manager_input['id'], $pn_cookies_manager_type, $pn_cookies_manager_id, $pn_cookies_manager_meta_array, $pn_cookies_manager_array_index, $pn_cookies_manager_input);
@@ -202,16 +294,39 @@ class PN_COOKIES_MANAGER_Forms {
         switch ($pn_cookies_manager_input['type']) {
           case 'file':
             if (!empty($pn_cookies_manager_input['upload'])) {
+              $pn_cookies_manager_upload_accept = !empty($pn_cookies_manager_input['accept']) ? $pn_cookies_manager_input['accept'] : '';
+              $pn_cookies_manager_upload_icon = 'cloud_upload';
+              $pn_cookies_manager_upload_label = __('Upload a file', 'pn-cookies-manager');
+              if (strpos($pn_cookies_manager_upload_accept, 'video') !== false) {
+                $pn_cookies_manager_upload_icon = 'movie';
+                $pn_cookies_manager_upload_label = __('Upload a video', 'pn-cookies-manager');
+              } elseif (strpos($pn_cookies_manager_upload_accept, 'audio') !== false) {
+                $pn_cookies_manager_upload_icon = 'audiotrack';
+                $pn_cookies_manager_upload_label = __('Upload an audio file', 'pn-cookies-manager');
+              } elseif (strpos($pn_cookies_manager_upload_accept, 'image') !== false) {
+                $pn_cookies_manager_upload_icon = 'image';
+                $pn_cookies_manager_upload_label = __('Upload an image', 'pn-cookies-manager');
+              }
+              $pn_cookies_manager_upload_is_disabled = ((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled);
               ?>
-                <input
-                  id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"
-                  name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"
-                  class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>"
-                  type="file"
-                  <?php echo (!empty($pn_cookies_manager_input['accept']) ? 'accept="' . esc_attr($pn_cookies_manager_input['accept']) . '"' : ''); ?>
-                  <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?>
-                  <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>
-                />
+                <div class="pn-cookies-manager-upload pn-cookies-manager-upload-raw<?php echo $pn_cookies_manager_upload_is_disabled ? ' pn-cookies-manager-upload-disabled' : ''; ?>" data-pn-cookies-manager-upload-type="raw">
+                  <div class="pn-cookies-manager-upload-list pn-cookies-manager-upload-raw-list"></div>
+                  <div class="pn-cookies-manager-upload-zone pn-cookies-manager-upload-raw-zone" role="button" tabindex="0" aria-label="<?php echo esc_attr($pn_cookies_manager_upload_label); ?>" data-pn-cookies-manager-upload-add="<?php echo esc_attr($pn_cookies_manager_upload_label); ?>" data-pn-cookies-manager-upload-edit="<?php esc_attr_e('Replace file', 'pn-cookies-manager'); ?>">
+                    <i class="material-icons-outlined pn-cookies-manager-upload-zone-icon" aria-hidden="true"><?php echo esc_html($pn_cookies_manager_upload_icon); ?></i>
+                    <span class="pn-cookies-manager-upload-zone-label"><?php echo esc_html($pn_cookies_manager_upload_label); ?></span>
+                    <span class="pn-cookies-manager-upload-zone-hint"><?php esc_html_e('Click to choose or drag and drop the file here', 'pn-cookies-manager'); ?><?php echo $pn_cookies_manager_upload_accept !== '' ? ' (' . esc_html($pn_cookies_manager_upload_accept) . ')' : ''; ?></span>
+                  </div>
+                  <?php if (class_exists('PN_COOKIES_MANAGER_Data')) { PN_COOKIES_MANAGER_Data::pn_cookies_manager_loader(); } ?>
+                  <input <?php echo !empty($pn_cookies_manager_input['label']) ? 'aria-label="' . esc_attr(wp_strip_all_tags($pn_cookies_manager_input['label'])) . '"' : ''; ?>
+                    id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"
+                    name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"
+                    class="pn-cookies-manager-field pn-cookies-manager-upload-native <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>"
+                    type="file"
+                    <?php echo (!empty($pn_cookies_manager_input['accept']) ? 'accept="' . esc_attr($pn_cookies_manager_input['accept']) . '"' : ''); ?>
+                    <?php echo ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : ''); ?>
+                    <?php echo ($pn_cookies_manager_upload_is_disabled ? 'disabled' : ''); ?>
+                  />
+                </div>
               <?php
             } else {
               ?>
@@ -228,7 +343,7 @@ class PN_COOKIES_MANAGER_Forms {
           case 'checkbox':
             ?>
               <label class="pn-cookies-manager-switch">
-                <input id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="<?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?> pn-cookies-manager-checkbox pn-cookies-manager-checkbox-switch pn-cookies-manager-field" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php checked( $pn_cookies_manager_value, 'on' ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
+                <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="<?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?> pn-cookies-manager-checkbox pn-cookies-manager-checkbox-switch pn-cookies-manager-field" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php checked( $pn_cookies_manager_value, 'on' ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
                 <span class="pn-cookies-manager-slider pn-cookies-manager-round"></span>
               </label>
             <?php
@@ -242,7 +357,7 @@ class PN_COOKIES_MANAGER_Forms {
                       <label for="<?php echo esc_attr($radio_option['id']); ?>">
                         <?php echo wp_kses_post(wp_specialchars_decode($radio_option['label'])); ?>
                         
-                        <input type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>"
+                        <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>"
                           id="<?php echo esc_attr($radio_option['id']); ?>"
                           name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>"
                           value="<?php echo esc_attr($radio_option['value']); ?>"
@@ -270,7 +385,7 @@ class PN_COOKIES_MANAGER_Forms {
                   <?php endif ?>
                 </div>
 
-                <input type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="pn-cookies-manager-input-range <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo (isset($pn_cookies_manager_input['pn_cookies_manager_max']) ? 'max=' . esc_attr($pn_cookies_manager_input['pn_cookies_manager_max']) : ''); ?> <?php echo (isset($pn_cookies_manager_input['pn_cookies_manager_min']) ? 'min=' . esc_attr($pn_cookies_manager_input['pn_cookies_manager_min']) : ''); ?> <?php echo (((array_key_exists('step', $pn_cookies_manager_input) && $pn_cookies_manager_input['step'] != '')) ? 'step="' . esc_attr($pn_cookies_manager_input['step']) . '"' : ''); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_input['button_text']) ? esc_attr($pn_cookies_manager_input['button_text']) : esc_attr($pn_cookies_manager_value)); ?>"/>
+                <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="pn-cookies-manager-input-range <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo (isset($pn_cookies_manager_input['pn_cookies_manager_max']) ? 'max=' . esc_attr($pn_cookies_manager_input['pn_cookies_manager_max']) : ''); ?> <?php echo (isset($pn_cookies_manager_input['pn_cookies_manager_min']) ? 'min=' . esc_attr($pn_cookies_manager_input['pn_cookies_manager_min']) : ''); ?> <?php echo (((array_key_exists('step', $pn_cookies_manager_input) && $pn_cookies_manager_input['step'] != '')) ? 'step="' . esc_attr($pn_cookies_manager_input['step']) . '"' : ''); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_input['button_text']) ? esc_attr($pn_cookies_manager_input['button_text']) : esc_attr($pn_cookies_manager_value)); ?>"/>
                 <h3 class="pn-cookies-manager-input-range-output"></h3>
               </div>
             <?php
@@ -303,7 +418,7 @@ class PN_COOKIES_MANAGER_Forms {
                 <div class="pn-cookies-manager-range-dual-container">
                   <div class="pn-cookies-manager-range-dual-track">
                     <div class="pn-cookies-manager-range-dual-progress" style="left: <?php echo esc_attr((($stored_min - $min_value) / ($max_value - $min_value)) * 100); ?>%; width: <?php echo esc_attr((($stored_max - $stored_min) / ($max_value - $min_value)) * 100); ?>%;"></div>
-                    <input type="range" 
+                    <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="range" 
                       class="pn-cookies-manager-input-range-dual pn-cookies-manager-input-range-dual-min" 
                       min="<?php echo esc_attr($min_value); ?>" 
                       max="<?php echo esc_attr($max_value); ?>" 
@@ -311,7 +426,7 @@ class PN_COOKIES_MANAGER_Forms {
                       value="<?php echo esc_attr($stored_min); ?>"
                       data-range="min"
                       <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?>>
-                    <input type="range" 
+                    <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="range" 
                       class="pn-cookies-manager-input-range-dual pn-cookies-manager-input-range-dual-max" 
                       min="<?php echo esc_attr($min_value); ?>" 
                       max="<?php echo esc_attr($max_value); ?>" 
@@ -357,12 +472,12 @@ class PN_COOKIES_MANAGER_Forms {
                 <div class="pn-cookies-manager-input-stars pn-cookies-manager-text-align-center pn-cookies-manager-pt-20">
                   <?php foreach (range(1, $pn_cookies_manager_stars) as $index => $star): ?>
                     <i class="material-icons-outlined pn-cookies-manager-input-star">
-                      <?php echo esc_html( ($index < intval($pn_cookies_manager_value)) ? 'star' : 'star_outlined' ); ?>
+                      <?php echo esc_html( ($index < intval($pn_cookies_manager_value)) ? 'star' : 'star_border' ); ?>
                     </i>
                   <?php endforeach ?>
                 </div>
 
-                <input type="number" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( ((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') ? 'disabled' : '') ); ?> id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="pn-cookies-manager-input-hidden-stars <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" min="1" max="<?php echo esc_attr($pn_cookies_manager_stars) ?>" value="<?php echo esc_attr($pn_cookies_manager_value); ?>">
+                <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="number" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( ((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') ? 'disabled' : '') ); ?> id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" class="pn-cookies-manager-input-hidden-stars <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" min="1" max="<?php echo esc_attr($pn_cookies_manager_stars) ?>" value="<?php echo esc_attr($pn_cookies_manager_value); ?>">
               </div>
             <?php
             break;
@@ -387,7 +502,7 @@ class PN_COOKIES_MANAGER_Forms {
             ?>
               <div class="pn-cookies-manager-password-checker">
                 <div class="pn-cookies-manager-password-input pn-cookies-manager-position-relative">
-                  <input id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true') ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true') ? '[]' : ''); ?>" <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true' ? 'multiple' : '') ); ?> class="pn-cookies-manager-field pn-cookies-manager-password-strength <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == 'true') ? 'required' : '') ); ?> <?php echo esc_attr( ((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') ? 'disabled' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_input['button_text']) ? esc_attr($pn_cookies_manager_input['button_text']) : esc_attr($pn_cookies_manager_value)); ?>" placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
+                  <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true') ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true') ? '[]' : ''); ?>" <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] == 'true' ? 'multiple' : '') ); ?> class="pn-cookies-manager-field pn-cookies-manager-password-strength <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == 'true') ? 'required' : '') ); ?> <?php echo esc_attr( ((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') ? 'disabled' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_input['button_text']) ? esc_attr($pn_cookies_manager_input['button_text']) : esc_attr($pn_cookies_manager_value)); ?>" placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
 
                   <a href="#" class="pn-cookies-manager-show-pass pn-cookies-manager-cursor-pointer pn-cookies-manager-display-none-soft">
                     <i class="material-icons-outlined pn-cookies-manager-font-size-20">visibility</i>
@@ -424,12 +539,12 @@ class PN_COOKIES_MANAGER_Forms {
             break;
           case 'color':
             ?>
-              <input id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_value) ? esc_attr($pn_cookies_manager_value) : '#000000'); ?>" placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
+              <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" type="<?php echo esc_attr($pn_cookies_manager_input['type']); ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> value="<?php echo (!empty($pn_cookies_manager_value) ? esc_attr($pn_cookies_manager_value) : '#000000'); ?>" placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
             <?php
             break;
           default:
             ?>
-              <input 
+              <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" 
                 <?php /* ID and name attributes */ ?>
                 id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" 
                 name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>"
@@ -467,7 +582,7 @@ class PN_COOKIES_MANAGER_Forms {
       case 'select':
         if (!empty($pn_cookies_manager_input['options']) && is_array($pn_cookies_manager_input['options'])) {
           ?>
-          <select 
+          <select aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" 
             id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" 
             name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" 
             class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>"
@@ -501,104 +616,32 @@ class PN_COOKIES_MANAGER_Forms {
         break;
       case 'textarea':
         ?>
-          <textarea id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?> class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>"><?php echo esc_textarea($pn_cookies_manager_value); ?></textarea>
+          <textarea aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']) . ((array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? '[]' : ''); ?>" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?> class="pn-cookies-manager-field <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" <?php echo esc_attr( ((array_key_exists('required', $pn_cookies_manager_input) && $pn_cookies_manager_input['required'] == true) ? 'required' : '') ); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo esc_attr( (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple'] ? 'multiple' : '') ); ?> placeholder="<?php echo (array_key_exists('placeholder', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['placeholder']) : ''); ?>"><?php echo esc_textarea($pn_cookies_manager_value); ?></textarea>
         <?php
         break;
       case 'button':
         ?>
           <div class="pn-cookies-manager-text-align-left">
-            <input type="button" value="<?php echo esc_attr($pn_cookies_manager_input['value']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="<?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : 'pn-cookies-manager-btn'; ?>" <?php echo (array_key_exists('onclick', $pn_cookies_manager_input) ? 'onclick="' . esc_attr($pn_cookies_manager_input['onclick']) . '"' : ''); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
+            <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="button" value="<?php echo esc_attr($pn_cookies_manager_input['value']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="<?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : 'pn-cookies-manager-btn'; ?>" <?php echo (array_key_exists('onclick', $pn_cookies_manager_input) ? 'onclick="' . esc_attr($pn_cookies_manager_input['onclick']) . '"' : ''); ?> <?php echo esc_attr( (((array_key_exists('disabled', $pn_cookies_manager_input) && $pn_cookies_manager_input['disabled'] == 'true') || $disabled) ? 'disabled' : '') ); ?> <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>/>
           </div>
         <?php
         break;
       case 'image':
-        ?>
-          <div class="pn-cookies-manager-field pn-cookies-manager-images-block" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?> data-pn-cookies-manager-multiple="<?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? 'true' : 'false'; ?>">
-            <?php if (!empty($pn_cookies_manager_value)): ?>
-              <div class="pn-cookies-manager-images">
-                <?php foreach (explode(',', $pn_cookies_manager_value) as $pn_cookies_manager_image): ?>
-                  <?php echo wp_get_attachment_image($pn_cookies_manager_image, 'medium'); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core returns escaped image markup. ?>
-                <?php endforeach ?>
-              </div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-image-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Edit images', 'pn-cookies-manager')) : esc_html(__('Edit image', 'pn-cookies-manager')); ?></a></div>
-            <?php else: ?>
-              <div class="pn-cookies-manager-images"></div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-image-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Add images', 'pn-cookies-manager')) : esc_html(__('Add image', 'pn-cookies-manager')); ?></a></div>
-            <?php endif ?>
-
-            <input id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-display-none pn-cookies-manager-image-input" type="text" value="<?php echo esc_attr($pn_cookies_manager_value); ?>"/>
-          </div>
-        <?php
+        self::pn_cookies_manager_upload_field($pn_cookies_manager_input, $pn_cookies_manager_value, 'image', $pn_cookies_manager_parent_block, $disabled);
         break;
       case 'video':
-        ?>
-        <div class="pn-cookies-manager-field pn-cookies-manager-videos-block" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-            <?php if (!empty($pn_cookies_manager_value)): ?>
-              <div class="pn-cookies-manager-videos">
-                <?php foreach (explode(',', $pn_cookies_manager_value) as $pn_cookies_manager_video): ?>
-                  <div class="pn-cookies-manager-video pn-cookies-manager-tooltip" title="<?php echo esc_attr(get_the_title($pn_cookies_manager_video)); ?>"><i class="dashicons dashicons-media-video"></i></div>
-                <?php endforeach ?>
-              </div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-video-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Edit videos', 'pn-cookies-manager')) : esc_html(__('Edit video', 'pn-cookies-manager')); ?></a></div>
-            <?php else: ?>
-              <div class="pn-cookies-manager-videos"></div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-video-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Add videos', 'pn-cookies-manager')) : esc_html(__('Add video', 'pn-cookies-manager')); ?></a></div>
-            <?php endif ?>
-
-            <input id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-display-none pn-cookies-manager-video-input" type="text" value="<?php echo esc_attr($pn_cookies_manager_value); ?>"/>
-          </div>
-        <?php
+        self::pn_cookies_manager_upload_field($pn_cookies_manager_input, $pn_cookies_manager_value, 'video', $pn_cookies_manager_parent_block, $disabled);
         break;
       case 'audio':
-        ?>
-          <div class="pn-cookies-manager-field pn-cookies-manager-audios-block" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-            <?php if (!empty($pn_cookies_manager_value)): ?>
-              <div class="pn-cookies-manager-audios">
-                <?php foreach (explode(',', $pn_cookies_manager_value) as $pn_cookies_manager_audio): ?>
-                  <div class="pn-cookies-manager-audio pn-cookies-manager-tooltip" title="<?php echo esc_attr(get_the_title($pn_cookies_manager_audio)); ?>"><i class="dashicons dashicons-media-audio"></i></div>
-                <?php endforeach ?>
-              </div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-audio-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Edit audios', 'pn-cookies-manager')) : esc_html(__('Edit audio', 'pn-cookies-manager')); ?></a></div>
-            <?php else: ?>
-              <div class="pn-cookies-manager-audios"></div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-audio-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Add audios', 'pn-cookies-manager')) : esc_html(__('Add audio', 'pn-cookies-manager')); ?></a></div>
-            <?php endif ?>
-
-            <input id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-display-none pn-cookies-manager-audio-input" type="text" value="<?php echo esc_attr($pn_cookies_manager_value); ?>"/>
-          </div>
-        <?php
+        self::pn_cookies_manager_upload_field($pn_cookies_manager_input, $pn_cookies_manager_value, 'audio', $pn_cookies_manager_parent_block, $disabled);
         break;
       case 'file':
-        ?>
-          <div class="pn-cookies-manager-field pn-cookies-manager-files-block" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-            <?php if (!empty($pn_cookies_manager_value)): ?>
-              <div class="pn-cookies-manager-files pn-cookies-manager-text-align-center">
-                <?php foreach (explode(',', $pn_cookies_manager_value) as $pn_cookies_manager_file): ?>
-                  <embed src="<?php echo esc_url(wp_get_attachment_url($pn_cookies_manager_file)); ?>" type="application/pdf" class="pn-cookies-manager-embed-file"/>
-                <?php endforeach ?>
-              </div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-file-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Edit files', 'pn-cookies-manager')) : esc_html(__('Edit file', 'pn-cookies-manager')); ?></a></div>
-            <?php else: ?>
-              <div class="pn-cookies-manager-files"></div>
-
-              <div class="pn-cookies-manager-text-align-center pn-cookies-manager-position-relative"><a href="#" class="pn-cookies-manager-btn pn-cookies-manager-btn-mini pn-cookies-manager-btn-mini pn-cookies-manager-file-btn"><?php echo (array_key_exists('multiple', $pn_cookies_manager_input) && $pn_cookies_manager_input['multiple']) ? esc_html(__('Add files', 'pn-cookies-manager')) : esc_html(__('Add file', 'pn-cookies-manager')); ?></a></div>
-            <?php endif ?>
-
-            <input id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-display-none pn-cookies-manager-file-input pn-cookies-manager-btn-mini" type="text" value="<?php echo esc_attr($pn_cookies_manager_value); ?>"/>
-          </div>
-        <?php
+        self::pn_cookies_manager_upload_field($pn_cookies_manager_input, $pn_cookies_manager_value, 'file', $pn_cookies_manager_parent_block, $disabled);
         break;
       case 'editor':
         ?>
           <div class="pn-cookies-manager-field" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-            <textarea id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-input pn-cookies-manager-width-100-percent pn-cookies-manager-wysiwyg"><?php echo esc_textarea( (empty($pn_cookies_manager_value)) ? (array_key_exists('placeholder', $pn_cookies_manager_input) ? $pn_cookies_manager_input['placeholder'] : '') : $pn_cookies_manager_value ); ?></textarea>
+            <textarea aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-input pn-cookies-manager-width-100-percent pn-cookies-manager-wysiwyg"><?php echo esc_textarea( (empty($pn_cookies_manager_value)) ? (array_key_exists('placeholder', $pn_cookies_manager_input) ? $pn_cookies_manager_input['placeholder'] : '') : $pn_cookies_manager_value ); ?></textarea>
           </div>
         <?php
         break;
@@ -796,7 +839,7 @@ class PN_COOKIES_MANAGER_Forms {
             </div>
 
             <div class="pn-cookies-manager-audio-transcription-result">
-              <textarea 
+              <textarea aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" 
                 id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" 
                 name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" 
                 class="pn-cookies-manager-field pn-cookies-manager-transcription-textarea <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" 
@@ -832,7 +875,7 @@ class PN_COOKIES_MANAGER_Forms {
         $tags_string = implode(', ', $tags_array);
         ?>
         <div class="pn-cookies-manager-tags-wrapper" <?php echo wp_kses_post($pn_cookies_manager_parent_block); ?>>
-          <input type="text" 
+          <input aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" type="text" 
             id="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" 
             name="<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" 
             class="pn-cookies-manager-field pn-cookies-manager-tags-input <?php echo array_key_exists('class', $pn_cookies_manager_input) ? esc_attr($pn_cookies_manager_input['class']) : ''; ?>" 
@@ -895,7 +938,7 @@ class PN_COOKIES_MANAGER_Forms {
           <?php endif; ?>
           <div class="pn-cookies-manager-mb-20">
             <label for="pn_cookies_manager_user_select_<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-mb-10 pn-cookies-manager-display-block"><?php esc_html_e('Select Users', 'pn-cookies-manager'); ?></label>
-            <select id="pn_cookies_manager_user_select_<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-select pn-cookies-manager-width-100-percent pn-cookies-manager-user-role-select" multiple size="10" data-role="<?php echo esc_attr($target_role); ?>" data-role-label="<?php echo esc_attr($role_label); ?>">
+            <select aria-label="<?php echo esc_attr((!empty($pn_cookies_manager_input['label']) ? wp_strip_all_tags((string) $pn_cookies_manager_input['label']) : (!empty($pn_cookies_manager_input['placeholder']) ? (string) $pn_cookies_manager_input['placeholder'] : (string) ($pn_cookies_manager_input['id'] ?? '')))); ?>" id="pn_cookies_manager_user_select_<?php echo esc_attr($pn_cookies_manager_input['id']); ?>" class="pn-cookies-manager-select pn-cookies-manager-width-100-percent pn-cookies-manager-user-role-select" multiple size="10" data-role="<?php echo esc_attr($target_role); ?>" data-role-label="<?php echo esc_attr($role_label); ?>">
               <?php foreach ($users as $user): $has_role = in_array((int) $user->ID, $role_user_ids, true); ?>
                 <option value="<?php echo esc_attr($user->ID); ?>" <?php if ( $has_role ) { echo ' data-has-role="true"'; } ?>><?php echo esc_html($user->display_name . ' (' . $user->user_email . ')'); ?><?php if ($has_role): ?> ✓<?php endif; ?></option>
               <?php endforeach; ?>

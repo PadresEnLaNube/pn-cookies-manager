@@ -160,7 +160,7 @@
     html += '<div class="pn-cookies-manager-settings-panel" id="pn-cookies-manager-preview-settings-panel">';
     html += '<div class="pn-cookies-manager-settings-panel-header">';
     html += '<h3 class="pn-cookies-manager-settings-panel-title">' + $('<span>').text(settingsText).html() + '</h3>';
-    html += '<button type="button" class="pn-cookies-manager-settings-panel-close pn-cookies-manager-preview-settings-close" aria-label="Close">&times;</button>';
+    html += '<button type="button" class="pn-cookies-manager-settings-panel-close pn-cookies-manager-preview-settings-close" aria-label="Close"><i class="material-icons-outlined" aria-hidden="true">close</i></button>';
     html += '</div>';
     html += '<div class="pn-cookies-manager-settings-panel-body">';
 

@@ -233,8 +233,9 @@
   font-weight:700;
 }
 .pn-cookies-manager-settings-panel-close{
-  background:none;
-  border:none;
+  background:transparent !important;
+  border:none !important;
+  box-shadow:none !important;
   font-size:24px;
   cursor:pointer;
   color:var(--pn-cookies-manager-banner-text-color, #333333);
@@ -245,6 +246,7 @@
 }
 .pn-cookies-manager-settings-panel-close:hover{
   opacity:1;
+  background:rgba(0,0,0,0.06) !important;
 }
 .pn-cookies-manager-settings-panel-body{
   flex:1;
@@ -608,6 +610,16 @@
 .pncm-iframe-placeholder p{
   margin:0;
 }
+/* A blocked iframe stays fully hidden until consent restores it.
+   Left rendered, the responsive-embed CSS (position:absolute;
+   inset:0 inside the embed wrapper) stretches the neutralised,
+   transparent iframe over the placeholder, where it swallows every
+   click meant for the placeholder's settings button - and clicks
+   inside an iframe never reach the page's delegated handlers.
+   reEnableScripts() removes this class when it restores the src. */
+.pncm-blocked-iframe{
+  display:none !important;
+}
 
 /* Utilities used by the banner template. Copied from the main
    stylesheet so the banner stays identical now that the common
@@ -693,6 +705,7 @@
    loaded after this sheet could inflate padding/font. A two-column grid
    with capped height keeps every button compact on phones. */
 .pn-cookies-manager-settings-panel button.pn-cookies-manager-settings-panel-close{
+  background:transparent !important;border:none !important;box-shadow:none !important;
   box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;
   padding:0;margin:0;flex:0 0 44px;font-size:24px;line-height:1;
   display:inline-flex;align-items:center;justify-content:center;

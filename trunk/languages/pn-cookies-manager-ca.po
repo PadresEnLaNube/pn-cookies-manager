@@ -2712,7 +2712,7 @@ msgid "Opt back in"
 msgstr "Tornar a participar"
 
 msgid "You %s on this site."
-msgstr "Vostè%sen aquest lloc."
+msgstr "Tu %s en aquest lloc."
 
 msgid ""
 "Apply recommended defaults? This will populate cookie presets and enable "
@@ -3756,3 +3756,156 @@ msgstr "Cookies funcionals"
 
 msgid "Cookies List"
 msgstr "Llista de cookies"
+
+#: includes/class-pn-cookies-manager-seasonal.php:138
+msgid "%s decoration"
+msgstr "Decoració de %s"
+
+#: includes/class-pn-cookies-manager-seasonal.php:143
+msgid "Always on"
+msgstr "Sempre activat"
+
+#: includes/class-pn-cookies-manager-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automàtic (en temporada)"
+
+#: includes/class-pn-cookies-manager-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automàtic el mostra de %1$s a %2$s. Sempre activat el mostra tot l'any. "
+"Desactivat no el mostra mai."
+
+#: includes/class-pn-cookies-manager-settings.php:311
+msgid "Banner preview"
+msgstr "Vista prèvia del bàner"
+
+#: includes/class-pn-cookies-manager-seasonal.php:80
+msgid "Christmas"
+msgstr "Nadal"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+#: includes/class-pn-cookies-manager-forms.php:317
+msgid "Click to choose or drag and drop the file here"
+msgstr "Fes clic per triar o arrossega i deixa anar el fitxer aquí"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+msgid "Click to choose or drag and drop the files here"
+msgstr "Fes clic per triar o arrossega i deixa anar els fitxers aquí"
+
+#: includes/class-pn-cookies-manager-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Àmbit de la decoració"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:295
+msgid "Generated Gutenberg blocks"
+msgstr "Blocs de Gutenberg generats"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:310
+msgid "Generated HTML code"
+msgstr "Codi HTML generat"
+
+#: includes/class-pn-cookies-manager-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-pn-cookies-manager-settings.php:1811
+msgid "Import settings file"
+msgstr "Importa el fitxer d'ajustaments"
+
+#: includes/class-pn-cookies-manager-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Interruptor principal de les decoracions de temporada d'aquest connector. "
+"Quan està activat, la decoració del període actual s'aplica automàticament "
+"en les seves dates. A sota també pots forçar una decoració tot l'any o "
+"desactivar un període."
+
+#: includes/class-pn-cookies-manager-seasonal.php:144
+msgid "Off"
+msgstr "Desactivat"
+
+#: includes/class-pn-cookies-manager-common.php:472
+msgid "Remove"
+msgstr "Eliminar"
+
+#: includes/class-pn-cookies-manager-forms.php:220
+msgid "Remove %s"
+msgstr "Treu %s"
+
+#: includes/class-pn-cookies-manager-forms.php:314
+msgid "Replace file"
+msgstr "Substitueix el fitxer"
+
+#: includes/class-pn-cookies-manager-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Decoracions de temporada"
+
+#: includes/class-pn-cookies-manager-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Només les pàgines de la suite"
+
+#: includes/class-pn-cookies-manager-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"«Només les pàgines de la suite» aplica les decoracions on aquesta suite "
+"mostra la seva pròpia interfície. «Tota la plataforma» les aplica a totes "
+"les pàgines públiques i d'administració del lloc, botons del tema inclosos. "
+"Activar-ho en qualsevol connector de la suite ho activa per a tota la "
+"plataforma."
+
+#: includes/class-pn-cookies-manager-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "La secció d'ajustaments sol·licitada no s'ha pogut trobar."
+
+#: includes/class-pn-cookies-manager-forms.php:251
+#: includes/class-pn-cookies-manager-forms.php:299
+msgid "Upload a file"
+msgstr "Puja un fitxer"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Upload a video"
+msgstr "Puja un vídeo"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+#: includes/class-pn-cookies-manager-forms.php:305
+msgid "Upload an audio file"
+msgstr "Puja un fitxer d'àudio"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+#: includes/class-pn-cookies-manager-forms.php:308
+msgid "Upload an image"
+msgstr "Puja una imatge"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+msgid "Upload audio files"
+msgstr "Puja fitxers d'àudio"
+
+#: includes/class-pn-cookies-manager-forms.php:251
+msgid "Upload files"
+msgstr "Pujar fitxers"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+msgid "Upload images"
+msgstr "Puja imatges"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+msgid "Upload videos"
+msgstr "Puja vídeos"
+
+#: includes/class-pn-cookies-manager-seasonal.php:124
+msgid "Whole platform"
+msgstr "Tota la plataforma"
+
+#: includes/class-pn-cookies-manager-ajax.php:109
+msgid "You are not authorized to perform this action."
+msgstr "No tens permís per fer aquesta acció."

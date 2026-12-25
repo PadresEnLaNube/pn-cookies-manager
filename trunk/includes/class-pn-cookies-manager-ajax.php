@@ -60,9 +60,9 @@ class PN_COOKIES_MANAGER_Ajax {
         foreach ($pn_cookies_manager_ajax_keys as $pn_cookies_manager_key) {
           if (strpos((string)$pn_cookies_manager_key['id'], '[]') !== false) {
             $pn_cookies_manager_clear_key = str_replace('[]', '', $pn_cookies_manager_key['id']);
-            // Variable variable: key comes from sanitize_key() — safe for dynamic var creation.
-            // Used by switch cases that reference form fields by name.
-            ${$pn_cookies_manager_clear_key} = $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
+            // Values live only in the key_value map: field ids are
+            // client-supplied, so they must never create local variables.
+            $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
 
             if (!empty($_POST[$pn_cookies_manager_clear_key])) {
               $unslashed_array = map_deep(wp_unslash($_POST[$pn_cookies_manager_clear_key]), 'sanitize_text_field');
@@ -83,10 +83,9 @@ class PN_COOKIES_MANAGER_Ajax {
                 $sanitized_array = array_map('intval', $sanitized_array);
               }
               $sanitized_array = array_values(array_unique($sanitized_array));
-              ${$pn_cookies_manager_clear_key} = $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = $sanitized_array;
+              $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = $sanitized_array;
             } else {
               // explicit empty array for multiple fields
-              ${$pn_cookies_manager_clear_key} = [];
               $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
             }
           } else {
@@ -99,7 +98,7 @@ class PN_COOKIES_MANAGER_Ajax {
                 $pn_cookies_manager_key['type'],
                 $pn_cookies_manager_key['field_config']
               ) : '';
-            ${$pn_cookies_manager_key['id']} = $pn_cookies_manager_key_value[$pn_cookies_manager_key['id']] = $pn_cookies_manager_key_id;
+            $pn_cookies_manager_key_value[$pn_cookies_manager_key['id']] = $pn_cookies_manager_key_id;
           }
         }
       }

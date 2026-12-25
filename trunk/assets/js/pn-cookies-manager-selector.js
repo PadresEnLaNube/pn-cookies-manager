@@ -31,7 +31,7 @@
             const wrapper = $('<div class="pn-cookies-manager-selector"></div>');
             const control = $('<div class="pn-cookies-manager-selector__control"></div>');
             const valueContainer = $('<div class="pn-cookies-manager-selector__value-container"></div>');
-            const input = $('<input type="text" class="pn-cookies-manager-selector__input" />');
+            const input = $('<input type="text" class="pn-cookies-manager-selector__input" aria-label="Select an option" />');
             const indicator = $('<span class="pn-cookies-manager-selector__indicator"><i class="material-icons-outlined pn-cookies-manager-selector__indicator-icon">keyboard_arrow_down</i></span>');
             
             valueContainer.append(input);
@@ -42,7 +42,7 @@
             
             if (this.options.searchable) {
                 const searchContainer = $('<div class="pn-cookies-manager-selector__search"></div>');
-                const searchInput = $('<input type="text" placeholder="Search..." />');
+                const searchInput = $('<input type="text" placeholder="Search..." aria-label="Search options" />');
                 searchContainer.append(searchInput);
                 this.menu.append(searchContainer);
                 this.searchInput = searchInput;

@@ -3726,3 +3726,155 @@ msgstr "Cookie funtzionalak"
 
 msgid "Cookies List"
 msgstr "Cookie zerrenda"
+
+#: includes/class-pn-cookies-manager-seasonal.php:138
+msgid "%s decoration"
+msgstr "%s dekorazioa"
+
+#: includes/class-pn-cookies-manager-seasonal.php:143
+msgid "Always on"
+msgstr "Beti aktibatuta"
+
+#: includes/class-pn-cookies-manager-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automatikoa (denboraldian)"
+
+#: includes/class-pn-cookies-manager-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automatikoak %1$s-tik %2$s-ra erakusten du. Beti aktibatuta aukerak urte "
+"osoan erakusten du. Desaktibatuta aukerak ez du inoiz erakusten."
+
+#: includes/class-pn-cookies-manager-settings.php:311
+msgid "Banner preview"
+msgstr "Banner-aren aurrebista"
+
+#: includes/class-pn-cookies-manager-seasonal.php:80
+msgid "Christmas"
+msgstr "Gabonak"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+#: includes/class-pn-cookies-manager-forms.php:317
+msgid "Click to choose or drag and drop the file here"
+msgstr "Egin klik aukeratzeko edo arrastatu eta jaregin fitxategia hemen"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+msgid "Click to choose or drag and drop the files here"
+msgstr "Egin klik aukeratzeko edo arrastatu eta jaregin fitxategiak hemen"
+
+#: includes/class-pn-cookies-manager-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Dekorazioaren esparrua"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:295
+msgid "Generated Gutenberg blocks"
+msgstr "Sortutako Gutenberg blokeak"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:310
+msgid "Generated HTML code"
+msgstr "Sortutako HTML kodea"
+
+#: includes/class-pn-cookies-manager-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-pn-cookies-manager-settings.php:1811
+msgid "Import settings file"
+msgstr "Inportatu ezarpenen fitxategia"
+
+#: includes/class-pn-cookies-manager-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Plugin honen sasoiko dekorazioetarako etengailu nagusia. Aktibatuta "
+"dagoenean, uneko aldiaren dekorazioa automatikoki aplikatzen da bere "
+"datetan. Behean dekorazio bat urte osoan behartu edo aldi bat itzali ere "
+"egin dezakezu."
+
+#: includes/class-pn-cookies-manager-seasonal.php:144
+msgid "Off"
+msgstr "Desaktibatuta"
+
+#: includes/class-pn-cookies-manager-common.php:472
+msgid "Remove"
+msgstr "Ezabatu"
+
+#: includes/class-pn-cookies-manager-forms.php:220
+msgid "Remove %s"
+msgstr "Kendu %s"
+
+#: includes/class-pn-cookies-manager-forms.php:314
+msgid "Replace file"
+msgstr "Ordeztu fitxategia"
+
+#: includes/class-pn-cookies-manager-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Sasoiko dekorazioak"
+
+#: includes/class-pn-cookies-manager-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Suiteko orriak soilik"
+
+#: includes/class-pn-cookies-manager-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Suiteko orriak soilik aukerak dekorazioak aplikatzen ditu suite honek bere "
+"interfazea erakusten duen lekuetan. Plataforma osoa aukerak guneko front-end"
+" eta administrazio-orri guztietan aplikatzen ditu, gaiaren botoiak barne. "
+"Suiteko edozein pluginetan aktibatzeak plataforma osorako aktibatzen du."
+
+#: includes/class-pn-cookies-manager-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "Eskatutako ezarpen-atala ezin izan da aurkitu."
+
+#: includes/class-pn-cookies-manager-forms.php:251
+#: includes/class-pn-cookies-manager-forms.php:299
+msgid "Upload a file"
+msgstr "Kargatu fitxategi bat"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Upload a video"
+msgstr "Kargatu bideo bat"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+#: includes/class-pn-cookies-manager-forms.php:305
+msgid "Upload an audio file"
+msgstr "Kargatu audio-fitxategi bat"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+#: includes/class-pn-cookies-manager-forms.php:308
+msgid "Upload an image"
+msgstr "Kargatu irudi bat"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+msgid "Upload audio files"
+msgstr "Kargatu audio-fitxategiak"
+
+#: includes/class-pn-cookies-manager-forms.php:251
+msgid "Upload files"
+msgstr "Kargatu fitxategiak"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+msgid "Upload images"
+msgstr "Kargatu irudiak"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+msgid "Upload videos"
+msgstr "Kargatu bideoak"
+
+#: includes/class-pn-cookies-manager-seasonal.php:124
+msgid "Whole platform"
+msgstr "Plataforma osoa"
+
+#: includes/class-pn-cookies-manager-ajax.php:109
+msgid "You are not authorized to perform this action."
+msgstr "Ez duzu ekintza hau egiteko baimenik."

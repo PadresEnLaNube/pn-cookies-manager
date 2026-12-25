@@ -18,7 +18,7 @@
 .pn-cookies-manager-settings-footer{position:fixed;bottom:0;left:160px;right:0;height:50px;background:#fff;z-index:99999;box-shadow:0 -2px 8px rgba(0,0,0,.08);border-top:1px solid #dcdcde;display:flex;align-items:center}
 body.folded .pn-cookies-manager-settings-footer{left:36px}
 @media screen and (max-width:960px){body.auto-fold .pn-cookies-manager-settings-footer{left:36px}}
-@media screen and (max-width:782px){.pn-cookies-manager-settings-footer{left:0;z-index:9989}.pn-cookies-manager-settings-footer-plugin-name{display:none}}
+@media screen and (max-width: 768px){.pn-cookies-manager-settings-footer{left:0;z-index:9989}.pn-cookies-manager-settings-footer-plugin-name{display:none}}
 .pn-cookies-manager-settings-footer-inner{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:1000px;margin:0 auto;padding:0 20px}
 .pn-cookies-manager-settings-footer-left{display:flex;align-items:center;gap:10px}
 .pn-cookies-manager-settings-footer-plugin-name{color:#1d2327;font-size:12px;font-weight:600}
@@ -85,7 +85,7 @@ body.folded .pn-cookies-manager-settings-footer{left:36px}
 /* Labelled Recommended plugins button in the settings footer */
 .pn-cookies-manager-settings-footer-icon-btn.pn-cookies-manager-rp-btn{width:auto;padding:0 10px;gap:4px}
 .pn-cookies-manager-rp-btn-label{font-size:12px;font-weight:600;white-space:nowrap}
-@media screen and (max-width:782px){.pn-cookies-manager-rp-btn-label{display:none}.pn-cookies-manager-settings-footer-icon-btn.pn-cookies-manager-rp-btn{width:34px;padding:0}}
+@media screen and (max-width: 768px){.pn-cookies-manager-rp-btn-label{display:none}.pn-cookies-manager-settings-footer-icon-btn.pn-cookies-manager-rp-btn{width:34px;padding:0}}
 /* Documentation / support links under the settings title */
 .pncm-settings-help-links{margin:-14px 0 24px;font-size:13px;color:#787c82}
 .pncm-settings-help-links a{text-decoration:none}
@@ -115,7 +115,7 @@ body.folded .pn-cookies-manager-settings-footer{left:36px}
 .pn-cookies-manager-settings-footer [class*="rp-badge"]{position:absolute;top:-5px;right:-5px;min-width:16px;height:16px;padding:0 4px;border-radius:999px;font-size:10px;line-height:16px;text-align:center}
 .pn-cookies-manager-settings-footer [id$="-save"],.pn-cookies-manager-settings-footer [id$="-save-settings"]{height:38px;padding:0 14px!important;white-space:nowrap;flex:0 0 auto;margin:0}
 .pn-cookies-manager-tooltip-box,.hostpn-tooltip-box{z-index:100002!important}
-@media (max-width:782px){
+@media (max-width: 768px){
 .pn-cookies-manager-settings-footer-inner,.pn-cookies-manager-settings-footer-content{padding:6px 8px;gap:6px}
 .pn-cookies-manager-settings-footer-plugin-name{display:none!important}
 .pn-cookies-manager-settings-footer-version{font-size:11px}
@@ -130,7 +130,7 @@ body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle lab
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle i.material-icons-outlined,body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle i.material-symbols-outlined{color:var(--pn-cookies-manager-color-main);font-size:24px!important;width:24px;height:24px;line-height:24px;vertical-align:middle}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle-content{border-left:2px solid var(--pn-cookies-manager-color-main);padding-left:18px}
 body.wp-admin .pn-cookies-manager-input-wrapper .pn-cookies-manager-p-10{padding:10px}
-@media (max-width:782px){
+@media (max-width: 768px){
  body.wp-admin .pn-cookies-manager-options-fields{padding-left:10px;padding-right:10px}
  body.wp-admin .pn-cookies-manager-section-wrapper{margin:0 0 4px;padding-left:0;padding-right:0}
  body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle{padding:16px 0}
@@ -149,7 +149,7 @@ body.wp-admin .pn-cookies-manager-options-fields{padding-left:10px!important;pad
 body.wp-admin .pn-cookies-manager-section-wrapper{margin:0 0 3px!important}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle{padding:7px 2px!important}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle-content{padding-left:12px}
-@media (max-width:782px){
+@media (max-width: 768px){
 .pn-cookies-manager-settings-footer-inner,.pn-cookies-manager-settings-footer-content{padding:3px 6px!important;gap:4px}
 body.wp-admin .pn-cookies-manager-options-fields{padding-left:4px!important;padding-right:4px!important}
 body.wp-admin .pn-cookies-manager-section-wrapper{margin:0 0 2px!important}
@@ -167,7 +167,7 @@ body.wp-admin .pn-cookies-manager-section-wrapper{margin:0!important}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle{padding:4px 2px!important}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle label{line-height:1.2!important}
 body.wp-admin .pn-cookies-manager-input-wrapper .pn-cookies-manager-p-10{padding:4px!important}
-@media (max-width:782px){
+@media (max-width: 768px){
 body.wp-admin .pn-cookies-manager-options-fields .pn-cookies-manager-btn,body.wp-admin .pn-cookies-manager-options-fields .pn-cookies-manager-btn-mini,body.wp-admin .pn-cookies-manager-options-fields .pn-cookies-manager-btn-small{min-height:36px!important;padding:5px 14px!important}
 body.wp-admin .pn-cookies-manager-section-wrapper{margin:0!important}
 body.wp-admin .pn-cookies-manager-section-wrapper>.pn-cookies-manager-toggle{padding:3px 0!important}

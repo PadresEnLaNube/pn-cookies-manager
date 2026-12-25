@@ -322,15 +322,55 @@ class PN_COOKIES_MANAGER_Script_Blocker {
 		$new_attributes = str_replace( $src, 'data-src="' . esc_url( $src_url ) . '"', $attributes );
 		$new_attributes .= ' data-consent-category="' . esc_attr( $category ) . '"';
 
+		// Mark the neutralised iframe so the stylesheet can keep it
+		// fully hidden while it is blocked. Left in the flow, the
+		// responsive-embed CSS stretches it over the whole embed
+		// wrapper (position:absolute; inset:0), on top of the
+		// placeholder below: the transparent iframe then swallows
+		// every click meant for the placeholder's settings button,
+		// and clicks inside an iframe never reach the page's
+		// delegated handlers. reEnableScripts() removes this class
+		// when it restores the iframe after consent.
+		if ( preg_match( '/class\s*=\s*"([^"]*)"/i', $new_attributes, $class_match ) ) {
+			$new_attributes = str_replace(
+				$class_match[0],
+				'class="' . $class_match[1] . ' pncm-blocked-iframe"',
+				$new_attributes
+			);
+		} elseif ( preg_match( "/class\\s*=\\s*'([^']*)'/i", $new_attributes, $class_match ) ) {
+			$new_attributes = str_replace(
+				$class_match[0],
+				"class='" . $class_match[1] . " pncm-blocked-iframe'",
+				$new_attributes
+			);
+		} else {
+			$new_attributes .= ' class="pncm-blocked-iframe"';
+		}
+
 		$placeholder_text = esc_html__(
 			'This content is blocked because you have not accepted the required cookies. Please update your cookie preferences to view this content.',
 			'pn-cookies-manager'
 		);
 
+		// Call to action: open the cookie settings panel. The button
+		// reuses the banner's own settings-button classes, so the
+		// existing delegated handler in the banner script
+		// (hide banner + showSettingsPanel()) opens the panel, and
+		// accepting the category there restores this iframe in place
+		// via reEnableScripts(). The label follows the text the admin
+		// configured for the banner settings button.
+		$settings_text = get_option( 'pn_cookies_manager_banner_settings_text', '' );
+		if ( ! is_string( $settings_text ) || '' === trim( $settings_text ) ) {
+			$settings_text = __( 'Cookie settings', 'pn-cookies-manager' );
+		}
+
 		$placeholder = '<div class="pncm-iframe-placeholder" data-consent-category="'
 			. esc_attr( $category )
-			. '" style="background:#f5f5f5;border:1px solid #ddd;padding:20px;text-align:center;min-height:200px;display:flex;align-items:center;justify-content:center;">'
+			. '" style="background:#f5f5f5;border:1px solid #ddd;padding:20px;text-align:center;min-height:200px;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;">'
 			. '<p style="margin:0;color:#666;">' . $placeholder_text . '</p>'
+			. '<button type="button" class="pn-cookies-manager-banner-btn pn-cookies-manager-banner-btn--settings pncm-iframe-placeholder-settings">'
+			. esc_html( $settings_text )
+			. '</button>'
 			. '</div>';
 
 		return $placeholder . '<iframe' . $new_attributes . '>';

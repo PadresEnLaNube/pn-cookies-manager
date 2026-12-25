@@ -292,7 +292,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 					<?php esc_html_e('Copy this code and paste it in WordPress Editor > Options (⋮) > Code editor.', 'pn-cookies-manager'); ?>
 				</p>
 				<div style="position:relative;">
-					<textarea id="pncm-gutenberg-output" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($gutenberg_content); ?></textarea>
+					<textarea id="pncm-gutenberg-output" aria-label="<?php esc_attr_e('Generated Gutenberg blocks', 'pn-cookies-manager'); ?>" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($gutenberg_content); ?></textarea>
 					<button type="button" class="button pncm-copy-btn" data-target="pncm-gutenberg-output" style="position:absolute;top:8px;right:8px;">
 						
 						<?php esc_html_e('Copy', 'pn-cookies-manager'); ?>
@@ -307,7 +307,7 @@ class PN_COOKIES_MANAGER_Cookie_Policy_Generator
 					<?php esc_html_e('Copy this raw HTML and paste it inside an HTML block in your page editor.', 'pn-cookies-manager'); ?>
 				</p>
 				<div style="position:relative;">
-					<textarea id="pncm-html-output" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($html_content); ?></textarea>
+					<textarea id="pncm-html-output" aria-label="<?php esc_attr_e('Generated HTML code', 'pn-cookies-manager'); ?>" readonly rows="18" style="width:100%;font-family:monospace;font-size:12px;padding:16px;border:1px solid #ddd;border-radius:8px;background:#f9f9f9;resize:vertical;"><?php echo esc_textarea($html_content); ?></textarea>
 					<button type="button" class="button pncm-copy-btn" data-target="pncm-html-output" style="position:absolute;top:8px;right:8px;">
 						
 						<?php esc_html_e('Copy', 'pn-cookies-manager'); ?>

@@ -469,6 +469,7 @@ class PN_COOKIES_MANAGER_Common {
 			'edit_files' => esc_html(__('Edit files', 'pn-cookies-manager')),
 			'select_file' => esc_html(__('Select file', 'pn-cookies-manager')),
 			'select_files' => esc_html(__('Select files', 'pn-cookies-manager')),
+			'upload_remove' => esc_html(__('Remove', 'pn-cookies-manager')),
 			'ordered_element' => esc_html(__('Ordered element', 'pn-cookies-manager')),
 			'select_option' => esc_html(__('Select option', 'pn-cookies-manager')),
 			'select_options' => esc_html(__('Select options', 'pn-cookies-manager')),
@@ -499,6 +500,11 @@ class PN_COOKIES_MANAGER_Common {
 
 		// Initialize selectors
 		PN_COOKIES_MANAGER_Selector::instance();
+		// Seasonal is instantiated while the enqueue hook is already
+		// running, so the callback it registers for that hook would
+		// never fire in this request; enqueue its stylesheet
+		// directly, the same way Common attaches the selector assets.
+		PN_COOKIES_MANAGER_Seasonal::instance()->enqueue_scripts(is_string($force) ? $force : '');
 	}
 
   public function pn_cookies_manager_body_classes($classes) {

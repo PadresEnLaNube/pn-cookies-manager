@@ -1,0 +1,4180 @@
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PN Cookies Manager\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-26 08:36+0000\n"
+"PO-Revision-Date: 2026-12-24 10:00+0100\n"
+"Last-Translator: Padres en la Nube\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: pn-cookies-manager\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.1; wp-6.9.1; php-8.3.28\n"
+
+#. 1: accepted count, 2: rejected count, 3: acceptance percentage
+#: includes/class-pn-cookies-manager-analytics.php:511
+#, php-format
+msgid "%1$s accepted / %2$s rejected (%3$s%%)"
+msgstr "%1$s acceptés / %2$s rejetés (%3$s%%)"
+
+#: includes/class-pn-cookies-manager-analytics.php:622
+msgid "%d consent log entries purged."
+msgstr "%d entrées du journal de consentement purgées."
+
+#: includes/class-pn-cookies-manager-ajax.php:662
+msgid "%d cookies imported successfully, %d skipped (already exist)."
+msgstr "%d cookies importés avec succès, %d ignorés (déjà existants)."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:122
+msgid "%d pages selected"
+msgstr "%d pages sélectionnées"
+
+#. %s: Field label or default text
+#: includes/class-pn-cookies-manager-validation.php:48
+#, php-format
+msgid "%s is required."
+msgstr "%s est requis."
+
+#: includes/class-pn-cookies-manager-ajax.php:153
+#, php-format
+msgid "%s role assigned to %d user(s) successfully."
+msgstr "Le rôle %s a été attribué à %d utilisateur(s) avec succès."
+
+#: includes/class-pn-cookies-manager-ajax.php:155
+#, php-format
+msgid "%s role removed from %d user(s) successfully."
+msgstr "Le rôle %s a été retiré à %d utilisateur(s) avec succès."
+
+#: includes/class-pn-cookies-manager-settings.php:266
+msgid "+ Add selected"
+msgstr "+ Ajouter la sélection"
+
+#: includes/class-pn-cookies-manager-settings.php:135
+#: includes/class-pn-cookies-manager-settings.php:167
+msgid "1 day"
+msgstr "1 jour"
+
+#: includes/class-pn-cookies-manager-settings.php:109
+msgid "1 minute"
+msgstr "1 minute"
+
+#: includes/class-pn-cookies-manager-settings.php:57
+#: includes/class-pn-cookies-manager-settings.php:65
+#: includes/class-pn-cookies-manager-settings.php:117
+#: includes/class-pn-cookies-manager-settings.php:129
+#: includes/class-pn-cookies-manager-scanner.php:473
+msgid "1 year"
+msgstr "1 an"
+
+#: includes/class-pn-cookies-manager-settings.php:155
+#: includes/class-pn-cookies-manager-scanner.php:462
+msgid "13 months"
+msgstr "13 mois"
+
+#: includes/class-pn-cookies-manager-settings.php:91
+#: includes/class-pn-cookies-manager-settings.php:97
+#: includes/class-pn-cookies-manager-scanner.php:424
+msgid "2 years"
+msgstr "2 ans"
+
+#: includes/class-pn-cookies-manager-settings.php:103
+msgid "24 hours"
+msgstr "24 heures"
+
+#: includes/class-pn-cookies-manager-settings.php:123
+msgid "30 minutes"
+msgstr "30 minutes"
+
+#: includes/class-pn-cookies-manager-scanner.php:412
+#: includes/class-pn-cookies-manager-scanner.php:436
+msgid "6 months"
+msgstr "6 mois"
+
+#: includes/class-pn-cookies-manager-settings.php:143
+#: includes/class-pn-cookies-manager-settings.php:149
+#: includes/class-pn-cookies-manager-settings.php:161
+#: includes/class-pn-cookies-manager-settings.php:173
+#: includes/class-pn-cookies-manager-settings.php:179
+#: includes/class-pn-cookies-manager-settings.php:185
+#: includes/class-pn-cookies-manager-settings.php:191
+msgid "90 days"
+msgstr "90 jours"
+
+#: includes/class-pn-cookies-manager-analytics.php:482
+#: includes/class-pn-cookies-manager-analytics.php:583
+msgid "Accept All"
+msgstr "Tout accepter"
+
+#: templates/pn-cookies-manager-banner.php:58
+#: includes/class-pn-cookies-manager-settings.php:641
+#: includes/public/class-pn-cookies-manager-public.php:104
+#: includes/admin/class-pn-cookies-manager-admin.php:83
+msgid "Accept all"
+msgstr "Tout accepter"
+
+#: includes/class-pn-cookies-manager-settings.php:704
+msgid "Accept button background"
+msgstr "Arrière-plan du bouton Accepter"
+
+#: includes/class-pn-cookies-manager-settings.php:640
+msgid "Accept button text"
+msgstr "Texte du bouton Accepter"
+
+#: includes/class-pn-cookies-manager-settings.php:713
+msgid "Accept button text color"
+msgstr "Couleur du texte du bouton Accepter"
+
+#. %d: number of "accept all" consent actions
+#: includes/class-pn-cookies-manager-analytics.php:565
+msgid "Accept: %d"
+msgstr "Accepter : %d"
+
+#: includes/class-pn-cookies-manager-forms.php:837
+msgid "Actions"
+msgstr "Actions"
+
+#: includes/class-pn-cookies-manager-settings.php:1378
+#: includes/class-pn-cookies-manager-settings.php:1430
+msgid "Activate"
+msgstr "Activer"
+
+#: includes/class-pn-cookies-manager-settings.php:1426
+msgid "Activating..."
+msgstr "Activation..."
+
+#: includes/class-pn-cookies-manager-settings.php:1373
+#: includes/class-pn-cookies-manager-settings.php:1429
+msgid "Active"
+msgstr "Actif"
+
+#: includes/class-pn-cookies-manager-forms.php:462
+msgid "Add audio"
+msgstr "Ajouter un audio"
+
+#: includes/class-pn-cookies-manager-forms.php:462
+msgid "Add audios"
+msgstr "Ajouter des audios"
+
+#: includes/class-pn-cookies-manager-forms.php:595
+msgid "Add element"
+msgstr "Ajouter un élément"
+
+#: includes/class-pn-cookies-manager-forms.php:483
+msgid "Add file"
+msgstr "Ajouter un fichier"
+
+#: includes/class-pn-cookies-manager-forms.php:483
+msgid "Add files"
+msgstr "Ajouter des fichiers"
+
+#: includes/class-pn-cookies-manager-forms.php:420
+msgid "Add image"
+msgstr "Ajouter une image"
+
+#: includes/class-pn-cookies-manager-forms.php:420
+msgid "Add images"
+msgstr "Ajouter des images"
+
+#: includes/class-pn-cookies-manager-forms.php:441
+msgid "Add video"
+msgstr "Ajouter une vidéo"
+
+#: includes/class-pn-cookies-manager-forms.php:441
+msgid "Add videos"
+msgstr "Ajouter des vidéos"
+
+#: includes/class-pn-cookies-manager-settings.php:966
+msgid "Advanced (default)"
+msgstr "Avancé (par défaut)"
+
+#: includes/class-pn-cookies-manager-settings.php:963
+msgid ""
+"Advanced: Tags load with denied state and update on consent (recommended). "
+"Basic: Tags are completely blocked until consent is given."
+msgstr ""
+"Avancé : les balises se chargent avec l'état refusé et se mettent à jour "
+"lors du consentement (recommandé). Basique : les balises sont complètement "
+"bloquées jusqu'à ce que le consentement soit donné."
+
+#: templates/pn-cookies-manager-banner.php:90
+#: includes/class-pn-cookies-manager-analytics.php:473
+#: includes/class-pn-cookies-manager-settings.php:830
+#: includes/admin/class-pn-cookies-manager-admin.php:76
+msgid "Advertising"
+msgstr "Publicité"
+
+#: includes/class-pn-cookies-manager-settings.php:919
+msgid "Advertising blocking patterns"
+msgstr "Motifs de blocage publicitaire"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:112
+msgid "Advertising Cookies"
+msgstr "Cookies publicitaires"
+
+#: includes/class-pn-cookies-manager-analytics.php:648
+msgid "All time"
+msgstr "Depuis toujours"
+
+#: includes/class-pn-cookies-manager-settings.php:258
+msgid "already added"
+msgstr "déjà ajouté"
+
+#: includes/class-pn-cookies-manager-settings.php:1115
+msgid "Alternative background color"
+msgstr "Couleur d'arrière-plan alternative"
+
+#: includes/class-pn-cookies-manager-settings.php:1125
+msgid "Alternative border color"
+msgstr "Couleur de bordure alternative"
+
+#: includes/class-pn-cookies-manager-settings.php:1105
+msgid "Alternative color"
+msgstr "Couleur alternative"
+
+#: includes/class-pn-cookies-manager-common.php:182
+msgid "An error has occurred. Please try again in a few minutes."
+msgstr "Une erreur s'est produite. Veuillez réessayer dans quelques minutes."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:105
+msgid "An error occurred during the scan."
+msgstr "Une erreur est survenue pendant l'analyse."
+
+#: templates/pn-cookies-manager-banner.php:80
+#: includes/class-pn-cookies-manager-analytics.php:220
+#: includes/class-pn-cookies-manager-analytics.php:221
+#: includes/class-pn-cookies-manager-analytics.php:471
+#: includes/class-pn-cookies-manager-settings.php:822
+#: includes/admin/class-pn-cookies-manager-admin.php:74
+msgid "Analytics"
+msgstr "Statistiques"
+
+#: includes/class-pn-cookies-manager-tutorial.php:163
+msgid "Analytics and performance cookies"
+msgstr "Cookies d'analyse et de performance"
+
+#: includes/class-pn-cookies-manager-settings.php:909
+msgid "Analytics blocking patterns"
+msgstr "Motifs de blocage d'analyse"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:104
+msgid "Analytics Cookies"
+msgstr "Cookies d'analyse"
+
+#: includes/class-pn-cookies-manager-analytics.php:634
+msgid "Analytics data has been cleared."
+msgstr "Les données d'analyse ont été effacées."
+
+#: includes/class-pn-cookies-manager-analytics.php:674
+msgid ""
+"Are you sure you want to delete all analytics data? This action cannot be "
+"undone."
+msgstr ""
+"Êtes-vous sûr de vouloir supprimer toutes les données d'analyse ? Cette "
+"action est irréversible."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:119
+msgid "Are you sure you want to delete this scan?"
+msgstr "Êtes-vous sûr de vouloir supprimer cette analyse ?"
+
+#: includes/class-pn-cookies-manager-settings.php:1419
+msgid ""
+"Are you sure you want to hide the banner image? You can re-enable it in "
+"System settings."
+msgstr ""
+"Êtes-vous sûr de vouloir masquer l'image de la bannière ? Vous pouvez la "
+"réactiver dans les réglages système."
+
+#: includes/class-pn-cookies-manager-analytics.php:696
+msgid "Are you sure you want to purge old consent log entries?"
+msgstr ""
+"Êtes-vous sûr de vouloir purger les anciennes entrées du journal de "
+"consentement ?"
+
+#: includes/class-pn-cookies-manager-forms.php:781
+#, php-format
+msgid "Assign %s Role"
+msgstr "Attribuer le rôle %s"
+
+#: includes/class-pn-cookies-manager-forms.php:310
+msgid "Atleast 8 Character"
+msgstr "Au moins 8 caractères"
+
+#: includes/class-pn-cookies-manager-tutorial.php:242
+#: includes/class-pn-cookies-manager-tutorial.php:282
+msgid "Back"
+msgstr "Retour"
+
+#: includes/class-pn-cookies-manager-settings.php:686
+msgid "Banner background color"
+msgstr "Couleur d'arrière-plan de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:507
+msgid "Banner layout"
+msgstr "Mise en page de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:618
+msgid "Banner message"
+msgstr "Message de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:484
+msgid "Banner Position"
+msgstr "Position de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:492
+msgid "Banner position"
+msgstr "Position de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:695
+msgid "Banner text color"
+msgstr "Couleur du texte de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:608
+msgid "Banner title"
+msgstr "Titre de la bannière"
+
+#: includes/class-pn-cookies-manager-settings.php:967
+msgid "Basic"
+msgstr "De base"
+
+#: assets/js/blocks/block.json:1
+msgctxt "block description"
+msgid "Display registered cookies organized by category."
+msgstr "Afficher les cookies enregistrés organisés par catégorie."
+
+#: assets/js/blocks/block.json:1
+msgctxt "block keyword"
+msgid "cookies"
+msgstr "cookies"
+
+#: assets/js/blocks/block.json:1
+msgctxt "block keyword"
+msgid "GDPR"
+msgstr "RGPD"
+
+#: assets/js/blocks/block.json:1
+msgctxt "block keyword"
+msgid "privacy"
+msgstr "confidentialité"
+
+#: includes/class-pn-cookies-manager-settings.php:901
+msgid "Block scripts and iframes from loading before user consent is given."
+msgstr ""
+"Bloquez le chargement des scripts et des iframes avant que le consentement "
+"de l'utilisateur ne soit donné."
+
+#: assets/js/blocks/block.json:1
+msgctxt "block title"
+msgid "Cookies List"
+msgstr "Liste des cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:334
+msgid "Blog Page"
+msgstr "Page du blog"
+
+#: includes/class-pn-cookies-manager-settings.php:389
+msgid "Blog Post"
+msgstr "Article de blog"
+
+#: includes/class-pn-cookies-manager-settings.php:569
+msgid "Border radius (px)"
+msgstr "Rayon de bordure (px)"
+
+#: includes/class-pn-cookies-manager-settings.php:455
+#: includes/class-pn-cookies-manager-settings.php:496
+msgid "Bottom"
+msgstr "Bas"
+
+#: includes/class-pn-cookies-manager-settings.php:360
+msgid "Cart Page"
+msgstr "Page du panier"
+
+#: includes/class-pn-cookies-manager-ajax.php:669
+#, php-format
+msgid "Categories affected: %s"
+msgstr "Catégories concernées : %s"
+
+#: includes/class-pn-cookies-manager-forms.php:818
+#: includes/class-pn-cookies-manager-scanner.php:591
+msgid "Category"
+msgstr "Catégorie"
+
+#: includes/class-pn-cookies-manager-analytics.php:496
+msgid "Category Acceptance Rates"
+msgstr "Taux d'acceptation par catégorie"
+
+#: includes/class-pn-cookies-manager-settings.php:528
+msgid "Center"
+msgstr "Centre"
+
+#: includes/class-pn-cookies-manager-settings.php:498
+msgid "Center (modal)"
+msgstr "Centre (modale)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:234
+msgid ""
+"Check our documentation or use the tooltips throughout the interface for "
+"guidance."
+msgstr ""
+"Consultez notre documentation ou utilisez les info-bulles présentes dans "
+"toute l'interface pour vous guider."
+
+#: includes/class-pn-cookies-manager-settings.php:362
+msgid "Checkout Page"
+msgstr "Page de paiement"
+
+#: includes/class-pn-cookies-manager-tutorial.php:127
+msgid "Choose banner position and layout"
+msgstr "Choisissez la position et la mise en page de la bannière"
+
+#: includes/class-pn-cookies-manager-forms.php:671
+msgid "Clear"
+msgstr "Effacer"
+
+#: includes/class-pn-cookies-manager-analytics.php:675
+msgid "Clear analytics data"
+msgstr "Effacer les données d'analyse"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:124
+msgid "Clear Selection"
+msgstr "Effacer la sélection"
+
+#: templates/pn-cookies-manager-banner.php:183
+msgid "Close"
+msgstr "Fermer"
+
+#: includes/class-pn-cookies-manager-settings.php:760
+msgid ""
+"Color of the floating cookie icon that lets users re-open cookie settings."
+msgstr ""
+"Couleur de l'icône flottante de cookie qui permet aux utilisateurs de "
+"rouvrir les réglages des cookies."
+
+#: includes/class-pn-cookies-manager-settings.php:677
+msgid "Colors"
+msgstr "Couleurs"
+
+#: includes/class-pn-cookies-manager-settings.php:922
+msgid ""
+"Comma-separated list of URL patterns to block for the Advertising category."
+msgstr ""
+"Liste de motifs d'URL séparés par des virgules à bloquer pour la catégorie "
+"Publicité."
+
+#: includes/class-pn-cookies-manager-settings.php:912
+msgid ""
+"Comma-separated list of URL patterns to block for the Analytics category."
+msgstr ""
+"Liste de motifs d'URL séparés par des virgules à bloquer pour la catégorie "
+"Analyse."
+
+#: includes/class-pn-cookies-manager-settings.php:942
+msgid ""
+"Comma-separated list of URL patterns to block for the Functional category "
+"(empty by default)."
+msgstr ""
+"Liste de motifs d'URL séparés par des virgules à bloquer pour la catégorie "
+"Fonctionnelle (vide par défaut)."
+
+#: includes/class-pn-cookies-manager-settings.php:932
+msgid ""
+"Comma-separated list of URL patterns to block for the Performance category."
+msgstr ""
+"Liste de motifs d'URL séparés par des virgules à bloquer pour la catégorie "
+"Performance."
+
+#: includes/class-pn-cookies-manager-settings.php:233
+msgid "Common cookies:"
+msgstr "Cookies courants :"
+
+#: includes/class-pn-cookies-manager-settings.php:512
+msgid "Compact box"
+msgstr "Boîte compacte"
+
+#. Description of the plugin
+msgid ""
+"Comprehensive cookie consent management with automated scanner, smart "
+"registry, and GDPR compliance. Scan, categorize, and manage cookies with an "
+"intuitive interface."
+msgstr ""
+"Gestion complète du consentement aux cookies avec scanner automatisé, "
+"registre intelligent et conformité au RGPD. Analysez, catégorisez et gérez "
+"les cookies avec une interface intuitive."
+
+#: includes/class-pn-cookies-manager-settings.php:892
+msgid ""
+"Configure preventive blocking of scripts and iframes before user consent. "
+"Scripts matching these patterns will be blocked until the user grants "
+"consent for the corresponding category."
+msgstr ""
+"Configurez le blocage préventif des scripts et des iframes avant le "
+"consentement de l'utilisateur. Les scripts correspondant à ces motifs seront"
+" bloqués jusqu'à ce que l'utilisateur accorde son consentement pour la "
+"catégorie correspondante."
+
+#: includes/class-pn-cookies-manager-settings.php:955
+msgid ""
+"Configure privacy compliance features including GPC support, regional "
+"defaults, and consent mode."
+msgstr ""
+"Configurez les fonctionnalités de conformité à la confidentialité, notamment"
+" la prise en charge du GPC, les valeurs par défaut régionales et le mode de "
+"consentement."
+
+#: includes/class-pn-cookies-manager-tutorial.php:124
+msgid ""
+"Configure the appearance and behavior of your cookie consent banner to match"
+" your website design."
+msgstr ""
+"Configurez l'apparence et le comportement de votre bannière de consentement "
+"aux cookies pour correspondre au design de votre site web."
+
+#: includes/class-pn-cookies-manager-settings.php:543
+msgid "Configure the appearance and styling of the banner."
+msgstr "Configurez l'apparence et le style de la bannière."
+
+#: includes/class-pn-cookies-manager-settings.php:431
+msgid "Configure the design and content of the cookie consent banner."
+msgstr ""
+"Configurez le design et le contenu de la bannière de consentement aux "
+"cookies."
+
+#: includes/class-pn-cookies-manager-settings.php:1067
+msgid "Configure the design of the plugin."
+msgstr "Configurez le design de l'extension."
+
+#: includes/class-pn-cookies-manager-settings.php:485
+msgid "Configure the position and layout of the cookie consent banner."
+msgstr ""
+"Configurez la position et la mise en page de la bannière de consentement aux"
+" cookies."
+
+#: includes/class-pn-cookies-manager-settings.php:444
+msgid ""
+"Configure the position of the floating cookie icon that reopens the banner."
+msgstr ""
+"Configurez la position de l'icône flottante de cookie qui rouvre la "
+"bannière."
+
+#: includes/class-pn-cookies-manager-settings.php:1020
+msgid "Configure the system settings."
+msgstr "Configurez les réglages du système."
+
+#: includes/class-pn-cookies-manager-common.php:219
+msgid "Connection error"
+msgstr "Erreur de connexion"
+
+#: includes/class-pn-cookies-manager-common.php:220
+msgid "Connection error: Could not connect to server"
+msgstr "Erreur de connexion : impossible de se connecter au serveur"
+
+#: includes/class-pn-cookies-manager-scanner.php:135
+msgid ""
+"Connects multiple page views by a user into a single session recording."
+msgstr ""
+"Relie plusieurs pages vues par un utilisateur en un seul enregistrement de "
+"session."
+
+#: includes/class-pn-cookies-manager-settings.php:1048
+msgid "Consent Analytics"
+msgstr "Statistiques de consentement"
+
+#: includes/class-pn-cookies-manager-settings.php:582
+msgid "Consent cookie duration (days)"
+msgstr "Durée du cookie de consentement (jours)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:193
+msgid "Consent log and audit trail"
+msgstr "Journal de consentement et piste d'audit"
+
+#: includes/class-pn-cookies-manager-analytics.php:682
+msgid "Consent Proof Log"
+msgstr "Journal de preuve de consentement"
+
+#: templates/pn-cookies-manager-banner.php:210
+#: includes/admin/class-pn-cookies-manager-admin.php:88
+msgid "Cookie"
+msgstr "Cookie"
+
+#: includes/class-pn-cookies-manager-settings.php:430
+msgid "Cookie Banner"
+msgstr "Bannière de cookies"
+
+#: includes/class-pn-cookies-manager-tutorial.php:118
+msgid "Cookie Banner Setup"
+msgstr "Configuration de la bannière de cookies"
+
+#: includes/class-pn-cookies-manager-tutorial.php:154
+msgid "Cookie Categories"
+msgstr "Catégories de cookies"
+
+#: includes/class-pn-cookies-manager-tutorial.php:95
+msgid "Cookie categorization and management"
+msgstr "Catégorisation et gestion des cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:855
+msgid "Cookie ID"
+msgstr "ID du cookie"
+
+#: includes/class-pn-cookies-manager-forms.php:815
+#: includes/class-pn-cookies-manager-shortcodes.php:156
+#: includes/class-pn-cookies-manager-shortcodes.php:164
+#: includes/class-pn-cookies-manager-scanner.php:588
+msgid "Cookie Name"
+msgstr "Nom du cookie"
+
+#: includes/class-pn-cookies-manager-settings.php:808
+msgid "Cookie Registry"
+msgstr "Registre des cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:777
+#: includes/class-pn-cookies-manager-settings.php:795
+msgid "Cookie Scanner"
+msgstr "Scanner de cookies"
+
+#: templates/pn-cookies-manager-banner.php:64
+#: templates/pn-cookies-manager-banner.php:254
+#: includes/class-pn-cookies-manager-settings.php:663
+#: includes/public/class-pn-cookies-manager-public.php:103
+#: includes/admin/class-pn-cookies-manager-admin.php:85
+msgid "Cookie settings"
+msgstr "Réglages des cookies"
+
+#: includes/class-pn-cookies-manager-forms.php:836
+msgid "Cookies Found"
+msgstr "Cookies trouvés"
+
+#: includes/class-pn-cookies-manager-settings.php:1198
+#: includes/class-pn-cookies-manager-settings.php:1199
+msgid "Cookies Manager"
+msgstr "Cookies Manager"
+
+#: includes/class-pn-cookies-manager-analytics.php:653
+msgid "Cookies Manager - Analytics"
+msgstr "Cookies Manager - Statistiques"
+
+#: includes/class-pn-cookies-manager-settings.php:819
+msgid ""
+"Cookies that enable enhanced functionality and personalization, such as "
+"language preferences or region."
+msgstr ""
+"Cookies qui permettent des fonctionnalités avancées et la personnalisation, "
+"telles que les préférences de langue ou de région."
+
+#: templates/pn-cookies-manager-banner.php:76
+#: includes/class-pn-cookies-manager-shortcodes.php:101
+#: includes/admin/class-pn-cookies-manager-admin.php:73
+msgid "Cookies that enable enhanced functionality and personalization."
+msgstr ""
+"Cookies qui permettent des fonctionnalités avancées et la personnalisation."
+
+#: includes/class-pn-cookies-manager-settings.php:823
+msgid ""
+"Cookies used to collect information about how visitors use the website, such"
+" as Google Analytics."
+msgstr ""
+"Cookies utilisés pour collecter des informations sur la façon dont les "
+"visiteurs utilisent le site web, tels que Google Analytics."
+
+#: templates/pn-cookies-manager-banner.php:81
+#: includes/class-pn-cookies-manager-shortcodes.php:105
+#: includes/admin/class-pn-cookies-manager-admin.php:74
+msgid ""
+"Cookies used to collect information about how visitors use the website."
+msgstr ""
+"Cookies utilisés pour collecter des informations sur la façon dont les "
+"visiteurs utilisent le site web."
+
+#: includes/class-pn-cookies-manager-settings.php:831
+msgid ""
+"Cookies used to deliver relevant ads and track ad campaign performance, such"
+" as Facebook Pixel."
+msgstr ""
+"Cookies utilisés pour diffuser des publicités pertinentes et suivre les "
+"performances des campagnes publicitaires, tels que Facebook Pixel."
+
+#: templates/pn-cookies-manager-banner.php:91
+#: includes/class-pn-cookies-manager-shortcodes.php:113
+#: includes/admin/class-pn-cookies-manager-admin.php:76
+msgid "Cookies used to deliver relevant ads and track campaign performance."
+msgstr ""
+"Cookies utilisés pour diffuser des publicités pertinentes et suivre les "
+"performances des campagnes."
+
+#: includes/class-pn-cookies-manager-settings.php:827
+msgid ""
+"Cookies used to monitor and improve the performance and speed of the "
+"website."
+msgstr ""
+"Cookies utilisés pour surveiller et améliorer les performances et la vitesse"
+" du site web."
+
+#: templates/pn-cookies-manager-banner.php:86
+#: includes/class-pn-cookies-manager-shortcodes.php:109
+#: includes/admin/class-pn-cookies-manager-admin.php:75
+msgid "Cookies used to monitor and improve website performance."
+msgstr ""
+"Cookies utilisés pour surveiller et améliorer les performances du site web."
+
+#: includes/class-pn-cookies-manager-common.php:205
+msgid "Copied"
+msgstr "Copié"
+
+#: includes/class-pn-cookies-manager-scanner.php:652
+msgid "Could not resolve the hostname to an IP address."
+msgstr "Impossible de résoudre le nom d'hôte en adresse IP."
+
+#: includes/class-pn-cookies-manager-settings.php:1269
+msgid "CRM, funnels, contact messages, WhatsApp & Instagram AI."
+msgstr "CRM, tunnels, messages de contact, IA WhatsApp et Instagram."
+
+#: includes/class-pn-cookies-manager-analytics.php:490
+#: includes/class-pn-cookies-manager-analytics.php:585
+msgid "Custom"
+msgstr "Personnalisé"
+
+#. %d: number of custom consent actions
+#: includes/class-pn-cookies-manager-analytics.php:573
+msgid "Custom: %d"
+msgstr "Personnalisé : %d"
+
+#: includes/class-pn-cookies-manager-tutorial.php:94
+msgid "Customizable cookie consent banner"
+msgstr "Bannière de consentement aux cookies personnalisable"
+
+#: includes/class-pn-cookies-manager-tutorial.php:126
+msgid "Customize colors, fonts and styles"
+msgstr "Personnalisez les couleurs, les polices et les styles"
+
+#: includes/class-pn-cookies-manager-settings.php:678
+msgid "Customize the banner color scheme."
+msgstr "Personnalisez le schéma de couleurs de la bannière."
+
+#: includes/class-pn-cookies-manager-settings.php:600
+msgid ""
+"Customize the banner texts. Leave empty to use the default translatable "
+"texts. If you enter a custom value, it will be displayed as-is and will not "
+"be translated."
+msgstr ""
+"Personnalisez les textes de la bannière. Laissez vide pour utiliser les "
+"textes traduisibles par défaut. Si vous saisissez une valeur personnalisée, "
+"elle sera affichée telle quelle et ne sera pas traduite."
+
+#: includes/class-pn-cookies-manager-analytics.php:529
+msgid "Daily Trend"
+msgstr "Tendance quotidienne"
+
+#: includes/class-pn-cookies-manager-forms.php:835
+msgid "Date & Time"
+msgstr "Date & heure"
+
+#: includes/class-pn-cookies-manager-analytics.php:695
+msgid "days"
+msgstr "jours"
+
+#: includes/class-pn-cookies-manager-settings.php:643
+msgid "Default: \"Accept all\" (translatable)."
+msgstr "Par défaut : « Tout accepter » (traduisible)."
+
+#: includes/class-pn-cookies-manager-settings.php:665
+msgid "Default: \"Cookie settings\" (translatable)."
+msgstr "Par défaut : « Réglages des cookies » (traduisible)."
+
+#: includes/class-pn-cookies-manager-settings.php:654
+msgid "Default: \"Reject all\" (translatable)."
+msgstr "Par défaut : « Tout rejeter » (traduisible)."
+
+#: includes/class-pn-cookies-manager-settings.php:621
+msgid "Default: \"We use cookies to improve your experience...\" (translatable)."
+msgstr ""
+"Par défaut : « Nous utilisons des cookies pour améliorer votre "
+"expérience... » (traduisible)."
+
+#: includes/class-pn-cookies-manager-settings.php:611
+msgid "Default: \"We use cookies\" (translatable)."
+msgstr "Par défaut : « Nous utilisons des cookies » (traduisible)."
+
+#: includes/class-pn-cookies-manager-forms.php:867
+#: includes/admin/class-pn-cookies-manager-admin.php:118
+msgid "Delete"
+msgstr "Supprimer"
+
+#: includes/class-pn-cookies-manager-settings.php:871
+msgid "Describe the purpose of this cookie."
+msgstr "Décrivez l'objectif de ce cookie."
+
+#: templates/pn-cookies-manager-banner.php:212
+#: includes/class-pn-cookies-manager-settings.php:870
+#: includes/class-pn-cookies-manager-shortcodes.php:158
+#: includes/class-pn-cookies-manager-shortcodes.php:170
+#: includes/admin/class-pn-cookies-manager-admin.php:90
+msgid "Description"
+msgstr "Description"
+
+#: includes/class-pn-cookies-manager-settings.php:542
+#: includes/class-pn-cookies-manager-settings.php:1066
+msgid "Design"
+msgstr "Design"
+
+#: includes/class-pn-cookies-manager-settings.php:552
+msgid "Display a dark overlay behind the banner to focus user attention."
+msgstr ""
+"Affichez un fond sombre derrière la bannière pour attirer l'attention de "
+"l'utilisateur."
+
+#: templates/pn-cookies-manager-banner.php:211
+#: includes/class-pn-cookies-manager-forms.php:817
+#: includes/class-pn-cookies-manager-settings.php:863
+#: includes/class-pn-cookies-manager-shortcodes.php:157
+#: includes/class-pn-cookies-manager-shortcodes.php:167
+#: includes/class-pn-cookies-manager-scanner.php:590
+#: includes/admin/class-pn-cookies-manager-admin.php:89
+msgid "Duration"
+msgstr "Durée"
+
+#: includes/class-pn-cookies-manager-settings.php:864
+msgid "e.g. 2 years, 30 days, session"
+msgstr "p. ex. 2 ans, 30 jours, session"
+
+#: includes/class-pn-cookies-manager-forms.php:458
+#: includes/class-pn-cookies-manager-common.php:194
+msgid "Edit audio"
+msgstr "Modifier l'audio"
+
+#: includes/class-pn-cookies-manager-forms.php:458
+#: includes/class-pn-cookies-manager-common.php:195
+msgid "Edit audios"
+msgstr "Modifier les audios"
+
+#: includes/class-pn-cookies-manager-tutorial.php:128
+msgid "Edit consent messages and button labels"
+msgstr "Modifiez les messages de consentement et les libellés des boutons"
+
+#: includes/class-pn-cookies-manager-forms.php:479
+#: includes/class-pn-cookies-manager-common.php:198
+msgid "Edit file"
+msgstr "Modifier le fichier"
+
+#: includes/class-pn-cookies-manager-forms.php:479
+#: includes/class-pn-cookies-manager-common.php:199
+msgid "Edit files"
+msgstr "Modifier les fichiers"
+
+#: includes/class-pn-cookies-manager-forms.php:416
+#: includes/class-pn-cookies-manager-common.php:186
+msgid "Edit image"
+msgstr "Modifier l'image"
+
+#: includes/class-pn-cookies-manager-forms.php:416
+#: includes/class-pn-cookies-manager-common.php:187
+msgid "Edit images"
+msgstr "Modifier les images"
+
+#: includes/class-pn-cookies-manager-forms.php:437
+#: includes/class-pn-cookies-manager-common.php:190
+msgid "Edit video"
+msgstr "Modifier la vidéo"
+
+#: includes/class-pn-cookies-manager-forms.php:437
+#: includes/class-pn-cookies-manager-common.php:191
+msgid "Edit videos"
+msgstr "Modifier les vidéos"
+
+#: includes/class-pn-cookies-manager-settings.php:1276
+msgid "Email campaigns, automations, SMTP and newsletter management."
+msgstr ""
+"Campagnes d'e-mailing, automatisations, SMTP et gestion de newsletter."
+
+#: includes/class-pn-cookies-manager-settings.php:1049
+msgid ""
+"Enable consent analytics to track user cookie preferences (accept, reject, "
+"custom). When disabled, consent clicks will not be recorded and the "
+"Analytics submenu will be hidden."
+msgstr ""
+"Activez les statistiques de consentement pour suivre les préférences de "
+"cookies des utilisateurs (accepter, rejeter, personnalisé). Lorsqu'elles "
+"sont désactivées, les clics de consentement ne seront pas enregistrés et le "
+"sous-menu Statistiques sera masqué."
+
+#: includes/class-pn-cookies-manager-settings.php:1039
+msgid ""
+"Enable Google Additional Consent Mode (v2). When active, the plugin will "
+"send consent signals (ad_storage, analytics_storage, ad_user_data, "
+"ad_personalization) to Google services based on user preferences."
+msgstr ""
+"Activez le mode de consentement supplémentaire de Google (v2). Lorsqu'il est"
+" actif, l'extension enverra des signaux de consentement (ad_storage, "
+"analytics_storage, ad_user_data, ad_personalization) aux services Google en "
+"fonction des préférences de l'utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:900
+msgid "Enable script blocking"
+msgstr "Activer le blocage des scripts"
+
+#: includes/class-pn-cookies-manager-settings.php:1351
+msgid "Enhance your workflow with these companion plugins."
+msgstr "Améliorez votre flux de travail avec ces extensions complémentaires."
+
+#: includes/class-pn-cookies-manager-tutorial.php:190
+msgid ""
+"Ensure your website meets GDPR and other privacy regulations with built-in "
+"compliance features."
+msgstr ""
+"Assurez-vous que votre site web respecte le RGPD et d'autres réglementations"
+" sur la confidentialité grâce aux fonctionnalités de conformité intégrées."
+
+#: includes/class-pn-cookies-manager-scanner.php:114
+msgid "Ensures data from subsequent visits is attributed to the same user."
+msgstr ""
+"Garantit que les données des visites ultérieures sont attribuées au même "
+"utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:1428
+msgid "Error activating plugin."
+msgstr "Erreur lors de l'activation de l'extension."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:120
+msgid "Error deleting scan."
+msgstr "Erreur lors de la suppression de l'analyse."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:109
+msgid "Error exporting scan results."
+msgstr "Erreur lors de l'exportation des résultats de l'analyse."
+
+#: includes/class-pn-cookies-manager-settings.php:1424
+msgid "Error exporting settings."
+msgstr "Erreur lors de l'export des réglages."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:111
+msgid "Error importing cookies to registry."
+msgstr "Erreur lors de l'importation des cookies dans le registre."
+
+#: includes/class-pn-cookies-manager-settings.php:1422
+msgid "Error importing settings."
+msgstr "Erreur lors de l'import des réglages."
+
+#: includes/class-pn-cookies-manager-common.php:218
+msgid "Error in transcription"
+msgstr "Erreur de transcription"
+
+#: includes/class-pn-cookies-manager-settings.php:1427
+msgid "Error installing plugin."
+msgstr "Erreur lors de l'installation de l'extension."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:121
+msgid "Error loading scan results."
+msgstr "Erreur lors du chargement des résultats de l'analyse."
+
+#: includes/class-pn-cookies-manager-common.php:224
+msgid "Error processing audio"
+msgstr "Erreur lors du traitement de l'audio"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:92
+msgid "Error saving options. Please try again."
+msgstr "Erreur lors de l'enregistrement des options. Veuillez réessayer."
+
+#: includes/class-pn-cookies-manager-common.php:212
+msgid "Error: Could not access microphone"
+msgstr "Erreur : impossible d'accéder au microphone"
+
+#: includes/class-pn-cookies-manager-scanner.php:334
+msgid "Essential cookie required for the website to function properly."
+msgstr "Cookie essentiel requis pour le bon fonctionnement du site web."
+
+#: includes/class-pn-cookies-manager-tutorial.php:162
+msgid "Essential cookies (always active)"
+msgstr "Cookies essentiels (toujours actifs)"
+
+#: includes/class-pn-cookies-manager-settings.php:815
+msgid ""
+"Essential cookies required for the website to function. These cannot be "
+"disabled by users."
+msgstr ""
+"Cookies essentiels requis pour le fonctionnement du site web. Ceux-ci ne "
+"peuvent pas être désactivés par les utilisateurs."
+
+#: templates/pn-cookies-manager-banner.php:71
+#: includes/class-pn-cookies-manager-shortcodes.php:97
+#: includes/admin/class-pn-cookies-manager-admin.php:72
+msgid ""
+"Essential cookies required for the website to function. These cannot be "
+"disabled."
+msgstr ""
+"Cookies essentiels requis pour le fonctionnement du site web. Ceux-ci ne "
+"peuvent pas être désactivés."
+
+#: includes/class-pn-cookies-manager-analytics.php:688
+#: includes/class-pn-cookies-manager-forms.php:802
+msgid "Export CSV"
+msgstr "Exporter en CSV"
+
+#: includes/class-pn-cookies-manager-settings.php:1332
+msgid "Export settings"
+msgstr "Exporter les réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:150
+msgid ""
+"Facebook Pixel cookie used to deliver, measure, and improve the relevance of"
+" ads."
+msgstr ""
+"Cookie Facebook Pixel utilisé pour diffuser, mesurer et améliorer la "
+"pertinence des publicités."
+
+#: includes/class-pn-cookies-manager-ajax.php:458
+msgid "Failed to delete scan."
+msgstr "Échec de la suppression de l'analyse."
+
+#: includes/class-pn-cookies-manager-ajax.php:390
+msgid "Failed to export scan results."
+msgstr "Échec de l'exportation des résultats de l'analyse."
+
+#: includes/class-pn-cookies-manager-tutorial.php:227
+msgid "Fine-tune settings as needed"
+msgstr "Ajustez les réglages selon vos besoins"
+
+#: includes/class-pn-cookies-manager-tutorial.php:245
+msgid "Finish Tutorial"
+msgstr "Terminer le tutoriel"
+
+#: includes/class-pn-cookies-manager-settings.php:513
+msgid "Floating card"
+msgstr "Carte flottante"
+
+#: includes/class-pn-cookies-manager-settings.php:511
+msgid "Full-width bar"
+msgstr "Barre pleine largeur"
+
+#: templates/pn-cookies-manager-banner.php:75
+#: includes/class-pn-cookies-manager-analytics.php:470
+#: includes/class-pn-cookies-manager-settings.php:818
+#: includes/admin/class-pn-cookies-manager-admin.php:73
+msgid "Functional"
+msgstr "Fonctionnel"
+
+#: includes/class-pn-cookies-manager-tutorial.php:165
+msgid "Functional and preference cookies"
+msgstr "Cookies fonctionnels et de préférence"
+
+#: includes/class-pn-cookies-manager-settings.php:939
+msgid "Functional blocking patterns"
+msgstr "Motifs de blocage fonctionnel"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:100
+msgid "Functional Cookies"
+msgstr "Cookies fonctionnels"
+
+#: includes/class-pn-cookies-manager-tutorial.php:96
+msgid "GDPR and privacy regulation compliance"
+msgstr "Conformité au RGPD et aux réglementations sur la confidentialité"
+
+#: includes/class-pn-cookies-manager-tutorial.php:184
+msgid "GDPR Compliance"
+msgstr "Conformité au RGPD"
+
+#: includes/class-pn-cookies-manager-tutorial.php:192
+msgid "GDPR-compliant consent mechanisms"
+msgstr "Mécanismes de consentement conformes au RGPD"
+
+#: includes/class-pn-cookies-manager-settings.php:1001
+msgid "Geolocation fallback"
+msgstr "Solution de repli de géolocalisation"
+
+#: includes/class-pn-cookies-manager-tutorial.php:103
+msgid "Get Started"
+msgstr "Commencer"
+
+#: includes/class-pn-cookies-manager-settings.php:992
+msgid "Global Privacy Control (GPC)"
+msgstr "Global Privacy Control (GPC)"
+
+#: includes/class-pn-cookies-manager-settings.php:174
+msgid ""
+"Google Ads conversion tracking cookie used to measure ad effectiveness after"
+" a user clicks an ad."
+msgstr ""
+"Cookie de suivi des conversions Google Ads utilisé pour mesurer l'efficacité"
+" des publicités après qu'un utilisateur a cliqué sur une publicité."
+
+#: includes/class-pn-cookies-manager-settings.php:144
+msgid "Google Ads cookie used to store and track conversions."
+msgstr "Cookie Google Ads utilisé pour stocker et suivre les conversions."
+
+#: includes/class-pn-cookies-manager-settings.php:98
+msgid "Google Analytics 4 cookie used to persist session state."
+msgstr ""
+"Cookie Google Analytics 4 utilisé pour conserver l'état de la session."
+
+#: includes/class-pn-cookies-manager-settings.php:92
+msgid ""
+"Google Analytics cookie used to distinguish unique users by assigning a "
+"randomly generated number."
+msgstr ""
+"Cookie Google Analytics utilisé pour distinguer les utilisateurs uniques en "
+"leur attribuant un numéro généré aléatoirement."
+
+#: includes/class-pn-cookies-manager-settings.php:104
+msgid ""
+"Google Analytics cookie used to distinguish users. Expires after 24 hours."
+msgstr ""
+"Cookie Google Analytics utilisé pour distinguer les utilisateurs. Expire "
+"après 24 heures."
+
+#: includes/class-pn-cookies-manager-settings.php:110
+msgid ""
+"Google Analytics cookie used to throttle request rate, limiting data "
+"collection on high traffic sites."
+msgstr ""
+"Cookie Google Analytics utilisé pour limiter le taux de requêtes, limitant "
+"la collecte de données sur les sites à fort trafic."
+
+#: includes/class-pn-cookies-manager-settings.php:962
+msgid "Google Consent Mode type"
+msgstr "Type de mode de consentement Google"
+
+#: includes/class-pn-cookies-manager-settings.php:1038
+msgid "Google Consent Mode v2"
+msgstr "Google Consent Mode v2"
+
+#: includes/class-pn-cookies-manager-settings.php:180
+msgid ""
+"Google Display & Video 360 cookie used to track conversions from display "
+"ads."
+msgstr ""
+"Cookie Google Display & Video 360 utilisé pour suivre les conversions issues"
+" des publicités display."
+
+#: includes/class-pn-cookies-manager-scanner.php:438
+msgid "Google Maps cookie for preferences and functionality."
+msgstr "Cookie Google Maps pour les préférences et les fonctionnalités."
+
+#: includes/class-pn-cookies-manager-settings.php:186
+msgid ""
+"Google Merchant Center cookie used to store and track conversion information"
+" for Shopping campaigns."
+msgstr ""
+"Cookie Google Merchant Center utilisé pour stocker et suivre les "
+"informations de conversion des campagnes Shopping."
+
+#: includes/class-pn-cookies-manager-settings.php:192
+msgid ""
+"Google Merchant Center cookie used to store click information from Google "
+"Shopping free listings."
+msgstr ""
+"Cookie Google Merchant Center utilisé pour stocker les informations de clic "
+"issues des annonces gratuites Google Shopping."
+
+#: includes/class-pn-cookies-manager-settings.php:561
+msgid ""
+"Hide cookie categories that have no cookies registered in the Cookie "
+"Registry."
+msgstr ""
+"Masquez les catégories de cookies qui n'ont aucun cookie enregistré dans le "
+"registre des cookies."
+
+#: includes/class-pn-cookies-manager-settings.php:560
+msgid "Hide empty categories"
+msgstr "Masquer les catégories vides"
+
+#: includes/class-pn-cookies-manager-settings.php:1227
+msgid "Hide image"
+msgstr "Masquer l'image"
+
+#: includes/class-pn-cookies-manager-scanner.php:121
+msgid ""
+"Holds current session data to ensure subsequent requests are attributed to "
+"the same session."
+msgstr ""
+"Conserve les données de la session en cours pour garantir que les requêtes "
+"ultérieures sont attribuées à la même session."
+
+#: includes/class-pn-cookies-manager-settings.php:313
+msgid "Home"
+msgstr "Accueil"
+
+#: includes/class-pn-cookies-manager-settings.php:522
+msgid "Horizontal alignment"
+msgstr "Alignement horizontal"
+
+#: includes/class-pn-cookies-manager-settings.php:465
+msgid "Horizontal position"
+msgstr "Position horizontale"
+
+#: includes/class-pn-cookies-manager-settings.php:523
+msgid "Horizontal position for compact box and floating card layouts."
+msgstr ""
+"Position horizontale pour les mises en page boîte compacte et carte "
+"flottante."
+
+#: includes/class-pn-cookies-manager-settings.php:118
+msgid ""
+"Hotjar cookie that ensures data from subsequent visits is attributed to the "
+"same user."
+msgstr ""
+"Cookie Hotjar qui garantit que les données des visites ultérieures sont "
+"attribuées au même utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:124
+msgid ""
+"Hotjar cookie that holds current session data to ensure subsequent requests "
+"are attributed to the same session."
+msgstr ""
+"Cookie Hotjar qui conserve les données de la session en cours pour garantir "
+"que les requêtes ultérieures sont attribuées à la même session."
+
+#: includes/class-pn-cookies-manager-settings.php:587
+msgid ""
+"How many days the user consent cookie is stored. The GDPR (via CNIL/EDPB "
+"guidelines) recommends a maximum of 13 months (~395 days). Default: 182 days"
+" (6 months)."
+msgstr ""
+"Pendant combien de jours le cookie de consentement de l'utilisateur est "
+"stocké. Le RGPD (via les recommandations de la CNIL et de l'EDPB) recommande"
+" un maximum de 13 mois (~395 jours). Par défaut : 182 jours (6 mois)."
+
+#: includes/class-pn-cookies-manager-settings.php:977
+msgid ""
+"How to handle consent defaults based on user region. Strict: all denied "
+"everywhere. Mixed: denied in EU/EEA, granted elsewhere. Lenient: all granted"
+" everywhere."
+msgstr ""
+"Comment gérer les valeurs de consentement par défaut selon la région de "
+"l'utilisateur. Strict : tout refusé partout. Mixte : refusé dans l'UE/EEE, "
+"accordé ailleurs. Indulgent : tout accordé partout."
+
+#: includes/class-pn-cookies-manager-settings.php:1002
+msgid "How to handle consent when user region cannot be detected."
+msgstr ""
+"Comment gérer le consentement lorsque la région de l'utilisateur ne peut pas"
+" être détectée."
+
+#. Author URI of the plugin
+msgid "https://padresenlanube.com/"
+msgstr "https://padresenlanube.com/"
+
+#. URI of the plugin
+msgid "https://padresenlanube.com/plugins/pn-cookies-manager/"
+msgstr "https://padresenlanube.com/plugins/pn-cookies-manager/"
+
+#: includes/class-pn-cookies-manager-scanner.php:464
+msgid "HubSpot form tracking cookie to identify visitors."
+msgstr "Cookie de suivi de formulaire HubSpot pour identifier les visiteurs."
+
+#: includes/class-pn-cookies-manager-settings.php:443
+msgid "Icon Position"
+msgstr "Position de l'icône"
+
+#: includes/class-pn-cookies-manager-settings.php:1059
+msgid ""
+"If you activate this option the plugin will remove all options on "
+"deactivation. Please, be careful. This process cannot be undone."
+msgstr ""
+"Si vous activez cette option, l'extension supprimera toutes les options lors"
+" de la désactivation. Veuillez faire attention. Ce processus ne peut pas "
+"être annulé."
+
+#: includes/class-pn-cookies-manager-settings.php:1327
+msgid "Import settings"
+msgstr "Importer les réglages"
+
+#: includes/class-pn-cookies-manager-forms.php:798
+#: includes/admin/class-pn-cookies-manager-admin.php:113
+msgid "Import to Registry"
+msgstr "Importer dans le registre"
+
+#: includes/class-pn-cookies-manager-tutorial.php:200
+msgid "Important:"
+msgstr "Important :"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:112
+msgid "Importing..."
+msgstr "Import en cours..."
+
+#: includes/class-pn-cookies-manager-settings.php:46
+msgid ""
+"Indicates when a user is logged in and who they are, for WordPress interface"
+" customization."
+msgstr ""
+"Indique quand un utilisateur est connecté et qui il est, pour la "
+"personnalisation de l'interface WordPress."
+
+#: includes/class-pn-cookies-manager-scanner.php:163
+msgid "Indicates when a user is logged in and who they are."
+msgstr "Indique quand un utilisateur est connecté et qui il est."
+
+#: includes/class-pn-cookies-manager-analytics.php:683
+msgid ""
+"Individual consent records for compliance proof. Data is hashed for privacy."
+msgstr ""
+"Enregistrements de consentement individuels pour preuve de conformité. Les "
+"données sont hachées pour la confidentialité."
+
+#: includes/class-pn-cookies-manager-settings.php:1383
+msgid "Install"
+msgstr "Installer"
+
+#: includes/class-pn-cookies-manager-settings.php:1425
+msgid "Installing..."
+msgstr "Installation..."
+
+#: includes/class-pn-cookies-manager-settings.php:1423
+msgid "Invalid JSON file."
+msgstr "Fichier JSON non valide."
+
+#: includes/class-pn-cookies-manager-ajax.php:127
+msgid "Invalid role specified."
+msgstr "Rôle spécifié invalide."
+
+#: includes/class-pn-cookies-manager-ajax.php:580
+msgid "Invalid scan ID."
+msgstr "ID d'analyse non valide."
+
+#: includes/class-pn-cookies-manager-validation.php:157
+msgid "Invalid selection format."
+msgstr "Format de sélection non valide."
+
+#: includes/class-pn-cookies-manager-common.php:215
+msgid "Invalid server response"
+msgstr "Réponse du serveur non valide"
+
+#: includes/class-pn-cookies-manager-common.php:214
+msgid "Invalid server response format"
+msgstr "Format de réponse du serveur non valide"
+
+#: includes/class-pn-cookies-manager-analytics.php:646
+msgid "Last 30 days"
+msgstr "30 derniers jours"
+
+#: includes/class-pn-cookies-manager-analytics.php:645
+msgid "Last 7 days"
+msgstr "7 derniers jours"
+
+#: includes/class-pn-cookies-manager-analytics.php:647
+msgid "Last 90 days"
+msgstr "90 derniers jours"
+
+#: includes/class-pn-cookies-manager-settings.php:469
+#: includes/class-pn-cookies-manager-settings.php:527
+msgid "Left"
+msgstr "Gauche"
+
+#: includes/class-pn-cookies-manager-settings.php:982
+msgid "Lenient - all granted"
+msgstr "Indulgent - tout accordé"
+
+#: includes/class-pn-cookies-manager-settings.php:1006
+msgid "Lenient - treat as granted"
+msgstr "Indulgent - considérer comme accordé"
+
+#: includes/class-pn-cookies-manager-tutorial.php:92
+msgid ""
+"Let us guide you through the main features of this cookie consent and GDPR "
+"compliance plugin."
+msgstr ""
+"Laissez-nous vous guider à travers les principales fonctionnalités de cette "
+"extension de consentement aux cookies et de conformité au RGPD."
+
+#: includes/class-pn-cookies-manager-settings.php:632
+msgid "Link to your privacy policy page."
+msgstr "Lien vers votre page de politique de confidentialité."
+
+#: includes/class-pn-cookies-manager-settings.php:162
+msgid ""
+"LinkedIn cookie used for tracking conversions and retargeting from LinkedIn "
+"ad campaigns."
+msgstr ""
+"Cookie LinkedIn utilisé pour suivre les conversions et le reciblage des "
+"campagnes publicitaires LinkedIn."
+
+#: includes/class-pn-cookies-manager-settings.php:317
+msgid "Login Page"
+msgstr "Page de connexion"
+
+#: includes/class-pn-cookies-manager-settings.php:319
+msgid "Lost Password"
+msgstr "Mot de passe perdu"
+
+#: includes/class-pn-cookies-manager-forms.php:298
+msgid "Lowercase & Uppercase"
+msgstr "Minuscules et majuscules"
+
+#: includes/class-pn-cookies-manager-scanner.php:475
+msgid "Mailchimp form cookie for newsletter subscriptions."
+msgstr "Cookie de formulaire Mailchimp pour les inscriptions à la newsletter."
+
+#: includes/class-pn-cookies-manager-settings.php:1085
+msgid "Main background color"
+msgstr "Couleur d'arrière-plan principale"
+
+#: includes/class-pn-cookies-manager-settings.php:1135
+msgid "Main blue color"
+msgstr "Couleur bleue principale"
+
+#: includes/class-pn-cookies-manager-settings.php:1095
+msgid "Main border color"
+msgstr "Couleur de bordure principale"
+
+#: includes/class-pn-cookies-manager-settings.php:1075
+msgid "Main color"
+msgstr "Couleur principale"
+
+#: includes/class-pn-cookies-manager-settings.php:1145
+msgid "Main grey color"
+msgstr "Couleur grise principale"
+
+#: includes/class-pn-cookies-manager-settings.php:1160
+msgid "Manage user role assignments for this plugin."
+msgstr "Gérer les attributions de rôles utilisateur pour cette extension."
+
+#: includes/class-pn-cookies-manager-settings.php:1087
+msgid "Maps to --pn-cookies-manager-bg-color-main"
+msgstr "Correspond à --pn-cookies-manager-bg-color-main"
+
+#: includes/class-pn-cookies-manager-settings.php:1117
+msgid "Maps to --pn-cookies-manager-bg-color-main-alt"
+msgstr "Correspond à --pn-cookies-manager-bg-color-main-alt"
+
+#: includes/class-pn-cookies-manager-settings.php:1097
+msgid "Maps to --pn-cookies-manager-border-color-main"
+msgstr "Correspond à --pn-cookies-manager-border-color-main"
+
+#: includes/class-pn-cookies-manager-settings.php:1127
+msgid "Maps to --pn-cookies-manager-border-color-main-alt"
+msgstr "Correspond à --pn-cookies-manager-border-color-main-alt"
+
+#: includes/class-pn-cookies-manager-settings.php:1077
+msgid "Maps to --pn-cookies-manager-color-main"
+msgstr "Correspond à --pn-cookies-manager-color-main"
+
+#: includes/class-pn-cookies-manager-settings.php:1107
+msgid "Maps to --pn-cookies-manager-color-main-alt"
+msgstr "Correspond à --pn-cookies-manager-color-main-alt"
+
+#: includes/class-pn-cookies-manager-settings.php:1137
+msgid "Maps to --pn-cookies-manager-color-main-blue"
+msgstr "Correspond à --pn-cookies-manager-color-main-blue"
+
+#: includes/class-pn-cookies-manager-settings.php:1147
+msgid "Maps to --pn-cookies-manager-color-main-grey"
+msgstr "Correspond à --pn-cookies-manager-color-main-grey"
+
+#: includes/class-pn-cookies-manager-tutorial.php:164
+msgid "Marketing and advertising cookies"
+msgstr "Cookies marketing et publicitaires"
+
+#: includes/class-pn-cookies-manager-settings.php:168
+msgid ""
+"Microsoft Bing Ads / UET cookie used to track visitors across websites for "
+"ad personalization."
+msgstr ""
+"Cookie Microsoft Bing Ads / UET utilisé pour suivre les visiteurs sur les "
+"sites web à des fins de personnalisation publicitaire."
+
+#: includes/class-pn-cookies-manager-settings.php:136
+msgid ""
+"Microsoft Clarity cookie that connects multiple page views by a user into a "
+"single session recording."
+msgstr ""
+"Cookie Microsoft Clarity qui relie plusieurs pages vues par un utilisateur "
+"en un seul enregistrement de session."
+
+#: includes/class-pn-cookies-manager-settings.php:130
+msgid ""
+"Microsoft Clarity cookie that persists the Clarity User ID and preferences."
+msgstr ""
+"Cookie Microsoft Clarity qui conserve l'ID utilisateur Clarity et les "
+"préférences."
+
+#: includes/class-pn-cookies-manager-settings.php:981
+msgid "Mixed - EU denied, rest granted"
+msgstr "Mixte - refusé dans l'UE, accordé ailleurs"
+
+#: includes/class-pn-cookies-manager-tutorial.php:228
+msgid "Monitor consent rates and user preferences"
+msgstr ""
+"Surveillez les taux de consentement et les préférences des utilisateurs"
+
+#: includes/class-pn-cookies-manager-forms.php:543
+#: includes/class-pn-cookies-manager-forms.php:578
+msgid "Move down"
+msgstr "Déplacer vers le bas"
+
+#: includes/class-pn-cookies-manager-forms.php:539
+#: includes/class-pn-cookies-manager-forms.php:574
+msgid "Move up"
+msgstr "Déplacer vers le haut"
+
+#: includes/class-pn-cookies-manager-settings.php:364
+msgid "My Account Page"
+msgstr "Page Mon compte"
+
+#: templates/pn-cookies-manager-banner.php:70
+#: includes/class-pn-cookies-manager-settings.php:814
+#: includes/admin/class-pn-cookies-manager-admin.php:72
+msgid "Necessary"
+msgstr "Nécessaire"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:96
+msgid "Necessary Cookies"
+msgstr "Cookies nécessaires"
+
+#: includes/class-pn-cookies-manager-tutorial.php:233
+msgid "Need help?"
+msgstr "Besoin d’aide ?"
+
+#: includes/class-pn-cookies-manager-tutorial.php:285
+msgid "Next"
+msgstr "Suivant"
+
+#: includes/class-pn-cookies-manager-forms.php:1092
+msgid "No"
+msgstr "Non"
+
+#: includes/class-pn-cookies-manager-common.php:213
+msgid "No audio to transcribe"
+msgstr "Aucun audio à transcrire"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:106
+msgid "No cookies found."
+msgstr "Aucun cookie trouvé."
+
+#: templates/pn-cookies-manager-banner.php:228
+#: includes/class-pn-cookies-manager-shortcodes.php:179
+#: includes/admin/class-pn-cookies-manager-admin.php:91
+msgid "No cookies registered in this category."
+msgstr "Aucun cookie enregistré dans cette catégorie."
+
+#: includes/class-pn-cookies-manager-ajax.php:595
+msgid "No cookies to import."
+msgstr "Aucun cookie à importer."
+
+#: includes/class-pn-cookies-manager-ajax.php:291
+msgid "No cookies to save."
+msgstr "Aucun cookie à enregistrer."
+
+#: includes/class-pn-cookies-manager-analytics.php:536
+msgid "No data recorded yet."
+msgstr "Aucune donnée enregistrée pour le moment."
+
+#: includes/class-pn-cookies-manager-shortcodes.php:171
+msgid "No description available"
+msgstr "Aucune description disponible"
+
+#: includes/class-pn-cookies-manager-forms.php:111
+msgid "No file found"
+msgstr "Aucun fichier trouvé"
+
+#: includes/class-pn-cookies-manager-forms.php:1084
+msgid "No file uploaded"
+msgstr "Aucun fichier téléversé"
+
+#: includes/class-pn-cookies-manager-forms.php:1174
+msgid "No images uploaded"
+msgstr "Aucune image téléversée"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:107
+msgid "No scan results to export."
+msgstr "Aucun résultat d'analyse à exporter."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:108
+msgid "No scan results to import. Please run a scan first."
+msgstr ""
+"Aucun résultat d'analyse à importer. Veuillez d'abord lancer une analyse."
+
+#: includes/class-pn-cookies-manager-forms.php:876
+#: includes/admin/class-pn-cookies-manager-admin.php:116
+msgid "No scans found. Start your first scan!"
+msgstr "Aucune analyse trouvée. Lancez votre première analyse !"
+
+#: includes/class-pn-cookies-manager-common.php:217
+msgid "No transcription received from server"
+msgstr "Aucune transcription reçue du serveur"
+
+#: includes/class-pn-cookies-manager-ajax.php:263
+#: includes/class-pn-cookies-manager-ajax.php:335
+msgid "No URLs provided for scanning."
+msgstr "Aucune URL fournie pour l'analyse."
+
+#: includes/class-pn-cookies-manager-forms.php:769
+#, php-format
+msgid "No users currently have the %s role."
+msgstr "Aucun utilisateur n’a actuellement le rôle %s."
+
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Number (0-9)"
+msgstr "Nombre (0-9)"
+
+#. %s: Minimum allowed number value
+#: includes/class-pn-cookies-manager-validation.php:93
+#, php-format
+msgid "Number must be at least %s."
+msgstr "Le nombre doit être au moins de %s."
+
+#. %s: Maximum allowed number value
+#: includes/class-pn-cookies-manager-validation.php:103
+#, php-format
+msgid "Number must be at most %s."
+msgstr "Le nombre doit être au plus de %s."
+
+#: includes/class-pn-cookies-manager-forms.php:536
+#: includes/class-pn-cookies-manager-forms.php:571
+msgid "Order element"
+msgstr "Élément de commande"
+
+#: includes/class-pn-cookies-manager-common.php:202
+msgid "Ordered element"
+msgstr "Élément ordonné"
+
+#: includes/class-pn-cookies-manager-tutorial.php:160
+msgid ""
+"Organize cookies into categories and let users choose which types they want "
+"to accept."
+msgstr ""
+"Organisez les cookies en catégories et laissez les utilisateurs choisir les "
+"types qu'ils souhaitent accepter."
+
+#: includes/class-pn-cookies-manager-scanner.php:104
+#: includes/class-pn-cookies-manager-scanner.php:153
+#: includes/class-pn-cookies-manager-scanner.php:160
+#: includes/class-pn-cookies-manager-scanner.php:167
+msgid "Own domain"
+msgstr "Domaine propre"
+
+#. Author of the plugin
+msgid "Padres en la Nube"
+msgstr "Padres en la Nube"
+
+#: includes/class-pn-cookies-manager-settings.php:366
+msgid "Page"
+msgstr "Page"
+
+#: includes/class-pn-cookies-manager-settings.php:785
+msgid "Pages to scan"
+msgstr "Pages à analyser"
+
+#: includes/class-pn-cookies-manager-forms.php:294
+msgid "Password strength checker"
+msgstr "Vérificateur de robustesse du mot de passe"
+
+#: templates/pn-cookies-manager-banner.php:85
+#: includes/class-pn-cookies-manager-analytics.php:472
+#: includes/class-pn-cookies-manager-settings.php:826
+#: includes/admin/class-pn-cookies-manager-admin.php:75
+msgid "Performance"
+msgstr "Performance"
+
+#: includes/class-pn-cookies-manager-settings.php:929
+msgid "Performance blocking patterns"
+msgstr "Motifs de blocage de performance"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:108
+msgid "Performance Cookies"
+msgstr "Cookies de performance"
+
+#: includes/class-pn-cookies-manager-common.php:221
+msgid "Permission error: Security verification failed"
+msgstr "Erreur d’autorisation : la vérification de sécurité a échoué"
+
+#: includes/class-pn-cookies-manager-scanner.php:128
+msgid "Persists the Clarity User ID and preferences."
+msgstr "Conserve l'ID utilisateur Clarity et les préférences."
+
+#: includes/class-pn-cookies-manager-forms.php:639
+msgid "Play audio"
+msgstr "Lire l’audio"
+
+#: includes/class-pn-cookies-manager-common.php:183
+msgid "Please create a new user or login to save the information."
+msgstr ""
+"Veuillez créer un nouvel utilisateur ou vous connecter pour enregistrer les "
+"informations."
+
+#: includes/class-pn-cookies-manager-validation.php:139
+msgid "Please enter a valid date."
+msgstr "Veuillez saisir une date valide."
+
+#: includes/class-pn-cookies-manager-validation.php:65
+msgid "Please enter a valid email address."
+msgstr "Veuillez saisir une adresse e-mail valide."
+
+#: includes/class-pn-cookies-manager-validation.php:84
+msgid "Please enter a valid number."
+msgstr "Veuillez saisir un nombre valide."
+
+#: includes/class-pn-cookies-manager-validation.php:74
+msgid "Please enter a valid URL."
+msgstr "Veuillez saisir une URL valide."
+
+#: includes/class-pn-cookies-manager-validation.php:148
+msgid "Please select a valid option."
+msgstr "Veuillez sélectionner une option valide."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:103
+msgid "Please select at least one page to scan."
+msgstr "Veuillez sélectionner au moins une page à analyser."
+
+#: includes/class-pn-cookies-manager-validation.php:165
+msgid "Please select valid options."
+msgstr "Veuillez sélectionner des options valides."
+
+#: includes/class-pn-cookies-manager-settings.php:1224
+#: includes/class-pn-cookies-manager-settings.php:1225
+msgid "Plugin main Banner"
+msgstr "Bannière principale de l’extension"
+
+#. Name of the plugin
+#: includes/class-pn-cookies-manager-ajax.php:132
+#: includes/class-pn-cookies-manager-activator.php:22
+#: includes/class-pn-cookies-manager-forms.php:755
+#: includes/class-pn-cookies-manager-settings.php:1166
+#: includes/class-pn-cookies-manager-settings.php:1168
+msgid "PN Cookies Manager"
+msgstr "PN Cookies Manager"
+
+#: includes/class-pn-cookies-manager-settings.php:1232
+msgid "PN Cookies Manager Settings"
+msgstr "Réglages de PN Cookies Manager"
+
+#: includes/class-pn-cookies-manager-settings.php:66
+msgid ""
+"Polylang plugin cookie that stores the language preference of the user."
+msgstr ""
+"Cookie de l'extension Polylang qui stocke la préférence de langue de "
+"l'utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:34
+#: includes/class-pn-cookies-manager-scanner.php:107
+msgid "Preserves the user session state across page requests."
+msgstr ""
+"Conserve l'état de la session de l'utilisateur d'une requête de page à "
+"l'autre."
+
+#: includes/class-pn-cookies-manager-settings.php:285
+msgid "Preview Banner"
+msgstr "Aperçu de la bannière"
+
+#: includes/class-pn-cookies-manager-tutorial.php:226
+msgid "Preview your cookie banner on the frontend"
+msgstr "Prévisualisez votre bannière de cookies sur le site public"
+
+#: includes/class-pn-cookies-manager-settings.php:954
+msgid "Privacy & Compliance"
+msgstr "Confidentialité et conformité"
+
+#: templates/pn-cookies-manager-banner.php:161
+#: includes/admin/class-pn-cookies-manager-admin.php:86
+msgid "Privacy Policy"
+msgstr "Politique de confidentialité"
+
+#: templates/pn-cookies-manager-banner.php:160
+msgid "Privacy Policy (opens in new tab)"
+msgstr "Politique de confidentialité (s'ouvre dans un nouvel onglet)"
+
+#: includes/class-pn-cookies-manager-tutorial.php:194
+msgid "Privacy policy and cookie policy links"
+msgstr "Liens vers la politique de confidentialité et la politique de cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:629
+msgid "Privacy policy URL"
+msgstr "URL de la politique de confidentialité"
+
+#: includes/class-pn-cookies-manager-forms.php:816
+#: includes/class-pn-cookies-manager-scanner.php:589
+msgid "Provider/Domain"
+msgstr "Fournisseur/Domaine"
+
+#: includes/class-pn-cookies-manager-analytics.php:697
+msgid "Purge"
+msgstr "Purger"
+
+#: includes/class-pn-cookies-manager-analytics.php:693
+msgid "Purge entries older than"
+msgstr "Purger les entrées antérieures à"
+
+#: includes/class-pn-cookies-manager-forms.php:819
+#: includes/class-pn-cookies-manager-scanner.php:592
+msgid "Purpose"
+msgstr "Objectif"
+
+#: includes/class-pn-cookies-manager-ajax.php:648
+#: includes/class-pn-cookies-manager-scanner.php:295
+msgid "Purpose not identified"
+msgstr "Objectif non identifié"
+
+#: includes/class-pn-cookies-manager-settings.php:758
+msgid "Re-open button icon color"
+msgstr "Couleur de l'icône du bouton de réouverture"
+
+#: includes/class-pn-cookies-manager-forms.php:614
+#: includes/class-pn-cookies-manager-common.php:208
+msgid "Ready to record"
+msgstr "Prêt à enregistrer"
+
+#: includes/class-pn-cookies-manager-settings.php:993
+msgid ""
+"Recognize the GPC browser signal and automatically opt-out of analytics and "
+"advertising cookies for users who have it enabled."
+msgstr ""
+"Reconnaissez le signal GPC du navigateur et désactivez automatiquement les "
+"cookies d'analyse et publicitaires pour les utilisateurs qui l'ont activé."
+
+#: includes/class-pn-cookies-manager-settings.php:1366
+msgid "Recommended"
+msgstr "Recommandé"
+
+#: includes/class-pn-cookies-manager-settings.php:1349
+msgid "Recommended Plugins"
+msgstr "Extensions recommandées"
+
+#: includes/class-pn-cookies-manager-settings.php:1317
+msgid "Recommended plugins"
+msgstr "Extensions recommandées"
+
+#: includes/class-pn-cookies-manager-common.php:211
+msgid "Recording completed. Ready to transcribe."
+msgstr "Enregistrement terminé. Prêt à transcrire."
+
+#: includes/class-pn-cookies-manager-common.php:210
+msgid "Recording stopped. Ready to play or transcribe."
+msgstr "Enregistrement arrêté. Prêt à lire ou à transcrire."
+
+#: includes/class-pn-cookies-manager-common.php:209
+msgid "Recording..."
+msgstr "Enregistrement..."
+
+#: includes/class-pn-cookies-manager-settings.php:976
+msgid "Regional consent defaults"
+msgstr "Valeurs de consentement régionales par défaut"
+
+#: includes/class-pn-cookies-manager-settings.php:809
+msgid ""
+"Register each cookie used on your website and assign it to a category. Users"
+" will be able to accept or reject cookies by category."
+msgstr ""
+"Enregistrez chaque cookie utilisé sur votre site web et attribuez-le à une "
+"catégorie. Les utilisateurs pourront accepter ou rejeter les cookies par "
+"catégorie."
+
+#: includes/class-pn-cookies-manager-settings.php:318
+msgid "Registration Page"
+msgstr "Page d’inscription"
+
+#: includes/class-pn-cookies-manager-analytics.php:486
+#: includes/class-pn-cookies-manager-analytics.php:584
+msgid "Reject All"
+msgstr "Tout rejeter"
+
+#: templates/pn-cookies-manager-banner.php:61
+#: includes/class-pn-cookies-manager-settings.php:652
+#: includes/public/class-pn-cookies-manager-public.php:105
+#: includes/admin/class-pn-cookies-manager-admin.php:84
+msgid "Reject all"
+msgstr "Tout rejeter"
+
+#: includes/class-pn-cookies-manager-settings.php:722
+msgid "Reject button background"
+msgstr "Arrière-plan du bouton Rejeter"
+
+#: includes/class-pn-cookies-manager-settings.php:651
+msgid "Reject button text"
+msgstr "Texte du bouton Rejeter"
+
+#: includes/class-pn-cookies-manager-settings.php:731
+msgid "Reject button text color"
+msgstr "Couleur du texte du bouton Rejeter"
+
+#. %d: number of "reject all" consent actions
+#: includes/class-pn-cookies-manager-analytics.php:569
+msgid "Reject: %d"
+msgstr "Rejeter : %d"
+
+#: includes/class-pn-cookies-manager-tutorial.php:201
+msgid ""
+"Remember to link to your privacy policy and update it with cookie "
+"information."
+msgstr ""
+"Pensez à créer un lien vers votre politique de confidentialité et à la "
+"mettre à jour avec les informations sur les cookies."
+
+#: includes/class-pn-cookies-manager-forms.php:782
+#, php-format
+msgid "Remove %s Role"
+msgstr "Retirer le rôle %s"
+
+#: includes/class-pn-cookies-manager-forms.php:553
+#: includes/class-pn-cookies-manager-forms.php:587
+msgid "Remove element"
+msgstr "Retirer l'élément"
+
+#: includes/class-pn-cookies-manager-settings.php:1058
+msgid "Remove plugin options on deactivation"
+msgstr "Retirer les options de l'extension lors de la désactivation"
+
+#: includes/class-pn-cookies-manager-common.php:185
+msgid "Removed successfully"
+msgstr "Retiré avec succès"
+
+#: includes/class-pn-cookies-manager-forms.php:939
+#: includes/class-pn-cookies-manager-forms.php:1022
+msgid "Required field"
+msgstr "Champ requis"
+
+#: templates/pn-cookies-manager-banner.php:243
+msgid "Reset cookies"
+msgstr "Réinitialiser les cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:470
+#: includes/class-pn-cookies-manager-settings.php:526
+msgid "Right"
+msgstr "Droite"
+
+#: includes/class-pn-cookies-manager-settings.php:574
+msgid "Roundness of the banner and button corners."
+msgstr "Arrondi des coins de la bannière et des boutons."
+
+#: includes/class-pn-cookies-manager-settings.php:1256
+#: includes/class-pn-cookies-manager-settings.php:1337
+msgid "Save options"
+msgstr "Enregistrer les options"
+
+#: templates/pn-cookies-manager-banner.php:144
+#: includes/public/class-pn-cookies-manager-public.php:106
+#: includes/admin/class-pn-cookies-manager-admin.php:87
+msgid "Save preferences"
+msgstr "Enregistrer les préférences"
+
+#: includes/class-pn-cookies-manager-common.php:184
+msgid "Saved successfully"
+msgstr "Enregistré avec succès"
+
+#: includes/class-pn-cookies-manager-settings.php:289
+msgid "Saving..."
+msgstr "Enregistrement..."
+
+#: includes/class-pn-cookies-manager-ajax.php:367
+msgid "Scan completed. Found %d cookies on %d pages."
+msgstr "Analyse terminée. %d cookies trouvés sur %d pages."
+
+#: includes/class-pn-cookies-manager-ajax.php:309
+#: includes/class-pn-cookies-manager-ajax.php:358
+msgid ""
+"Scan completed. Found %d cookies on %d pages. Warning: Failed to save scan "
+"history."
+msgstr ""
+"Analyse terminée. %d cookies trouvés sur %d pages. Avertissement : échec de "
+"l'enregistrement de l'historique des analyses."
+
+#: includes/class-pn-cookies-manager-ajax.php:315
+msgid "Scan completed. Found %d unique cookies on %d pages."
+msgstr "Analyse terminée. %d cookies uniques trouvés sur %d pages."
+
+#: includes/class-pn-cookies-manager-ajax.php:453
+msgid "Scan deleted successfully."
+msgstr "Analyse supprimée avec succès."
+
+#: includes/class-pn-cookies-manager-forms.php:830
+msgid "Scan History"
+msgstr "Historique des analyses"
+
+#: includes/class-pn-cookies-manager-ajax.php:588
+msgid "Scan not found."
+msgstr "Analyse introuvable."
+
+#: includes/class-pn-cookies-manager-forms.php:810
+msgid "Scan Results"
+msgstr "Résultats de l'analyse"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:110
+msgid "Scan results exported successfully."
+msgstr "Résultats de l'analyse exportés avec succès."
+
+#: includes/class-pn-cookies-manager-settings.php:778
+msgid ""
+"Scan your website to detect cookies used in pages, videos, forms, and "
+"external tools."
+msgstr ""
+"Analysez votre site web pour détecter les cookies utilisés dans les pages, "
+"les vidéos, les formulaires et les outils externes."
+
+#: includes/class-pn-cookies-manager-scanner.php:645
+msgid "Scanning is restricted to the current site host only."
+msgstr "L'analyse est limitée à l'hôte du site actuel uniquement."
+
+#: includes/class-pn-cookies-manager-forms.php:805
+msgid "Scanning..."
+msgstr "Analyse en cours..."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:104
+msgid "Scanning... %current% of %total% pages"
+msgstr "Analyse en cours... %current% sur %total% pages"
+
+#: includes/class-pn-cookies-manager-settings.php:891
+msgid "Script Blocking"
+msgstr "Blocage des scripts"
+
+#: includes/class-pn-cookies-manager-tutorial.php:195
+msgid "Secure user preference storage"
+msgstr "Stockage sécurisé des préférences de l'utilisateur"
+
+#: includes/class-pn-cookies-manager-ajax.php:114
+msgid "Security check failed for role assignment."
+msgstr "Échec du contrôle de sécurité pour l'attribution du rôle."
+
+#: includes/class-pn-cookies-manager-ajax.php:34
+#: includes/class-pn-cookies-manager-ajax-nopriv.php:33
+msgid "Security check failed: Invalid nonce."
+msgstr "Échec du contrôle de sécurité : nonce invalide."
+
+#: includes/class-pn-cookies-manager-ajax.php:25
+#: includes/class-pn-cookies-manager-ajax-nopriv.php:24
+msgid "Security check failed: Nonce is required."
+msgstr "Échec du contrôle de sécurité : le nonce est requis."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:123
+msgid "Select All"
+msgstr "Tout sélectionner"
+
+#: includes/class-pn-cookies-manager-settings.php:238
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: includes/class-pn-cookies-manager-common.php:196
+msgid "Select audio"
+msgstr "Sélectionner un audio"
+
+#: includes/class-pn-cookies-manager-common.php:197
+msgid "Select audios"
+msgstr "Sélectionner des audios"
+
+#: includes/class-pn-cookies-manager-common.php:200
+msgid "Select file"
+msgstr "Sélectionner un fichier"
+
+#: includes/class-pn-cookies-manager-common.php:201
+msgid "Select files"
+msgstr "Sélectionner des fichiers"
+
+#: includes/class-pn-cookies-manager-common.php:188
+msgid "Select image"
+msgstr "Sélectionner une image"
+
+#: includes/class-pn-cookies-manager-common.php:189
+msgid "Select images"
+msgstr "Sélectionner des images"
+
+#: includes/class-pn-cookies-manager-settings.php:786
+msgid ""
+"Select one or more pages to scan for cookies. Hold Ctrl (Windows) or Cmd "
+"(Mac) to select multiple pages."
+msgstr ""
+"Sélectionnez une ou plusieurs pages à analyser pour les cookies. Maintenez "
+"Ctrl (Windows) ou Cmd (Mac) pour sélectionner plusieurs pages."
+
+#: includes/class-pn-cookies-manager-common.php:203
+#: includes/class-pn-cookies-manager-settings.php:453
+#: includes/class-pn-cookies-manager-settings.php:467
+#: includes/class-pn-cookies-manager-settings.php:494
+#: includes/class-pn-cookies-manager-settings.php:509
+#: includes/class-pn-cookies-manager-settings.php:524
+#: includes/class-pn-cookies-manager-settings.php:964
+#: includes/class-pn-cookies-manager-settings.php:978
+#: includes/class-pn-cookies-manager-settings.php:1003
+msgid "Select option"
+msgstr "Sélectionner une option"
+
+#: includes/class-pn-cookies-manager-common.php:204
+msgid "Select options"
+msgstr "Sélectionner des options"
+
+#: includes/class-pn-cookies-manager-settings.php:466
+msgid "Select the horizontal position of the cookie icon."
+msgstr "Sélectionnez la position horizontale de l'icône de cookie."
+
+#: includes/class-pn-cookies-manager-settings.php:508
+msgid "Select the layout style for the banner."
+msgstr "Sélectionnez le style de mise en page de la bannière."
+
+#: includes/class-pn-cookies-manager-settings.php:452
+msgid "Select the vertical position of the cookie icon."
+msgstr "Sélectionnez la position verticale de l'icône de cookie."
+
+#: includes/class-pn-cookies-manager-forms.php:772
+msgid "Select Users"
+msgstr "Sélectionner des utilisateurs"
+
+#: includes/class-pn-cookies-manager-common.php:192
+msgid "Select video"
+msgstr "Sélectionner une vidéo"
+
+#: includes/class-pn-cookies-manager-common.php:193
+msgid "Select videos"
+msgstr "Sélectionner des vidéos"
+
+#: includes/class-pn-cookies-manager-settings.php:493
+msgid "Select where the cookie banner will be displayed on the page."
+msgstr "Sélectionnez où la bannière de cookies sera affichée sur la page."
+
+#: includes/class-pn-cookies-manager-common.php:222
+msgid "Server error: Internal server problem"
+msgstr "Erreur serveur : problème interne du serveur"
+
+#: includes/class-pn-cookies-manager-settings.php:33
+#: includes/class-pn-cookies-manager-settings.php:39
+#: includes/class-pn-cookies-manager-settings.php:45
+#: includes/class-pn-cookies-manager-settings.php:51
+#: includes/class-pn-cookies-manager-settings.php:71
+#: includes/class-pn-cookies-manager-settings.php:77
+#: includes/class-pn-cookies-manager-settings.php:83
+#: includes/class-pn-cookies-manager-scanner.php:105
+#: includes/class-pn-cookies-manager-scanner.php:154
+#: includes/class-pn-cookies-manager-scanner.php:161
+#: includes/class-pn-cookies-manager-scanner.php:168
+msgid "Session"
+msgstr "Session"
+
+#: includes/class-pn-cookies-manager-settings.php:1208
+#: includes/class-pn-cookies-manager-settings.php:1209
+#: includes/class-pn-cookies-manager-settings.php:1576
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:740
+msgid "Settings button background"
+msgstr "Arrière-plan du bouton Réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:662
+msgid "Settings button text"
+msgstr "Texte du bouton Réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:749
+msgid "Settings button text color"
+msgstr "Couleur du texte du bouton Réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:1421
+msgid "Settings imported successfully. Reloading..."
+msgstr "Réglages importés avec succès. Rechargement..."
+
+#: includes/class-pn-cookies-manager-settings.php:358
+msgid "Shop Page"
+msgstr "Page de la boutique"
+
+#: includes/class-pn-cookies-manager-settings.php:551
+msgid "Show background overlay"
+msgstr "Afficher l'arrière-plan en superposition"
+
+#: includes/class-pn-cookies-manager-settings.php:1028
+msgid "Show settings banner image"
+msgstr "Afficher l'image de la bannière des réglages"
+
+#: includes/class-pn-cookies-manager-settings.php:1029
+msgid "Show the banner image at the top of the settings page."
+msgstr "Afficher l'image de la bannière en haut de la page des réglages."
+
+#: includes/class-pn-cookies-manager-tutorial.php:87
+#: includes/class-pn-cookies-manager-tutorial.php:119
+#: includes/class-pn-cookies-manager-tutorial.php:155
+#: includes/class-pn-cookies-manager-tutorial.php:185
+msgid "Skip tutorial"
+msgstr "Ignorer le tutoriel"
+
+#: includes/class-pn-cookies-manager-analytics.php:530
+msgid "Sort newest first"
+msgstr "Trier du plus récent au plus ancien"
+
+#: includes/class-pn-cookies-manager-analytics.php:530
+msgid "Sort oldest first"
+msgstr "Trier du plus ancien au plus récent"
+
+#: includes/class-pn-cookies-manager-forms.php:306
+msgid "Special Character (!@#$%^&*)"
+msgstr "Caractère spécial (!@#$%^&*)"
+
+#: includes/class-pn-cookies-manager-forms.php:623
+msgid "Start recording"
+msgstr "Démarrer l'enregistrement"
+
+#: includes/class-pn-cookies-manager-forms.php:794
+msgid "Start Scan"
+msgstr "Lancer l'analyse"
+
+#: includes/class-pn-cookies-manager-tutorial.php:265
+msgid "Step %d of %d"
+msgstr "Étape %d sur %d"
+
+#: includes/class-pn-cookies-manager-forms.php:646
+msgid "Stop audio"
+msgstr "Arrêter l'audio"
+
+#: includes/class-pn-cookies-manager-forms.php:630
+msgid "Stop recording"
+msgstr "Arrêter l'enregistrement"
+
+#: includes/class-pn-cookies-manager-settings.php:58
+msgid "Stores the cookie consent preferences set by the user."
+msgstr ""
+"Stocke les préférences de consentement aux cookies définies par "
+"l'utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:52
+msgid "Stores the user language preference in WordPress."
+msgstr "Stocke la préférence de langue de l'utilisateur dans WordPress."
+
+#: includes/class-pn-cookies-manager-scanner.php:170
+msgid "Stores the user language preference."
+msgstr "Stocke la préférence de langue de l'utilisateur."
+
+#: includes/class-pn-cookies-manager-settings.php:980
+msgid "Strict - all denied (default)"
+msgstr "Strict - tout refusé (par défaut)"
+
+#: includes/class-pn-cookies-manager-settings.php:1005
+msgid "Strict - treat as denied (default)"
+msgstr "Strict - considérer comme refusé (par défaut)"
+
+#: includes/class-pn-cookies-manager-settings.php:1019
+msgid "System"
+msgstr "Système"
+
+#: includes/class-pn-cookies-manager-settings.php:1290
+msgid "Task boards, assignments, deadlines and team collaboration."
+msgstr ""
+"Tableaux de tâches, assignations, échéances et collaboration d'équipe."
+
+#. %d: Minimum number of characters required
+#: includes/class-pn-cookies-manager-validation.php:118
+msgid "Text must be at least %d characters long."
+msgstr "Le texte doit comporter au moins %d caractères."
+
+#. %d: Maximum number of characters allowed
+#: includes/class-pn-cookies-manager-validation.php:128
+msgid "Text must be at most %d characters long."
+msgstr "Le texte doit comporter au maximum %d caractères."
+
+#: includes/class-pn-cookies-manager-settings.php:599
+msgid "Texts"
+msgstr "Textes"
+
+#: includes/class-pn-cookies-manager-scanner.php:639
+msgid "The URL is not valid or does not contain a host."
+msgstr "L'URL n'est pas valide ou ne contient pas d'hôte."
+
+#: includes/class-pn-cookies-manager-scanner.php:656
+msgid ""
+"The URL resolves to a private or reserved IP address and cannot be scanned."
+msgstr ""
+"L'URL se résout en une adresse IP privée ou réservée et ne peut pas être "
+"analysée."
+
+#: includes/class-pn-cookies-manager-script-blocker.php:325
+msgid ""
+"This content is blocked because you have not accepted the required cookies. "
+"Please update your cookie preferences to view this content."
+msgstr ""
+"Ce contenu est bloqué parce que vous n'avez pas accepté les cookies requis. "
+"Veuillez mettre à jour vos préférences de cookies pour voir ce contenu."
+
+#: includes/class-pn-cookies-manager-validation.php:49
+msgid "This field"
+msgstr "Ce champ"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:114
+msgid ""
+"This will add the scanned cookies to the Cookie Registry. Existing cookies "
+"will not be duplicated. Continue?"
+msgstr ""
+"Ceci ajoutera les cookies analysés au registre des cookies. Les cookies "
+"existants ne seront pas dupliqués. Continuer ?"
+
+#: includes/class-pn-cookies-manager-settings.php:1420
+msgid "This will overwrite your current settings. Continue?"
+msgstr "Cela écrasera vos réglages actuels. Continuer ?"
+
+#: includes/class-pn-cookies-manager-settings.php:156
+msgid ""
+"TikTok Pixel cookie used to measure and improve the performance of "
+"advertising campaigns."
+msgstr ""
+"Cookie TikTok Pixel utilisé pour mesurer et améliorer les performances des "
+"campagnes publicitaires."
+
+#: includes/class-pn-cookies-manager-tutorial.php:133
+msgid "Tip:"
+msgstr "Astuce :"
+
+#: includes/class-pn-cookies-manager-settings.php:456
+#: includes/class-pn-cookies-manager-settings.php:497
+msgid "Top"
+msgstr "Haut"
+
+#: includes/class-pn-cookies-manager-forms.php:664
+msgid "Transcribe Audio"
+msgstr "Transcrire l’audio"
+
+#: includes/class-pn-cookies-manager-forms.php:685
+msgid "Transcribed text will appear here..."
+msgstr "Le texte transcrit apparaîtra ici..."
+
+#: includes/class-pn-cookies-manager-common.php:216
+msgid "Transcription completed"
+msgstr "Transcription terminée"
+
+#: includes/class-pn-cookies-manager-scanner.php:294
+msgid "Uncategorized"
+msgstr "Non catégorisé"
+
+#: includes/class-pn-cookies-manager-ajax.php:647
+#: includes/class-pn-cookies-manager-shortcodes.php:168
+#: includes/class-pn-cookies-manager-scanner.php:291
+#: includes/class-pn-cookies-manager-scanner.php:293
+msgid "Unknown"
+msgstr "Inconnu"
+
+#: includes/class-pn-cookies-manager-common.php:223
+msgid "Unknown error"
+msgstr "Erreur inconnue"
+
+#: includes/class-pn-cookies-manager-tutorial.php:134
+msgid ""
+"Use the live preview to see how your banner will look before publishing."
+msgstr ""
+"Utilisez l'aperçu en direct pour voir à quoi ressemblera votre bannière "
+"avant de la publier."
+
+#: includes/class-pn-cookies-manager-scanner.php:314
+msgid "Used for advertising and marketing purposes."
+msgstr "Utilisé à des fins publicitaires et marketing."
+
+#: includes/class-pn-cookies-manager-scanner.php:319
+msgid "Used to collect anonymous statistics about site usage."
+msgstr ""
+"Utilisé pour collecter des statistiques anonymes sur l'utilisation du site."
+
+#: includes/class-pn-cookies-manager-scanner.php:93
+msgid "Used to deliver, measure, and improve the relevance of ads."
+msgstr ""
+"Utilisé pour diffuser, mesurer et améliorer la pertinence des publicités."
+
+#: includes/class-pn-cookies-manager-scanner.php:72
+msgid "Used to distinguish users by assigning a randomly generated number."
+msgstr ""
+"Utilisé pour distinguer les utilisateurs en leur attribuant un numéro généré"
+" aléatoirement."
+
+#: includes/class-pn-cookies-manager-scanner.php:79
+msgid "Used to distinguish users. Expires after 24 hours."
+msgstr "Utilisé pour distinguer les utilisateurs. Expire après 24 heures."
+
+#: includes/class-pn-cookies-manager-scanner.php:149
+msgid "Used to measure and improve the performance of advertising campaigns."
+msgstr ""
+"Utilisé pour mesurer et améliorer les performances des campagnes "
+"publicitaires."
+
+#: includes/class-pn-cookies-manager-scanner.php:324
+msgid "Used to monitor and improve website performance."
+msgstr "Utilisé pour surveiller et améliorer les performances du site web."
+
+#: includes/class-pn-cookies-manager-scanner.php:329
+msgid "Used to remember user preferences and settings."
+msgstr ""
+"Utilisé pour mémoriser les préférences et les réglages de l'utilisateur."
+
+#: includes/class-pn-cookies-manager-scanner.php:142
+msgid "Used to store and track conversions."
+msgstr "Utilisé pour stocker et suivre les conversions."
+
+#: includes/class-pn-cookies-manager-scanner.php:86
+msgid ""
+"Used to throttle request rate, limiting data collection on high traffic "
+"sites."
+msgstr ""
+"Utilisé pour limiter le taux de requêtes, limitant la collecte de données "
+"sur les sites à fort trafic."
+
+#: includes/class-pn-cookies-manager-scanner.php:100
+msgid "Used to track conversions from Facebook ads."
+msgstr "Utilisé pour suivre les conversions issues des publicités Facebook."
+
+#: includes/class-pn-cookies-manager-tutorial.php:97
+msgid "User preference tracking and consent logs"
+msgstr "Suivi des préférences de l'utilisateur et journaux de consentement"
+
+#: includes/class-pn-cookies-manager-settings.php:1283
+msgid "User profiles, directories, role management and analytics."
+msgstr "Profils d'utilisateurs, annuaires, gestion des rôles et statistiques."
+
+#: includes/class-pn-cookies-manager-settings.php:1159
+msgid "User Roles"
+msgstr "Rôles d’utilisateur"
+
+#: includes/class-pn-cookies-manager-forms.php:761
+#, php-format
+msgid "Users with %s Role"
+msgstr "Utilisateurs avec le rôle %s"
+
+#: includes/class-pn-cookies-manager-settings.php:451
+msgid "Vertical position"
+msgstr "Position verticale"
+
+#: includes/class-pn-cookies-manager-forms.php:864
+#: includes/admin/class-pn-cookies-manager-admin.php:117
+msgid "View"
+msgstr "Voir"
+
+#: includes/class-pn-cookies-manager-scanner.php:426
+msgid "Vimeo video player cookie used for analytics."
+msgstr "Cookie du lecteur vidéo Vimeo utilisé pour les statistiques."
+
+#: templates/pn-cookies-manager-banner.php:52
+#: includes/class-pn-cookies-manager-settings.php:609
+#: includes/admin/class-pn-cookies-manager-admin.php:81
+msgid "We use cookies"
+msgstr "Nous utilisons des cookies"
+
+#: templates/pn-cookies-manager-banner.php:55
+#: includes/class-pn-cookies-manager-settings.php:619
+#: includes/admin/class-pn-cookies-manager-admin.php:82
+msgid ""
+"We use cookies to improve your experience. By continuing to browse, you "
+"accept our use of cookies."
+msgstr ""
+"Nous utilisons des cookies pour améliorer votre expérience. En continuant à "
+"naviguer, vous acceptez notre utilisation des cookies."
+
+#: includes/class-pn-cookies-manager-tutorial.php:86
+msgid "Welcome to PN Cookies Manager"
+msgstr "Bienvenue dans PN Cookies Manager"
+
+#: includes/class-pn-cookies-manager-settings.php:78
+msgid "WooCommerce cookie that helps manage the shopping cart contents."
+msgstr "Cookie WooCommerce qui aide à gérer le contenu du panier."
+
+#: includes/class-pn-cookies-manager-settings.php:84
+msgid "WooCommerce cookie that tracks whether there are items in the cart."
+msgstr "Cookie WooCommerce qui suit s'il y a des articles dans le panier."
+
+#: includes/class-pn-cookies-manager-settings.php:40
+#: includes/class-pn-cookies-manager-scanner.php:156
+msgid ""
+"WordPress authentication cookie used to securely identify a logged-in user."
+msgstr ""
+"Cookie d'authentification WordPress utilisé pour identifier de manière "
+"sécurisée un utilisateur connecté."
+
+#: includes/class-pn-cookies-manager-settings.php:317
+msgid "wp-login.php"
+msgstr "wp-login.php"
+
+#: includes/class-pn-cookies-manager-settings.php:319
+msgid "wp-lostpassword"
+msgstr "wp-lostpassword"
+
+#: includes/class-pn-cookies-manager-settings.php:318
+msgid "wp-register.php"
+msgstr "wp-register.php"
+
+#: includes/class-pn-cookies-manager-settings.php:72
+msgid ""
+"WPML plugin cookie that stores the current language selected by the user."
+msgstr ""
+"Cookie de l'extension WPML qui stocke la langue actuelle sélectionnée par "
+"l'utilisateur."
+
+#: includes/class-pn-cookies-manager-forms.php:1092
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/admin/class-pn-cookies-manager-admin.php:115
+msgid ""
+"You are about to scan %d pages. This may take several minutes and could "
+"timeout on some servers. We recommend scanning 20 pages or less at a time. "
+"Continue?"
+msgstr ""
+"Vous êtes sur le point d'analyser %d pages. Cela peut prendre plusieurs "
+"minutes et peut expirer sur certains serveurs. Nous recommandons d'analyser "
+"20 pages ou moins à la fois. Continuer ?"
+
+#: includes/class-pn-cookies-manager-ajax.php:573
+msgid "You do not have permission to import cookies."
+msgstr "Vous n'avez pas l'autorisation d'importer des cookies."
+
+#: includes/class-pn-cookies-manager-ajax.php:105
+#: includes/class-pn-cookies-manager-forms.php:750
+msgid "You do not have permission to manage user roles."
+msgstr "Vous n’avez pas la permission de gérer les rôles d’utilisateur."
+
+#: includes/class-pn-cookies-manager-ajax.php:282
+msgid "You do not have permission to save scans."
+msgstr "Vous n'avez pas l'autorisation d'enregistrer des analyses."
+
+#: includes/class-pn-cookies-manager-ajax.php:251
+#: includes/class-pn-cookies-manager-ajax.php:323
+msgid "You do not have permission to scan cookies."
+msgstr "Vous n'avez pas l'autorisation d'analyser les cookies."
+
+#: includes/class-pn-cookies-manager-tutorial.php:224
+msgid ""
+"You now know the basics of PN Cookies Manager. Your website is ready to "
+"comply with cookie consent regulations."
+msgstr ""
+"Vous connaissez maintenant les bases de PN Cookies Manager. Votre site web "
+"est prêt à se conformer aux réglementations sur le consentement aux cookies."
+
+#: includes/class-pn-cookies-manager-tutorial.php:221
+msgid "You're All Set!"
+msgstr "Tout est prêt !"
+
+#: includes/class-pn-cookies-manager-scanner.php:414
+msgid "YouTube video player cookie used to track video preferences."
+msgstr ""
+"Cookie du lecteur vidéo YouTube utilisé pour suivre les préférences vidéo."
+
+msgid "Cookies List"
+msgstr "Liste des cookies"
+
+msgid "%d new cookie detected"
+msgid_plural "%d new cookies detected"
+msgstr[0] "%d nouveau cookie détecté"
+msgstr[1] "%d nouveaux cookies détectés"
+
+msgid "%d script loading before consent"
+msgid_plural "%d scripts loading before consent"
+msgstr[0] "%d script se charge avant le consentement"
+msgstr[1] "%d scripts se chargent avant le consentement"
+
+msgid "%d unregistered cookie"
+msgid_plural "%d unregistered cookies"
+msgstr[0] "%d cookie non enregistré"
+msgstr[1] "%d cookies non enregistrés"
+
+#: includes/class-pn-cookies-manager-ajax.php:732
+msgid "%1$d cookies imported successfully, %2$d skipped (already exist)."
+msgstr "%1$d cookies importés avec succès, %2$d ignorés (déjà existants)."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:826
+msgid "%1$s (%2$s) loads before consent instead of being blocked"
+msgstr "%1$s (%2$s) se charge avant le consentement au lieu d’être bloqué"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:820
+msgid "%1$s is set before consent but is registered as %2$s"
+msgstr "%1$s est défini avant le consentement mais est enregistré comme %2$s"
+
+#: includes/class-pn-cookies-manager-ajax.php:177
+msgid "%1$s role assigned to %2$d user(s) successfully."
+msgstr "Rôle %1$s attribué avec succès à %2$d utilisateur(s)."
+
+#: includes/class-pn-cookies-manager-ajax.php:179
+msgid "%1$s role removed from %2$d user(s) successfully."
+msgstr "Rôle %1$s retiré avec succès à %2$d utilisateur(s)."
+
+#: includes/class-pn-cookies-manager-seasonal.php:138
+msgid "%s decoration"
+msgstr "Décoration %s"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:817
+msgid "%s is set before consent and is not in the cookie registry"
+msgstr ""
+"%s est défini avant le consentement et ne figure pas dans le registre des "
+"cookies"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:823
+msgid "%s loads before consent and matches no blocking category"
+msgstr ""
+"%s se charge avant le consentement et ne correspond à aucune catégorie de "
+"blocage"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1321
+msgid "+%1$d new, -%2$d removed, %3$d pre-consent"
+msgstr "+%1$d nouveaux, -%2$d supprimés, %3$d avant consentement"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:142
+msgid "1. What are cookies?"
+msgstr "1. Que sont les cookies ?"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:145
+msgid "2. Who uses cookies on this site?"
+msgstr "2. Qui utilise des cookies sur ce site ?"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:152
+msgid "3. Types of cookies we use"
+msgstr "3. Types de cookies que nous utilisons"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:162
+msgid "4. How to manage cookies?"
+msgstr "4. Comment gérer les cookies ?"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:172
+msgid "5. Legal basis"
+msgstr "5. Base juridique"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:179
+msgid "6. Applicable regulations"
+msgstr "6. Réglementation applicable"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:187
+msgid "7. Updates"
+msgstr "7. Mises à jour"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1083
+msgid ""
+"<strong>PN Cookies Manager:</strong> the weekly cookie scan found %1$d new "
+"cookie(s) or pre-consent script(s). <a href=\"%2$s\">Review the change "
+"report</a> · <a href=\"%3$s\">Dismiss</a>"
+msgstr ""
+"<strong>PN Cookies Manager :</strong> l’analyse hebdomadaire des cookies a "
+"trouvé %1$d nouveau(x) cookie(s) ou script(s) avant consentement. <a "
+"href=\"%2$s\">Consultez le rapport des modifications</a> · <a "
+"href=\"%3$s\">Ignorer</a>"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:262
+msgid ""
+"A cookie scan is already running. Please wait a few minutes and try again."
+msgstr ""
+"Une analyse des cookies est déjà en cours. Veuillez patienter quelques "
+"minutes et réessayer."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1128
+msgid ""
+"A scan was run very recently. Please wait a few minutes before running "
+"another one."
+msgstr ""
+"Une analyse a été effectuée très récemment. Veuillez patienter quelques "
+"minutes avant d’en lancer une autre."
+
+#: includes/class-pn-cookies-manager-settings.php:1219
+#: includes/class-pn-cookies-manager-settings.php:1228
+msgid "AI integrations"
+msgstr "Intégrations IA"
+
+#: includes/class-pn-cookies-manager-ai.php:375
+msgid ""
+"Abilities provided by the PN suite of WordPress plugins (Padres en la Nube):"
+" CRM, email marketing, users, tasks/bookings, cookie consent and learning."
+msgstr ""
+"Capacités fournies par la suite d’extensions WordPress PN (Padres en la "
+"Nube) : CRM, marketing par e-mail, utilisateurs, tâches/réservations, "
+"consentement aux cookies et apprentissage."
+
+#: includes/class-pn-cookies-manager-notifications.php:110
+msgid "Accepted categories: %s."
+msgstr "Catégories acceptées : %s."
+
+#: includes/class-pn-cookies-manager-settings.php:1509
+msgid "Active categories:"
+msgstr "Catégories actives :"
+
+#: includes/class-pn-cookies-manager-settings.php:1153
+msgid ""
+"Add the Do Not Sell link at the end of every page automatically, instead of "
+"placing the shortcode yourself. Check your theme footer layout after "
+"enabling. Off by default."
+msgstr ""
+"Ajoutez automatiquement le lien Do Not Sell à la fin de chaque page, au lieu"
+" de placer vous-même le shortcode. Vérifiez la disposition du pied de page "
+"de votre thème après l’activation. Désactivé par défaut."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:36
+msgid "Advertising cookies"
+msgstr "Cookies publicitaires"
+
+#: includes/class-pn-cookies-manager-settings.php:1543
+msgid "Advertising:"
+msgstr "Publicité :"
+
+#: includes/class-pn-cookies-manager-settings.php:1646
+msgid ""
+"Agency reports with cookie-consent aggregates and proof-record totals, "
+"branded and printable (Print to PDF)"
+msgstr ""
+"Rapports d’agence avec agrégats de consentement aux cookies et totaux "
+"d’enregistrements de preuve, avec image de marque et imprimables (Imprimer "
+"en PDF)"
+
+#: includes/class-pn-cookies-manager-settings.php:856
+msgid "Alert email address"
+msgstr "Adresse e-mail d’alerte"
+
+#: includes/class-pn-cookies-manager-seasonal.php:143
+msgid "Always on"
+msgstr "Toujours activé"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:34
+msgid "Analytics cookies"
+msgstr "Cookies d’analyse"
+
+#: includes/class-pn-cookies-manager-settings.php:1517
+#: includes/class-pn-cookies-manager-settings.php:1539
+msgid "Analytics:"
+msgstr "Analyse :"
+
+#: includes/class-pn-cookies-manager-settings.php:1918
+msgid ""
+"Apply recommended defaults? This will populate cookie presets and enable "
+"privacy features."
+msgstr ""
+"Appliquer les valeurs par défaut recommandées ? Cela remplira les "
+"préréglages de cookies et activera les fonctions de confidentialité."
+
+#: includes/class-pn-cookies-manager-settings.php:1609
+#: includes/class-pn-cookies-manager-settings.php:1920
+msgid "Auto-configure"
+msgstr "Configuration automatique"
+
+#: includes/class-pn-cookies-manager-ajax.php:854
+msgid ""
+"Auto-configure could not save the recommended settings. Please check that "
+"options can be written and try again."
+msgstr ""
+"La configuration automatique n'a pas pu enregistrer les réglages "
+"recommandés. Veuillez vérifier que les options peuvent être écrites et "
+"réessayez."
+
+#: includes/class-pn-cookies-manager-settings.php:1922
+msgid "Auto-configure failed. No settings were changed; please try again."
+msgstr ""
+"La configuration automatique a échoué. Aucun réglage n'a été modifié ; "
+"veuillez réessayer."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:245
+msgid ""
+"Auto-generate cookie policy page content based on your registered cookies. "
+"Copy the output and paste it into your WordPress page editor."
+msgstr ""
+"Générez automatiquement le contenu de la page de politique de cookies à "
+"partir de vos cookies enregistrés. Copiez le résultat et collez-le dans "
+"l'éditeur de pages WordPress."
+
+#: includes/class-pn-cookies-manager-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automatique (en saison)"
+
+#: includes/class-pn-cookies-manager-settings.php:1152
+msgid "Automatic footer link"
+msgstr "Lien de pied de page automatique"
+
+#: includes/class-pn-cookies-manager-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automatique l'affiche du %1$s au %2$s. Toujours activé l'affiche toute "
+"l'année. Désactivé ne l'affiche jamais."
+
+#: includes/class-pn-cookies-manager-settings.php:311
+msgid "Banner preview"
+msgstr "Aperçu de la bannière"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1317
+msgid "Baseline"
+msgstr "Référence"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:24
+msgid "Button text"
+msgstr "Texte du bouton"
+
+#: includes/class-pn-cookies-manager-settings.php:1118
+msgid "CCPA/CPRA opt-out (Do Not Sell or Share)"
+msgstr "Refus CCPA/CPRA (Ne pas vendre ni partager)"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1310
+msgid "Changes"
+msgstr "Modifications"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1222
+msgid "Changes need your attention"
+msgstr "Des modifications requièrent votre attention"
+
+#: includes/class-pn-cookies-manager-seasonal.php:80
+msgid "Christmas"
+msgstr "Noël"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+#: includes/class-pn-cookies-manager-forms.php:317
+msgid "Click to choose or drag and drop the file here"
+msgstr "Cliquez pour choisir ou glissez-déposez le fichier ici"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+msgid "Click to choose or drag and drop the files here"
+msgstr "Cliquez pour choisir ou glissez-déposez les fichiers ici"
+
+#: includes/class-pn-cookies-manager-settings.php:1092
+msgid "Cloudflare (CF-IPCountry)"
+msgstr "Cloudflare (CF-IPCountry)"
+
+#: includes/class-pn-cookies-manager-settings.php:1647
+msgid ""
+"Conditional CRM automations and generic OIDC single sign-on across the suite"
+msgstr ""
+"Automatisations CRM conditionnelles et authentification unique OIDC "
+"générique dans toute la suite"
+
+#: includes/class-pn-cookies-manager-settings.php:1540
+#: includes/class-pn-cookies-manager-settings.php:1544
+#: includes/class-pn-cookies-manager-settings.php:1548
+msgid "Configured"
+msgstr "Configuré"
+
+#: includes/class-pn-cookies-manager-settings.php:1919
+msgid "Configuring…"
+msgstr "Configuration…"
+
+#: includes/class-pn-cookies-manager-settings.php:1572
+msgid "Consent Analytics:"
+msgstr "Analytics de consentement :"
+
+#: includes/class-pn-cookies-manager-ajax.php:878
+msgid "Consent analytics: enabled."
+msgstr "Analytics de consentement : activé."
+
+#: includes/class-pn-cookies-manager-notifications.php:58
+#: includes/class-pn-cookies-manager-notifications.php:120
+msgid "Consent recorded"
+msgstr "Consentement enregistré"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:149
+msgid "Contact email:"
+msgstr "E-mail de contact :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:321
+msgid "Cookie Policy"
+msgstr "Politique de cookies"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:242
+#: includes/class-pn-cookies-manager-settings.php:1446
+#: includes/class-pn-cookies-manager-settings.php:1447
+msgid "Cookie Policy Generator"
+msgstr "Générateur de politique de cookies"
+
+#: includes/class-pn-cookies-manager-ai.php:164
+msgid "Cookie consent status"
+msgstr "Statut du consentement aux cookies"
+
+#: includes/class-pn-cookies-manager-ajax.php:872
+msgid ""
+"Cookie registry: %1$d preset(s) added, %2$d cookie(s) registered in total."
+msgstr ""
+"Registre de cookies : %1$d préréglage(s) ajouté(s), %2$d cookie(s) "
+"enregistré(s) au total."
+
+#: includes/class-pn-cookies-manager-ai.php:228
+msgid "Cookie scan & compliance report"
+msgstr "Analyse des cookies et rapport de conformité"
+
+#: includes/class-pn-cookies-manager-notifications.php:64
+#: includes/class-pn-cookies-manager-notifications.php:179
+msgid "Cookie scan alert"
+msgstr "Alerte d'analyse des cookies"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1309
+msgid "Cookies"
+msgstr "Cookies"
+
+#: includes/class-pn-cookies-manager-settings.php:1674
+msgid "Cookies Manager Settings"
+msgstr "Réglages de Cookies Manager"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:252
+msgid "Cookies Registered"
+msgstr "Cookies enregistrés"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:143
+msgid ""
+"Cookies are small text files that websites store on your device (computer, "
+"tablet or mobile) when you visit them. They are widely used to make websites"
+" work more efficiently, as well as to provide information to the site "
+"owners."
+msgstr ""
+"Les cookies sont de petits fichiers texte que les sites web stockent sur "
+"votre appareil (ordinateur, tablette ou mobile) lorsque vous les visitez. "
+"Ils sont largement utilisés pour faire fonctionner les sites web plus "
+"efficacement, ainsi que pour fournir des informations aux propriétaires des "
+"sites."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:357
+msgid "Copied!"
+msgstr "Copié !"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:298
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:313
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:359
+msgid "Copy"
+msgstr "Copier"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:292
+msgid ""
+"Copy this code and paste it in WordPress Editor > Options (⋮) > Code editor."
+msgstr ""
+"Copiez ce code et collez-le dans Éditeur WordPress > Options (⋮) > Éditeur "
+"de code."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:307
+msgid ""
+"Copy this raw HTML and paste it inside an HTML block in your page editor."
+msgstr ""
+"Copiez ce HTML brut et collez-le à l'intérieur d'un bloc HTML dans votre "
+"éditeur de pages."
+
+#: includes/class-pn-cookies-manager-settings.php:1204
+msgid "Cross-subdomain consent cookie domain"
+msgstr "Domaine du cookie de consentement inter-sous-domaines"
+
+msgid "Customers Manager"
+msgstr "Customers Manager"
+
+#: includes/class-pn-cookies-manager-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Portée des décorations"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:24
+msgid "Default content"
+msgstr "Contenu par défaut"
+
+#: includes/class-pn-cookies-manager-shortcodes.php:24
+msgid "Default title"
+msgstr "Titre par défaut"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1280
+msgid "Detected but not in the registry:"
+msgstr "Détectés mais absents du registre :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:977
+msgid "Detected cookies not in the registry:"
+msgstr "Cookies détectés absents du registre :"
+
+#: includes/class-pn-cookies-manager-settings.php:1536
+#: includes/class-pn-cookies-manager-settings.php:1561
+#: includes/class-pn-cookies-manager-settings.php:1565
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: assets/js/blocks/pn-cookies-manager-blocks.js:25
+#: assets/js/blocks/pn-cookies-manager-blocks.js:42
+msgid "Displays the list of registered cookies with consent categories."
+msgstr ""
+"Affiche la liste des cookies enregistrés avec les catégories de "
+"consentement."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:443
+#: includes/class-pn-cookies-manager-privacy-extras.php:484
+msgid "Do Not Sell or Share My Personal Information"
+msgstr "Ne pas vendre ni partager mes informations personnelles"
+
+#: includes/class-pn-cookies-manager-settings.php:1141
+msgid "Do Not Sell page URL"
+msgstr "URL de la page \"Ne pas vendre\""
+
+#: includes/class-pn-cookies-manager-settings.php:1601
+#: includes/class-pn-cookies-manager-settings.php:1676
+msgid "Documentation"
+msgstr "Documentation"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:148
+msgid "Domain:"
+msgstr "Domaine :"
+
+#: includes/class-pn-cookies-manager-settings.php:1162
+msgid ""
+"EXPERIMENTAL: this plugin is not a registered IAB CMP and this feature is "
+"not IAB-certified, so do not present its output as certified TCF consent and"
+" do not rely on it where a registered CMP is contractually required. When "
+"on, it provides a basic window.__tcfapi stub (ping, getTCData, "
+"addEventListener, removeEventListener, getVendorList), generates a "
+"simplified TC core string from the banner categories and the vendor list "
+"below, stores it in the euconsent-v2 cookie, and pushes it to the dataLayer "
+"alongside the existing Google Consent Mode signals. Purpose mapping: 1 = any"
+" non-necessary category, 2/3/4/7 = Advertising, 5/9 = Analytics, 6 = "
+"Functional, 8 = Analytics or Performance, 10 = Performance or Analytics; "
+"legitimate-interest purposes are always off. Off by default."
+msgstr ""
+"EXPÉRIMENTAL : cette extension n'est pas une CMP enregistrée auprès de l'IAB"
+" et cette fonctionnalité n'est pas certifiée par l'IAB, ne présentez donc "
+"pas son résultat comme un consentement TCF certifié et ne vous y fiez pas "
+"lorsqu'une CMP enregistrée est contractuellement requise. Lorsqu'elle est "
+"activée, elle fournit un stub window.__tcfapi de base (ping, getTCData, "
+"addEventListener, removeEventListener, getVendorList), génère une chaîne TC "
+"core simplifiée à partir des catégories de la bannière et de la liste des "
+"fournisseurs ci-dessous, l'enregistre dans le cookie euconsent-v2 et "
+"l'envoie au dataLayer avec les signaux Google Consent Mode existants. "
+"Correspondance des finalités : 1 = toute catégorie non nécessaire, 2/3/4/7 ="
+" Publicité, 5/9 = Analyse, 6 = Fonctionnel, 8 = Analyse ou Performance, 10 ="
+" Performance ou Analyse ; les finalités fondées sur l'intérêt légitime sont "
+"toujours désactivées. Désactivé par défaut."
+
+#: includes/class-pn-cookies-manager-settings.php:846
+msgid "Email alerts on changes"
+msgstr "Alertes par e-mail en cas de modifications"
+
+#: includes/class-pn-cookies-manager-settings.php:1119
+msgid ""
+"Enable the \"Do Not Sell or Share My Personal Information\" opt-out. Place "
+"the link with the [pn-cookies-manager-do-not-sell] shortcode (footer or "
+"menu) and the opt-out control with [pn-cookies-manager-ccpa-opt-out] on your"
+" Do Not Sell page, or use the automatic footer link below. Opting out stores"
+" a persistent pncm_ccpa_optout cookie, forces the Advertising category off "
+"(including in Google Consent Mode) until the visitor opts back in on that "
+"page, and is recorded in the consent log. The GPC browser signal is honored "
+"as an opt-out too when GPC is enabled above. Off by default."
+msgstr ""
+"Activez l'option de refus \"Ne pas vendre ni partager mes informations "
+"personnelles\". Placez le lien avec le shortcode [pn-cookies-manager-do-not-"
+"sell] (pied de page ou menu) et le contrôle de refus avec [pn-cookies-"
+"manager-ccpa-opt-out] sur votre page \"Ne pas vendre\", ou utilisez le lien "
+"automatique de pied de page ci-dessous. Le refus enregistre un cookie "
+"persistant pncm_ccpa_optout, force la désactivation de la catégorie "
+"Publicité (y compris dans Google Consent Mode) jusqu'à ce que le visiteur se"
+" réinscrive sur cette page, et est consigné dans le journal des "
+"consentements. Le signal de navigateur GPC est également pris en compte "
+"comme un refus lorsque le GPC est activé ci-dessus. Désactivé par défaut."
+
+#: includes/class-pn-cookies-manager-settings.php:1229
+msgid ""
+"Enable the AI layer: abilities, REST discovery and llms.txt. Public read is "
+"on by default; turning this off removes this plugin's abilities, routes and "
+"llms.txt section (other PN plugins keep theirs)."
+msgstr ""
+"Activez la couche IA : capacités, découverte REST et llms.txt. La lecture "
+"publique est activée par défaut ; désactiver cette option supprime les "
+"capacités, les routes et la section llms.txt de cette extension (les autres "
+"extensions PN conservent les leurs)."
+
+#: includes/class-pn-cookies-manager-settings.php:1536
+#: includes/class-pn-cookies-manager-settings.php:1565
+#: includes/class-pn-cookies-manager-settings.php:1573
+msgid "Enabled"
+msgstr "Activé"
+
+#: includes/class-pn-cookies-manager-settings.php:1130
+msgid "Everyone (default)"
+msgstr "Tout le monde (par défaut)"
+
+#: includes/class-pn-cookies-manager-settings.php:1127
+msgid ""
+"Everyone: the link is always visible (simplest, and what most sites do). US "
+"visitors only: the link appears only when the trusted-proxy geolocation "
+"above reports the US; with no trusted proxy the region is unknown and the "
+"link stays hidden. State-level detection (e.g. California only) is not "
+"available, because the geolocation headers used here carry the country only."
+msgstr ""
+"Tout le monde : le lien est toujours visible (le plus simple, et ce que font"
+" la plupart des sites). Visiteurs des États-Unis uniquement : le lien "
+"n'apparaît que lorsque la géolocalisation du proxy de confiance ci-dessus "
+"indique les États-Unis ; sans proxy de confiance, la région est inconnue et "
+"le lien reste masqué. La détection au niveau de l'État (par exemple la "
+"Californie uniquement) n'est pas disponible, car les en-têtes de "
+"géolocalisation utilisés ici ne transportent que le pays."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1315
+msgid "Failed"
+msgstr "Échec"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:33
+msgid "Functional cookies"
+msgstr "Cookies fonctionnels"
+
+#: includes/class-pn-cookies-manager-settings.php:1560
+msgid "GCM v2:"
+msgstr "GCM v2 :"
+
+#: includes/class-pn-cookies-manager-settings.php:1762
+msgid "GDPR/CCPA cookie consent banner, cookie scanner and consent logs."
+msgstr ""
+"Bannière de consentement aux cookies RGPD/CCPA, scanner de cookies et "
+"journaux de consentement."
+
+#: includes/class-pn-cookies-manager-settings.php:1564
+msgid "GPC:"
+msgstr "GPC :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:295
+msgid "Generated Gutenberg blocks"
+msgstr "Blocs Gutenberg générés"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:310
+msgid "Generated HTML code"
+msgstr "Code HTML généré"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:268
+msgid "Go to Settings"
+msgstr "Aller aux Réglages"
+
+#: includes/class-pn-cookies-manager-ajax.php:877
+msgid ""
+"Google Consent Mode v2: advanced, strict regional defaults, GPC enabled."
+msgstr ""
+"Google Consent Mode v2 : avancé, valeurs régionales strictes par défaut, GPC"
+" activé."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:276
+msgid "Gutenberg Blocks"
+msgstr "Blocs Gutenberg"
+
+#: includes/class-pn-cookies-manager-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-pn-cookies-manager-settings.php:838
+msgid ""
+"How many pages each weekly scan samples, home page included (blog page, "
+"latest posts and recently modified pages fill the sample). Default: 6, "
+"maximum: 20."
+msgstr ""
+"Nombre de pages échantillonnées par chaque analyse hebdomadaire, page "
+"d'accueil incluse (la page du blog, les articles récents et les pages "
+"récemment modifiées complètent l'échantillon). Par défaut : 6, maximum : 20."
+
+#: includes/class-pn-cookies-manager-settings.php:1161
+msgid "IAB TCF v2.2 (experimental, not certified)"
+msgstr "IAB TCF v2.2 (expérimental, non certifié)"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:170
+msgid "If you disable cookies, some website functionality may be affected."
+msgstr ""
+"Si vous désactivez les cookies, certaines fonctionnalités du site web "
+"peuvent être affectées."
+
+#: includes/class-pn-cookies-manager-settings.php:1811
+msgid "Import settings file"
+msgstr "Importer le fichier de réglages"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1253
+msgid ""
+"Last scan: %1$s (%2$s) - %3$d page(s) scanned, %4$d cookie(s) detected."
+msgstr ""
+"Dernière analyse: %1$s (%2$s) - %3$d page(s) analysée(s), %4$d cookie(s) "
+"détecté(s)."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:189
+msgid "Last updated: %s"
+msgstr "Dernière mise à jour : %s"
+
+msgid "Learning Manager"
+msgstr "Learning Manager"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:175
+msgid "Legitimate interest of the controller (Art. 6.1.f GDPR)."
+msgstr "Intérêt légitime du responsable du traitement (art. 6.1.f RGPD)."
+
+#: includes/class-pn-cookies-manager-settings.php:1220
+msgid ""
+"Let AI search engines and user agents discover and safely use this site: "
+"WordPress Abilities (pn/consent-status, pn/cookie-scan-report), REST "
+"discovery at /wp-json/pn/v1/abilities and /wp-json/pn/v1/openapi.json, and a"
+" virtual /llms.txt with a privacy and consent summary. Admin operations "
+"require an administrator account (for example via an Application Password); "
+"no personal data is exposed to anonymous callers. AI crawlers (GPTBot, "
+"ClaudeBot, Google-Extended and similar) are not blocked by default. To opt "
+"out of AI crawling, add rules to your robots.txt file, for example: User-"
+"agent: GPTBot / Disallow: / (repeat per crawler), or return true from the "
+"pn_cookies_manager_ai_block_ai_crawlers filter and this plugin will append "
+"those rules to the virtual robots.txt. Nothing is written to robots.txt "
+"automatically."
+msgstr ""
+"Laissez les moteurs de recherche IA et les agents utilisateur découvrir et "
+"utiliser ce site en toute sécurité: WordPress Abilities (pn/consent-status, "
+"pn/cookie-scan-report), découverte REST à /wp-json/pn/v1/abilities et /wp-"
+"json/pn/v1/openapi.json, et un /llms.txt virtuel avec un résumé sur la "
+"confidentialité et le consentement. Les opérations d'administration exigent "
+"un compte administrateur (par exemple via un mot de passe d'application); "
+"aucune donnée personnelle n'est exposée aux appelants anonymes. Les robots "
+"d'exploration IA (GPTBot, ClaudeBot, Google-Extended et similaires) ne sont "
+"pas bloqués par défaut. Pour vous désinscrire de l'exploration par IA, "
+"ajoutez des règles à votre fichier robots.txt, par exemple: User-agent: "
+"GPTBot / Disallow: / (répétez pour chaque robot), ou renvoyez true depuis le"
+" filtre pn_cookies_manager_ai_block_ai_crawlers et cette extension ajoutera "
+"ces règles au robots.txt virtuel. Rien n'est écrit automatiquement dans "
+"robots.txt."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1329
+msgid "Manual"
+msgstr "Manuel"
+
+#: includes/class-pn-cookies-manager-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Interrupteur principal pour les décorations saisonnières de cette extension."
+" Lorsqu'il est activé, la décoration de la période en cours est appliquée "
+"automatiquement à ses dates. Ci-dessous, vous pouvez également forcer une "
+"décoration toute l'année ou désactiver une période."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:32
+msgid "Necessary cookies"
+msgstr "Cookies nécessaires"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:175
+msgid "Necessary cookies:"
+msgstr "Cookies nécessaires:"
+
+#: includes/class-pn-cookies-manager-settings.php:1513
+msgid "Necessary:"
+msgstr "Nécessaires:"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1229
+msgid "New cookie detected: %s"
+msgstr "Nouveau cookie détecté: %s"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:970
+msgid "New cookies detected:"
+msgstr "Nouveaux cookies détectés:"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:963
+msgid "New cookies/scripts present before consent:"
+msgstr "Nouveaux cookies/scripts présents avant le consentement:"
+
+#: includes/class-pn-cookies-manager-analytics.php:682
+msgid ""
+"No consent data recorded yet. Once visitors accept, reject or customise "
+"cookies on the banner, their choices will appear here."
+msgstr ""
+"Aucune donnée de consentement enregistrée pour le moment. Une fois que les "
+"visiteurs auront accepté, refusé ou personnalisé les cookies sur la "
+"bannière, leurs choix apparaîtront ici."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:266
+msgid ""
+"No cookies are registered yet. Go to Settings and add your cookies to the "
+"registry first, then come back to generate the policy."
+msgstr ""
+"Aucun cookie n'est encore enregistré. Allez dans Réglages et ajoutez d'abord"
+" vos cookies au registre, puis revenez générer la politique."
+
+#: includes/class-pn-cookies-manager-settings.php:1522
+msgid ""
+"No cookies registered yet. Run Quick Setup below to add the presets, or add "
+"cookies manually in the Cookie Registry section."
+msgstr ""
+"Aucun cookie enregistré pour le moment. Exécutez la configuration rapide ci-"
+"dessous pour ajouter les préréglages, ou ajoutez les cookies manuellement "
+"dans la section Registre des cookies."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1285
+msgid "No longer detected:"
+msgstr "N'est plus détecté :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:985
+msgid "No longer detected: %s"
+msgstr "N'est plus détecté : %s"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1246
+msgid "No relevant changes in the last scan."
+msgstr "Aucun changement pertinent lors du dernier scan."
+
+#: includes/admin/class-pn-cookies-manager-admin.php:127
+msgid ""
+"No scans yet. Select the pages to check above and click Start Scan to find "
+"the cookies your site sets."
+msgstr ""
+"Aucun scan pour le moment. Sélectionnez les pages à vérifier ci-dessus et "
+"cliquez sur Start Scan pour trouver les cookies que votre site dépose."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1212
+msgid ""
+"No scheduled scan has run yet. The first run creates a baseline report; "
+"after that, each weekly run is compared with the previous one and you are "
+"only emailed when something relevant changes."
+msgstr ""
+"Aucun scan programmé n'a encore été exécuté. La première exécution crée un "
+"rapport de référence ; ensuite, chaque exécution hebdomadaire est comparée à"
+" la précédente et vous ne recevez un e-mail que lorsque quelque chose de "
+"pertinent change."
+
+#: includes/class-pn-cookies-manager-settings.php:1090
+msgid "None - do not trust proxy headers (default)"
+msgstr "Aucun - ne faites pas confiance aux en-têtes de proxy (par défaut)"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1233
+msgid "Not in the cookie registry: %s"
+msgstr "Absent du registre des cookies : %s"
+
+#: includes/class-pn-cookies-manager-settings.php:1494
+msgid "Not set"
+msgstr "Non défini"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:170
+msgid "Note:"
+msgstr "Remarque :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:990
+msgid ""
+"Note: some sampled pages could not be fetched in this run; the report lists "
+"the errors."
+msgstr ""
+"Remarque : certaines pages échantillonnées n'ont pas pu être récupérées lors"
+" de cette exécution ; le rapport répertorie les erreurs."
+
+#: includes/class-pn-cookies-manager-seasonal.php:144
+msgid "Off"
+msgstr "Désactivé"
+
+#: includes/class-pn-cookies-manager-settings.php:824
+msgid ""
+"Once a week, scan the home page and a sample of key pages (anonymously, "
+"before consent) and compare with the previous scan. New cookies, cookies set"
+" before consent that are not registered as Necessary, and third-party "
+"scripts loading before consent are highlighted in the report below. On by "
+"default; the first run only creates a baseline."
+msgstr ""
+"Une fois par semaine, analysez la page d'accueil et un échantillon de pages "
+"clés (de manière anonyme, avant le consentement) et comparez avec le scan "
+"précédent. Les nouveaux cookies, les cookies déposés avant le consentement "
+"qui ne sont pas enregistrés comme Nécessaires, et les scripts tiers se "
+"chargeant avant le consentement sont mis en évidence dans le rapport ci-"
+"dessous. Activé par défaut ; la première exécution crée uniquement une "
+"référence."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:159
+msgid "Once weekly (PN Cookies Manager scan)"
+msgstr "Une fois par semaine (scan de PN Cookies Manager)"
+
+#: includes/class-pn-cookies-manager-settings.php:1599
+msgid ""
+"One click applies the recommended GDPR defaults and saves them: cookie "
+"presets in the registry, script blocking before consent, Google Consent Mode"
+" v2 (advanced), strict regional defaults, GPC and consent analytics. You can"
+" review and change every setting afterwards."
+msgstr ""
+"Un clic applique les valeurs par défaut recommandées du RGPD et les "
+"enregistre : préréglages de cookies dans le registre, blocage des scripts "
+"avant le consentement, Google Consent Mode v2 (avancé), valeurs régionales "
+"strictes par défaut, GPC et analyse du consentement. Vous pouvez ensuite "
+"vérifier et modifier chaque réglage."
+
+#: includes/class-pn-cookies-manager-settings.php:1648
+msgid ""
+"One licence for the whole suite (1, 5 or unlimited sites), plus priority "
+"support"
+msgstr ""
+"Une licence pour toute la suite (1, 5 ou sites illimités), plus une "
+"assistance prioritaire"
+
+#: includes/class-pn-cookies-manager-settings.php:1185
+msgid ""
+"One line, entries separated by semicolons: id:name:purposes. The ID is the "
+"IAB Global Vendor List ID (1-4095), the name is optional, and purposes are "
+"TCF purpose IDs 1-10. Example: 755:Google Advertising Products:1,2,3,4,7. A "
+"vendor receives consent only when every purpose it declares is granted by "
+"the banner categories. This is a local list you maintain: nothing is fetched"
+" from IAB, vendor purposes are not verified against the Global Vendor List, "
+"and at most 200 vendors are kept. Invalid entries are dropped when saving."
+msgstr ""
+"Une ligne, entrées séparées par des points-virgules : id:name:purposes. L'ID"
+" est l'ID de la Global Vendor List de l'IAB (1-4095), le nom est facultatif,"
+" et les finalités sont les ID de finalité TCF 1-10. Exemple : 755:Google "
+"Advertising Products:1,2,3,4,7. Un fournisseur ne reçoit le consentement que"
+" lorsque chaque finalité qu'il déclare est accordée par les catégories de la"
+" bannière. Il s'agit d'une liste locale que vous tenez à jour : rien n'est "
+"récupéré auprès de l'IAB, les finalités des fournisseurs ne sont pas "
+"vérifiées par rapport à la Global Vendor List, et 200 fournisseurs au "
+"maximum sont conservés. Les entrées invalides sont supprimées lors de "
+"l'enregistrement."
+
+#: includes/class-pn-cookies-manager-settings.php:1769
+msgid "Online courses, lessons, quizzes and verifiable certificates (LMS)."
+msgstr "Cours en ligne, leçons, quiz et certificats vérifiables (LMS)."
+
+#: includes/class-pn-cookies-manager-scanner.php:905
+msgid "Only http and https URLs can be scanned."
+msgstr "Seules les URL http et https peuvent être scannées."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:487
+msgid "Opt back in"
+msgstr "Se réinscrire"
+
+#: includes/class-pn-cookies-manager-settings.php:1110
+msgid ""
+"Optional, off by default: CCPA/CPRA \"Do Not Sell or Share\" opt-out for "
+"California/US visitors, experimental (non-certified) IAB TCF v2.2 basics for"
+" programmatic advertising, and sharing one consent across your subdomains. "
+"Nothing here changes the banner, Google Consent Mode v2 or the consent log "
+"until you turn it on."
+msgstr ""
+"Facultatif, désactivé par défaut : désinscription CCPA/CPRA \"Do Not Sell or"
+" Share\" pour les visiteurs de Californie/des États-Unis, bases "
+"expérimentales (non certifiées) de l'IAB TCF v2.2 pour la publicité "
+"programmatique, et partage d'un consentement entre vos sous-domaines. Rien "
+"ici ne modifie la bannière, Google Consent Mode v2 ou le journal de "
+"consentement tant que vous ne l'activez pas."
+
+#: includes/class-pn-cookies-manager-settings.php:1144
+msgid ""
+"Optional. Create a page containing the [pn-cookies-manager-ccpa-opt-out] "
+"shortcode and paste its URL here: the Do Not Sell link will point to that "
+"page. Leave empty and clicking the link opts the visitor out directly, with "
+"no page in between. Only http(s) URLs or paths starting with / are accepted."
+msgstr ""
+"Facultatif. Créez une page contenant le shortcode [pn-cookies-manager-ccpa-"
+"opt-out] et collez son URL ici : le lien Do Not Sell pointera vers cette "
+"page. Laissez vide et un clic sur le lien désinscrit directement le "
+"visiteur, sans page intermédiaire. Seules les URL http(s) ou les chemins "
+"commençant par / sont acceptés."
+
+#: includes/class-pn-cookies-manager-settings.php:1207
+msgid ""
+"Optional. Set your registrable parent domain (e.g. example.com for "
+"www.example.com, shop.example.com and blog.example.com) and the consent "
+"cookie, the CCPA opt-out cookie and the euconsent-v2 cookie are written for "
+"that domain, so one choice is shared by every subdomain. Requirements: the "
+"same plugin and the same value must be configured on every subdomain, all "
+"subdomains must be under the same registrable domain, and HTTPS is strongly "
+"recommended. The value is validated against this site host and rejected "
+"(cookies stay host-only) when it is not a parent domain of this site, is a "
+"public suffix such as co.uk, or is an IP/localhost. Leave empty for the "
+"default host-only cookies. Changing this later does not migrate existing "
+"host-only cookies; visitors choose again once."
+msgstr ""
+"Facultatif. Définissez votre domaine parent enregistrable (par ex. "
+"example.com pour www.example.com, shop.example.com et blog.example.com) et "
+"le cookie de consentement, le cookie de désinscription CCPA et le cookie "
+"euconsent-v2 sont écrits pour ce domaine, de sorte qu'un choix est partagé "
+"par chaque sous-domaine. Exigences : la même extension et la même valeur "
+"doivent être configurées sur chaque sous-domaine, tous les sous-domaines "
+"doivent être sous le même domaine enregistrable, et HTTPS est fortement "
+"recommandé. La valeur est validée par rapport à l'hôte de ce site et rejetée"
+" (les cookies restent limités à l'hôte) lorsqu'elle n'est pas un domaine "
+"parent de ce site, est un suffixe public tel que co.uk, ou est une "
+"IP/localhost. Laissez vide pour les cookies limités à l'hôte par défaut. "
+"Modifier ceci ultérieurement ne migre pas les cookies existants limités à "
+"l'hôte ; les visiteurs choisissent à nouveau une fois."
+
+#: includes/class-pn-cookies-manager-settings.php:1094
+msgid "Other / server (X-Country, GeoIP)"
+msgstr "Autre / serveur (X-Country, GeoIP)"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:176
+msgid "Other cookies:"
+msgstr "Autres cookies :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:147
+msgid "Owner:"
+msgstr "Propriétaire :"
+
+#: includes/class-pn-cookies-manager-settings.php:1653
+msgid ""
+"PN Cookies Manager free stays complete: every current feature keeps working "
+"without Pro, with nothing locked, time-limited or quota-limited."
+msgstr ""
+"PN Cookies Manager gratuit reste complet : chaque fonctionnalité actuelle "
+"continue de fonctionner sans Pro, sans rien de verrouillé, de limité dans le"
+" temps ou de limité par quota."
+
+#: includes/class-pn-cookies-manager-analytics.php:811
+msgid "PN Cookies Manager – Analytics"
+msgstr "PN Cookies Manager – Analytics"
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:539
+msgid ""
+"PN Cookies Manager: experimental TCF is enabled but the vendor list is "
+"empty, so no vendor will receive consent through __tcfapi. Add vendors under"
+" Regional Privacy & Cross-Subdomain in the plugin settings, or turn TCF off."
+msgstr ""
+"PN Cookies Manager : le TCF expérimental est activé mais la liste des "
+"fournisseurs est vide, donc aucun fournisseur ne recevra de consentement via"
+" __tcfapi. Ajoutez des fournisseurs sous Regional Privacy & Cross-Subdomain "
+"dans les réglages de l'extension, ou désactivez le TCF."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:533
+msgid ""
+"PN Cookies Manager: the cross-subdomain cookie domain \"%s\" is not a valid "
+"parent domain of this site, so consent cookies stay host-only. Fix it under "
+"Regional Privacy & Cross-Subdomain in the plugin settings."
+msgstr ""
+"PN Cookies Manager : le domaine de cookie inter-sous-domaines \"%s\" n'est "
+"pas un domaine parent valide de ce site, donc les cookies de consentement "
+"restent limités à l'hôte. Corrigez-le sous Regional Privacy & Cross-"
+"Subdomain dans les réglages de l'extension."
+
+#: includes/class-pn-cookies-manager-settings.php:2115
+msgid ""
+"PN Cookies Manager: this site looks like it is behind %1$s, but no trusted "
+"proxy is configured, so geolocation headers are ignored and regional consent"
+" defaults use the geolocation fallback. If the site really is behind %1$s, "
+"enable it under Privacy &amp; Compliance &gt; Trusted proxy for geolocation "
+"in the <a href=\"%2$s\">plugin settings</a>."
+msgstr ""
+"PN Cookies Manager : ce site semble être derrière %1$s, mais aucun proxy de "
+"confiance n'est configuré, donc les en-têtes de géolocalisation sont ignorés"
+" et les valeurs régionales de consentement par défaut utilisent la solution "
+"de repli de géolocalisation. Si le site est réellement derrière %1$s, "
+"activez-le sous Privacy &amp; Compliance &gt; Trusted proxy for geolocation "
+"dans les <a href=\"%2$s\">réglages de l'extension</a>."
+
+#: includes/class-pn-cookies-manager-ai.php:374
+msgid "PN Suite"
+msgstr "PN Suite"
+
+#: includes/class-pn-cookies-manager-settings.php:1643
+msgid ""
+"PN Suite Pro is a separate add-on for the whole PN suite, sold and installed"
+" outside WordPress.org. For PN Cookies Manager it adds:"
+msgstr ""
+"PN Suite Pro est un module complémentaire distinct pour toute la suite PN, "
+"vendu et installé en dehors de WordPress.org. Pour PN Cookies Manager, il "
+"ajoute :"
+
+#: includes/class-pn-cookies-manager-settings.php:1641
+msgid ""
+"PN Suite Pro is active on this site, so there is nothing to upgrade here."
+msgstr ""
+"PN Suite Pro est actif sur ce site, il n’y a donc rien à mettre à niveau "
+"ici."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1308
+msgid "Pages"
+msgstr "Pages"
+
+#: includes/class-pn-cookies-manager-settings.php:833
+msgid "Pages per scheduled scan"
+msgstr "Pages par scan programmé"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1262
+msgid "Pages sampled:"
+msgstr "Pages échantillonnées :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:35
+msgid "Performance cookies"
+msgstr "Cookies de performance"
+
+#: includes/class-pn-cookies-manager-settings.php:1547
+msgid "Performance:"
+msgstr "Performance :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1267
+msgid "Present before consent (latest scan)"
+msgstr "Présents avant le consentement (dernier scan)"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:284
+msgid "Preview"
+msgstr "Aperçu"
+
+#: includes/class-pn-cookies-manager-settings.php:1651
+msgid ""
+"Pricing placeholder: plans and pricing will be published at "
+"padresenlanube.com."
+msgstr ""
+"Espace réservé pour les tarifs : les plans et les prix seront publiés sur "
+"padresenlanube.com."
+
+#: includes/class-pn-cookies-manager-settings.php:1640
+msgid "Pro active"
+msgstr "Pro actif"
+
+#: includes/class-pn-cookies-manager-settings.php:1598
+msgid "Quick Setup"
+msgstr "Configuration rapide"
+
+#: includes/class-pn-cookies-manager-ajax.php:880
+msgid "Quick Setup complete: recommended GDPR defaults applied and saved."
+msgstr ""
+"Configuration rapide terminée : les valeurs par défaut recommandées pour le "
+"RGPD ont été appliquées et enregistrées."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:280
+msgid "Raw HTML"
+msgstr "HTML brut"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1304
+msgid "Recent scheduled scans"
+msgstr "Scans planifiés récents"
+
+#: includes/class-pn-cookies-manager-settings.php:1109
+msgid "Regional Privacy & Cross-Subdomain"
+msgstr "Confidentialité régionale et inter-sous-domaines"
+
+#: includes/class-pn-cookies-manager-settings.php:1089
+msgid ""
+"Regional consent defaults only trust geolocation headers from the proxy "
+"selected here. Leave empty unless this site really sits behind that proxy: "
+"otherwise any visitor could spoof the header and change their regional "
+"defaults. With no trusted proxy, the geolocation fallback above applies."
+msgstr ""
+"Les valeurs régionales par défaut du consentement ne font confiance qu'aux "
+"en-têtes de géolocalisation provenant du proxy sélectionné ici. Laissez ce "
+"champ vide sauf si ce site se trouve réellement derrière ce proxy : sinon, "
+"n'importe quel visiteur pourrait usurper l'en-tête et modifier ses valeurs "
+"régionales par défaut. Sans proxy de confiance, la solution de repli de "
+"géolocalisation ci-dessus s'applique."
+
+#: includes/class-pn-cookies-manager-settings.php:1568
+msgid "Regional defaults:"
+msgstr "Valeurs régionales par défaut :"
+
+#: includes/class-pn-cookies-manager-settings.php:1923
+msgid "Reloading to show the applied settings…"
+msgstr "Rechargement pour afficher les réglages appliqués…"
+
+#: includes/class-pn-cookies-manager-common.php:472
+msgid "Remove"
+msgstr "Retirer"
+
+#: includes/class-pn-cookies-manager-forms.php:220
+msgid "Remove %s"
+msgstr "Retirer %s"
+
+#: includes/class-pn-cookies-manager-forms.php:314
+msgid "Replace file"
+msgstr "Remplacer le fichier"
+
+#: includes/class-pn-cookies-manager-analytics.php:683
+msgid "Review banner settings"
+msgstr "Vérifiez les réglages de la bannière"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:993
+msgid "Review the full change report and register or block anything new:"
+msgstr ""
+"Consultez le rapport complet des modifications et enregistrez ou bloquez "
+"tout nouvel élément :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1206
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1212
+msgid "Run scan now"
+msgstr "Lancer le scan maintenant"
+
+#: includes/class-pn-cookies-manager-settings.php:1825
+msgid "Save"
+msgstr "Enregistrer"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1041
+msgid "Save your settings changes first, then run the scan."
+msgstr ""
+"Enregistrez d'abord vos modifications des réglages, puis lancez le scan."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1148
+msgid "Scan complete. Found %1$d cookies on %2$d pages."
+msgstr "Scan terminé. %1$d cookies trouvés sur %2$d pages."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1040
+msgid "Scan complete. Reloading the report..."
+msgstr "Scan terminé. Rechargement du rapport..."
+
+#: includes/class-pn-cookies-manager-ajax.php:414
+msgid "Scan completed. Found %1$d cookies on %2$d pages."
+msgstr "Scan terminé. %1$d cookies trouvés sur %2$d pages."
+
+#: includes/class-pn-cookies-manager-ajax.php:354
+#: includes/class-pn-cookies-manager-ajax.php:405
+msgid ""
+"Scan completed. Found %1$d cookies on %2$d pages. Warning: Failed to save "
+"scan history."
+msgstr ""
+"Scan terminé. %1$d cookies trouvés sur %2$d pages. Avertissement : échec de "
+"l'enregistrement de l'historique des scans."
+
+#: includes/class-pn-cookies-manager-ajax.php:360
+msgid "Scan completed. Found %1$d unique cookies on %2$d pages."
+msgstr "Scan terminé. %1$d cookies uniques trouvés sur %2$d pages."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1295
+msgid "Scan errors"
+msgstr "Erreurs de scan"
+
+#: includes/class-pn-cookies-manager-scanner.php:914
+msgid "Scanning is restricted to the standard http/https ports."
+msgstr "Le scan est limité aux ports http/https standard."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1038
+msgid "Scanning... this can take up to a minute."
+msgstr "Scan en cours... cela peut prendre jusqu'à une minute."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1329
+msgid "Scheduled"
+msgstr "Planifié"
+
+#: includes/class-pn-cookies-manager-settings.php:868
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1185
+msgid "Scheduled scan report"
+msgstr "Rapport de scan planifié"
+
+#: includes/class-pn-cookies-manager-settings.php:823
+msgid "Scheduled weekly scan"
+msgstr "Scan hebdomadaire planifié"
+
+#: includes/class-pn-cookies-manager-ajax.php:876
+msgid "Script blocking before consent: enabled with the default patterns."
+msgstr ""
+"Blocage des scripts avant le consentement : activé avec les motifs par "
+"défaut."
+
+#: includes/class-pn-cookies-manager-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Décorations saisonnières"
+
+#: includes/class-pn-cookies-manager-settings.php:1650
+msgid "See PN Suite Pro at padresenlanube.com"
+msgstr "Voir PN Suite Pro sur padresenlanube.com"
+
+#: includes/class-pn-cookies-manager-settings.php:847
+msgid ""
+"Send an email only when a weekly scan finds relevant changes (new cookies or"
+" new pre-consent cookies/scripts). No email is sent when nothing changes, "
+"and never for the first baseline scan."
+msgstr ""
+"Envoyez un e-mail uniquement lorsqu’une analyse hebdomadaire détecte des "
+"changements pertinents (nouveaux cookies ou nouveaux cookies/scripts pré-"
+"consentement). Aucun e-mail n’est envoyé lorsque rien ne change, et jamais "
+"pour la première analyse de référence."
+
+#: includes/class-pn-cookies-manager-settings.php:1126
+msgid "Show the Do Not Sell link to"
+msgstr "Afficher le lien Ne pas vendre à"
+
+#: includes/class-pn-cookies-manager-settings.php:857
+msgid "Site admin email"
+msgstr "E-mail de l’administrateur du site"
+
+#: includes/class-pn-cookies-manager-settings.php:1535
+msgid "Status:"
+msgstr "Statut :"
+
+#: includes/class-pn-cookies-manager-tutorial.php:269
+msgid "Step %1$d of %2$d"
+msgstr "Étape %1$d sur %2$d"
+
+#: includes/class-pn-cookies-manager-settings.php:1638
+msgid "Suite Pro"
+msgstr "Suite Pro"
+
+#: includes/class-pn-cookies-manager-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Pages de la suite uniquement"
+
+#: includes/class-pn-cookies-manager-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Pages de la suite uniquement applique les décorations là où cette suite "
+"affiche sa propre interface. Toute la plateforme les applique sur chaque "
+"page frontale et d’administration du site, boutons du thème inclus. "
+"L’activer dans n’importe quelle extension de la suite l’active pour toute la"
+" plateforme."
+
+#: includes/class-pn-cookies-manager-settings.php:1603
+#: includes/class-pn-cookies-manager-settings.php:1678
+msgid "Support"
+msgstr "Assistance"
+
+#: includes/class-pn-cookies-manager-settings.php:1170
+msgid "TCF CMP ID"
+msgstr "ID CMP TCF"
+
+#: includes/class-pn-cookies-manager-settings.php:1193
+msgid "TCF publisher country code"
+msgstr "Code pays de l’éditeur TCF"
+
+#: includes/class-pn-cookies-manager-settings.php:1182
+msgid "TCF vendor list (minimal, local)"
+msgstr "Liste des fournisseurs TCF (minimale, locale)"
+
+msgid "Tasks Manager"
+msgstr "Tasks Manager"
+
+#: includes/class-pn-cookies-manager-scanner.php:354
+msgid "The URL redirected too many times."
+msgstr "L’URL a redirigé trop de fois."
+
+#: includes/class-pn-cookies-manager-analytics.php:851
+msgid ""
+"The consent proof log holds %s entries. Consider exporting it and purging "
+"old records; the daily automatic purge uses the retention set below."
+msgstr ""
+"Le journal des preuves de consentement contient %s entrées. Envisagez de "
+"l’exporter et de purger les anciens enregistrements ; la purge automatique "
+"quotidienne utilise la durée de conservation définie ci-dessous."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1238
+msgid ""
+"The last scan could not fetch any page, so no comparison was made. The "
+"previous successful report is still the baseline."
+msgstr ""
+"La dernière analyse n’a pu récupérer aucune page, donc aucune comparaison "
+"n’a été effectuée. Le rapport réussi précédent reste la référence."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1338
+msgid "The latest %d reports are kept; older ones are deleted automatically."
+msgstr ""
+"Les %d rapports les plus récents sont conservés ; les plus anciens sont "
+"supprimés automatiquement."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:173
+msgid "The processing of your data through cookies is based on:"
+msgstr "Le traitement de vos données via les cookies repose sur :"
+
+#: includes/class-pn-cookies-manager-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "La section de réglages demandée est introuvable."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1039
+msgid "The scan could not be completed. Please try again."
+msgstr "L’analyse n’a pas pu être terminée. Veuillez réessayer."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1139
+msgid ""
+"The scan could not fetch any page. Reloading to show the errors in the "
+"report (for example, sites resolving to a private IP cannot be scanned)."
+msgstr ""
+"L’analyse n’a pu récupérer aucune page. Rechargement pour afficher les "
+"erreurs dans le rapport (par exemple, les sites se résolvant vers une IP "
+"privée ne peuvent pas être analysés)."
+
+#: includes/class-pn-cookies-manager-scanner.php:330
+msgid "The scan timed out."
+msgstr "L’analyse a expiré."
+
+#: includes/class-pn-cookies-manager-notifications.php:172
+msgid "The scheduled cookie scan found relevant changes."
+msgstr "L’analyse planifiée des cookies a détecté des changements pertinents."
+
+#: includes/class-pn-cookies-manager-notifications.php:169
+msgid "The scheduled cookie scan found relevant changes: %s."
+msgstr ""
+"L’analyse planifiée des cookies a détecté des changements pertinents : %s."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:959
+msgid ""
+"The weekly cookie scan on %s found changes that may need your attention."
+msgstr ""
+"L'analyse hebdomadaire des cookies du %s a détecté des changements qui "
+"peuvent requérir votre attention."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:49
+msgid ""
+"These cookies are essential for the website to function properly. They "
+"cannot be disabled as they are required for basic site operations such as "
+"security, session management and accessibility."
+msgstr ""
+"Ces cookies sont essentiels au bon fonctionnement du site web. Ils ne "
+"peuvent pas être désactivés, car ils sont requis pour les opérations de base"
+" du site telles que la sécurité, la gestion de session et l'accessibilité."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:53
+msgid ""
+"These cookies are used to deliver relevant advertisements and to track the "
+"performance of advertising campaigns. They may also be used to limit the "
+"number of times you see an ad."
+msgstr ""
+"Ces cookies sont utilisés pour diffuser des publicités pertinentes et suivre"
+" les performances des campagnes publicitaires. Ils peuvent également être "
+"utilisés pour limiter le nombre de fois où vous voyez une publicité."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:52
+msgid ""
+"These cookies collect information about how users use the website, such as "
+"which pages they visit most often, to help us optimize website performance."
+msgstr ""
+"Ces cookies collectent des informations sur la façon dont les utilisateurs "
+"utilisent le site web, telles que les pages qu'ils visitent le plus souvent,"
+" afin de nous aider à optimiser les performances du site web."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:50
+msgid ""
+"These cookies enable the website to remember choices you make (such as your "
+"language or the region you are in) and provide enhanced, more personal "
+"features."
+msgstr ""
+"Ces cookies permettent au site web de mémoriser les choix que vous faites "
+"(tels que votre langue ou la région dans laquelle vous vous trouvez) et "
+"offrent des fonctionnalités améliorées et plus personnelles."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:51
+msgid ""
+"These cookies help us understand how visitors interact with the website by "
+"collecting and reporting information anonymously. They allow us to improve "
+"the site continuously."
+msgstr ""
+"Ces cookies nous aident à comprendre comment les visiteurs interagissent "
+"avec le site web en collectant et en communiquant des informations de "
+"manière anonyme. Ils nous permettent d'améliorer le site en continu."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1290
+msgid "Third-party hosts correctly blocked before consent:"
+msgstr "Hôtes tiers correctement bloqués avant le consentement :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:188
+msgid ""
+"This Cookie Policy may be updated periodically to reflect changes in the "
+"cookies we use or due to legislative changes. We recommend reviewing this "
+"page regularly."
+msgstr ""
+"Cette politique relative aux cookies peut être mise à jour périodiquement "
+"pour refléter les changements dans les cookies que nous utilisons ou en "
+"raison de changements législatifs. Nous vous recommandons de consulter cette"
+" page régulièrement."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1242
+msgid ""
+"This is the baseline report. Future weekly scans will be compared against "
+"it."
+msgstr ""
+"Il s'agit du rapport de référence. Les analyses hebdomadaires futures seront"
+" comparées à celui-ci."
+
+#: includes/class-pn-cookies-manager-settings.php:1505
+msgid "Total cookies:"
+msgstr "Total des cookies :"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1307
+msgid "Trigger"
+msgstr "Déclencheur"
+
+#: includes/class-pn-cookies-manager-settings.php:1088
+msgid "Trusted proxy for geolocation"
+msgstr "Proxy de confiance pour la géolocalisation"
+
+#: includes/class-pn-cookies-manager-settings.php:1196
+msgid ""
+"Two-letter country code of the publisher establishment encoded in the TC "
+"string (publisherCC). Leave empty for ES."
+msgstr ""
+"Code pays à deux lettres de l'établissement de l'éditeur encodé dans la "
+"chaîne TC (publisherCC). Laissez vide pour ES."
+
+#: includes/class-pn-cookies-manager-settings.php:1131
+msgid "US visitors only (needs trusted proxy)"
+msgstr "Visiteurs des États-Unis uniquement (nécessite un proxy de confiance)"
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:471
+msgid ""
+"Under the California Consumer Privacy Act (CCPA), as amended by the CPRA, "
+"you have the right to opt out of the sale or sharing of your personal "
+"information, including for cross-context behavioral advertising. Use the "
+"button below to exercise that right on this website. Your choice is stored "
+"in a cookie on this device and applies until you change it here or clear "
+"your cookies."
+msgstr ""
+"En vertu du California Consumer Privacy Act (CCPA), tel que modifié par le "
+"CPRA, vous avez le droit de refuser la vente ou le partage de vos "
+"informations personnelles, y compris pour la publicité comportementale "
+"inter-contextes. Utilisez le bouton ci-dessous pour exercer ce droit sur ce "
+"site web. Votre choix est stocké dans un cookie sur cet appareil et "
+"s'applique jusqu'à ce que vous le modifiiez ici ou que vous effaciez vos "
+"cookies."
+
+#: includes/class-pn-cookies-manager-forms.php:251
+#: includes/class-pn-cookies-manager-forms.php:299
+msgid "Upload a file"
+msgstr "Téléverser un fichier"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Upload a video"
+msgstr "Téléverser une vidéo"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+#: includes/class-pn-cookies-manager-forms.php:305
+msgid "Upload an audio file"
+msgstr "Téléverser un fichier audio"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+#: includes/class-pn-cookies-manager-forms.php:308
+msgid "Upload an image"
+msgstr "Téléverser une image"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+msgid "Upload audio files"
+msgstr "Téléverser des fichiers audio"
+
+#: includes/class-pn-cookies-manager-forms.php:251
+msgid "Upload files"
+msgstr "Téléverser des fichiers"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+msgid "Upload images"
+msgstr "Téléverser des images"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+msgid "Upload videos"
+msgstr "Téléverser des vidéos"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:176
+msgid "User consent (Art. 6.1.a GDPR), granted through the cookie banner."
+msgstr ""
+"Consentement de l'utilisateur (art. 6.1.a RGPD), accordé via la bannière de "
+"cookies."
+
+#: includes/class-pn-cookies-manager-settings.php:1093
+msgid "Vercel (X-Vercel-IP-Country)"
+msgstr "Vercel (X-Vercel-IP-Country)"
+
+#: templates/pn-cookies-manager-banner.php:55
+#: includes/class-pn-cookies-manager-settings.php:619
+#: includes/admin/class-pn-cookies-manager-admin.php:82
+msgid ""
+"We use cookies to improve your experience. Choose which categories you "
+"accept; you can change your choice at any time."
+msgstr ""
+"Nous utilisons des cookies pour améliorer votre expérience. Choisissez les "
+"catégories que vous acceptez ; vous pouvez modifier votre choix à tout "
+"moment."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:475
+msgid ""
+"We will not sell or share your personal information from this browser, and "
+"advertising cookies are disabled."
+msgstr ""
+"Nous ne vendrons ni ne partagerons vos informations personnelles depuis ce "
+"navigateur, et les cookies publicitaires sont désactivés."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1199
+msgid ""
+"Weekly scan is off. Turn it on above to get a change report and email alerts"
+" when new cookies or pre-consent scripts appear."
+msgstr ""
+"L'analyse hebdomadaire est désactivée. Activez-la ci-dessus pour obtenir un "
+"rapport des changements et des alertes par e-mail lorsque de nouveaux "
+"cookies ou des scripts pré-consentement apparaissent."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1196
+msgid "Weekly scan is on and will be scheduled shortly."
+msgstr "L'analyse hebdomadaire est activée et sera planifiée sous peu."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1192
+msgid "Weekly scan is on. Next run: %s."
+msgstr "L'analyse hebdomadaire est activée. Prochaine exécution : %s."
+
+#: includes/class-pn-cookies-manager-settings.php:862
+msgid ""
+"Where change alerts are sent. Pre-filled with the site admin email address; "
+"change it to send alerts to a different address."
+msgstr ""
+"Où les alertes de changement sont envoyées. Prérempli avec l'adresse e-mail "
+"de l'administrateur du site ; modifiez-la pour envoyer les alertes à une "
+"autre adresse."
+
+#: includes/class-pn-cookies-manager-settings.php:1645
+msgid ""
+"White-label cookie banner with your agency logo and colours (stored free "
+"settings untouched)"
+msgstr ""
+"Bandeau de cookies en marque blanche avec le logo et les couleurs de votre "
+"agence (réglages gratuits enregistrés inchangés)"
+
+#: includes/class-pn-cookies-manager-seasonal.php:124
+msgid "Whole platform"
+msgstr "Toute la plateforme"
+
+#: includes/class-pn-cookies-manager-notifications.php:104
+msgid "You %s on this site."
+msgstr "Vous %s sur ce site."
+
+#: includes/class-pn-cookies-manager-ajax.php:109
+msgid "You are not authorized to perform this action."
+msgstr "Vous n’êtes pas autorisé à effectuer cette action."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:996
+msgid ""
+"You are receiving this because scheduled scan email alerts are enabled in PN"
+" Cookies Manager > Settings > Cookie Scanner. No email is sent when a weekly"
+" scan finds no relevant changes."
+msgstr ""
+"Vous recevez ceci parce que les alertes par e-mail des analyses planifiées "
+"sont activées dans PN Cookies Manager > Réglages > Cookie Scanner. Aucun "
+"e-mail n'est envoyé lorsqu'une analyse hebdomadaire ne trouve aucun "
+"changement pertinent."
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:163
+msgid ""
+"You can manage your cookie preferences at any time by clicking the cookie "
+"settings icon on our website, or through your browser settings:"
+msgstr ""
+"Vous pouvez gérer vos préférences en matière de cookies à tout moment en "
+"cliquant sur l'icône des réglages de cookies sur notre site web, ou via les "
+"réglages de votre navigateur :"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:216
+msgid "You do not have permission to access this page."
+msgstr "Vous n’avez pas la permission d’accéder à cette page."
+
+#: includes/class-pn-cookies-manager-ajax.php:759
+msgid "You do not have permission to auto-configure this plugin."
+msgstr ""
+"Vous n'avez pas l'autorisation de configurer automatiquement cette "
+"extension."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1103
+msgid "You do not have permission to do this."
+msgstr "Vous n'avez pas l'autorisation de faire cela."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1123
+msgid "You do not have permission to run a cookie scan."
+msgstr "Vous n'avez pas l'autorisation de lancer une analyse des cookies."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1177
+msgid "You do not have permission to view the scheduled scan report."
+msgstr ""
+"Vous n'avez pas l'autorisation de consulter le rapport d'analyse planifiée."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:478
+msgid "You have not opted out on this browser yet."
+msgstr "Vous ne vous êtes pas encore opposé sur ce navigateur."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:474
+msgid "You have opted out."
+msgstr "Vous vous êtes opposé."
+
+#: includes/class-pn-cookies-manager-privacy-extras.php:481
+msgid ""
+"Your browser is also sending a Global Privacy Control (GPC) signal, which we"
+" honor as an opt-out."
+msgstr ""
+"Votre navigateur envoie également un signal Global Privacy Control (GPC), "
+"que nous respectons comme une opposition."
+
+#: includes/class-pn-cookies-manager-settings.php:1175
+msgid ""
+"Your registered IAB CMP ID, if you have one. 0 (default) means unregistered "
+"placeholder: vendors that validate the CMP ID will reject the TC string. "
+"Only use an ID that is registered to you."
+msgstr ""
+"Votre ID CMP IAB enregistré, si vous en avez un. 0 (par défaut) signifie un "
+"espace réservé non enregistré : les fournisseurs qui valident l'ID CMP "
+"rejetteront la chaîne TC. N'utilisez qu'un ID qui vous est enregistré."
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:999
+msgid "[%s] Cookie scan: new cookies or pre-consent scripts detected"
+msgstr ""
+"[%s] Analyse des cookies : nouveaux cookies ou scripts pré-consentement "
+"détectés"
+
+#: includes/class-pn-cookies-manager-notifications.php:84
+msgid "accepted all cookies"
+msgstr "a accepté tous les cookies"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1255
+msgid "manual"
+msgstr "manuel"
+
+#: includes/class-pn-cookies-manager-notifications.php:89
+msgid "opted back in to the sale/sharing of personal data"
+msgstr "s'est réinscrit à la vente/au partage des données personnelles"
+
+#: includes/class-pn-cookies-manager-notifications.php:88
+msgid "opted out of the sale/sharing of personal data"
+msgstr "s'est opposé à la vente/au partage des données personnelles"
+
+#: includes/class-pn-cookies-manager-notifications.php:93
+msgid "recorded a cookie consent decision"
+msgstr "a enregistré une décision de consentement aux cookies"
+
+#: includes/class-pn-cookies-manager-notifications.php:85
+msgid "rejected all non-necessary cookies"
+msgstr "a rejeté tous les cookies non nécessaires"
+
+#: includes/class-pn-cookies-manager-notifications.php:86
+msgid "saved a custom cookie choice"
+msgstr "a enregistré un choix de cookies personnalisé"
+
+#: includes/class-pn-cookies-manager-scheduled-scan.php:1255
+msgid "scheduled"
+msgstr "planifié"
+
+#: includes/class-pn-cookies-manager-notifications.php:87
+msgid "sent a Global Privacy Control signal"
+msgstr "a envoyé un signal Global Privacy Control"

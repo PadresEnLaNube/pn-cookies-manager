@@ -240,6 +240,10 @@
         iframes[k].src = iframes[k].getAttribute('data-src');
         iframes[k].removeAttribute('data-src');
         iframes[k].removeAttribute('data-consent-category');
+        // Unhide the iframe: while blocked it carries this class so
+        // the stylesheet keeps it display:none and it cannot cover
+        // the placeholder and swallow its button's clicks.
+        iframes[k].classList.remove('pncm-blocked-iframe');
         // Remove placeholder if exists
         var placeholder = iframes[k].previousElementSibling;
         if (placeholder && placeholder.classList.contains('pncm-iframe-placeholder')) {

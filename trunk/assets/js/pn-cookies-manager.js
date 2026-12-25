@@ -484,7 +484,7 @@
 
     // Fallback function for older browsers
     function fallback_copy_text_to_clipboard(text) {
-      var pn_cookies_manager_temp = $('<textarea>');
+      var pn_cookies_manager_temp = $('<textarea aria-hidden="true" tabindex="-1">');
       $('body').append(pn_cookies_manager_temp);
       pn_cookies_manager_temp.val(text).select();
       try {

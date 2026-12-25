@@ -2931,7 +2931,7 @@ msgid ""
 "legitimate-interest purposes are always off. Off by default."
 msgstr ""
 "EXPERIMENTAL: este complemento non é un CMP IAB rexistrado e esta función "
-"non está certificado por IAB, polo que non presente a súa saída como "
+"non está certificado por IAB, polo que non presentes a túa saída como "
 "consentimento certificado de TCF e non confíes nel cando se requira "
 "contractualmente un CMP rexistrado. Cando está activado, ofrece unha xanela "
 "básica.__tcfapi stub (ping, getTCData, addEventListener, "
@@ -3741,3 +3741,155 @@ msgstr "Cookies funcionais"
 
 msgid "Cookies List"
 msgstr "Lista de cookies"
+
+#: includes/class-pn-cookies-manager-seasonal.php:138
+msgid "%s decoration"
+msgstr "Decoración de %s"
+
+#: includes/class-pn-cookies-manager-seasonal.php:143
+msgid "Always on"
+msgstr "Sempre activado"
+
+#: includes/class-pn-cookies-manager-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automático (na tempada)"
+
+#: includes/class-pn-cookies-manager-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"Automático móstrao do %1$s ao %2$s. Sempre activado móstrao todo o ano. "
+"Desactivado nunca o mostra."
+
+#: includes/class-pn-cookies-manager-settings.php:311
+msgid "Banner preview"
+msgstr "Vista previa do banner"
+
+#: includes/class-pn-cookies-manager-seasonal.php:80
+msgid "Christmas"
+msgstr "Nadal"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+#: includes/class-pn-cookies-manager-forms.php:317
+msgid "Click to choose or drag and drop the file here"
+msgstr "Fai clic para escoller ou arrastra e solta o ficheiro aquí"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+msgid "Click to choose or drag and drop the files here"
+msgstr "Fai clic para escoller ou arrastra e solta os ficheiros aquí"
+
+#: includes/class-pn-cookies-manager-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Alcance da decoración"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:295
+msgid "Generated Gutenberg blocks"
+msgstr "Bloques de Gutenberg xerados"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:310
+msgid "Generated HTML code"
+msgstr "Código HTML xerado"
+
+#: includes/class-pn-cookies-manager-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-pn-cookies-manager-settings.php:1811
+msgid "Import settings file"
+msgstr "Importar o ficheiro de configuración"
+
+#: includes/class-pn-cookies-manager-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Interruptor principal das decoracións estacionais deste complemento. Cando "
+"está activado, a decoración do período actual aplícase automaticamente nas "
+"súas datas. Abaixo tamén podes forzar unha decoración todo o ano ou "
+"desactivar un período."
+
+#: includes/class-pn-cookies-manager-seasonal.php:144
+msgid "Off"
+msgstr "Desactivado"
+
+#: includes/class-pn-cookies-manager-common.php:472
+msgid "Remove"
+msgstr "Eliminar"
+
+#: includes/class-pn-cookies-manager-forms.php:220
+msgid "Remove %s"
+msgstr "Quitar %s"
+
+#: includes/class-pn-cookies-manager-forms.php:314
+msgid "Replace file"
+msgstr "Substituír o ficheiro"
+
+#: includes/class-pn-cookies-manager-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Decoracións estacionais"
+
+#: includes/class-pn-cookies-manager-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Só páxinas da suite"
+
+#: includes/class-pn-cookies-manager-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"Só páxinas da suite aplica as decoracións onde esta suite mostra a súa "
+"propia interface. Toda a plataforma aplícaas en cada páxina pública e de "
+"administración do sitio, incluídos os botóns do tema. Activalo en calquera "
+"complemento da suite actívao para toda a plataforma."
+
+#: includes/class-pn-cookies-manager-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "Non se puido atopar a sección de configuración solicitada."
+
+#: includes/class-pn-cookies-manager-forms.php:251
+#: includes/class-pn-cookies-manager-forms.php:299
+msgid "Upload a file"
+msgstr "Subir un ficheiro"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Upload a video"
+msgstr "Subir un vídeo"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+#: includes/class-pn-cookies-manager-forms.php:305
+msgid "Upload an audio file"
+msgstr "Subir un ficheiro de audio"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+#: includes/class-pn-cookies-manager-forms.php:308
+msgid "Upload an image"
+msgstr "Subir unha imaxe"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+msgid "Upload audio files"
+msgstr "Subir ficheiros de audio"
+
+#: includes/class-pn-cookies-manager-forms.php:251
+msgid "Upload files"
+msgstr "Cargar ficheiros"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+msgid "Upload images"
+msgstr "Subir imaxes"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+msgid "Upload videos"
+msgstr "Subir vídeos"
+
+#: includes/class-pn-cookies-manager-seasonal.php:124
+msgid "Whole platform"
+msgstr "Toda a plataforma"
+
+#: includes/class-pn-cookies-manager-ajax.php:109
+msgid "You are not authorized to perform this action."
+msgstr "Non tes permiso para realizar esta acción."

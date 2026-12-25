@@ -41,9 +41,9 @@ class PN_COOKIES_MANAGER_Popups {
         ?>
         <div id="<?php echo esc_attr($options['id']); ?>" class="pn-cookies-manager-popup pn-cookies-manager-display-none-soft <?php echo esc_attr($options['class']); ?>">
             <div class="pn-cookies-manager-popup-overlay"></div>
-            <div class="pn-cookies-manager-popup-content">
+            <div class="pn-cookies-manager-popup-content" role="dialog" aria-modal="true">
                 <?php if ($options['closeButton']) : ?>
-                    <button type="button" class="pn-cookies-manager-popup-close-wrapper"><i class="material-icons-outlined">close</i></button>
+                    <button type="button" class="pn-cookies-manager-popup-close-wrapper" aria-label="<?php esc_attr_e( 'Close', 'pn-cookies-manager' ); ?>"><i class="material-icons-outlined">close</i></button>
                 <?php endif; ?>
                 <?php echo wp_kses_post($content); ?>
             </div>

@@ -191,6 +191,7 @@ class PN_COOKIES_MANAGER {
 		 * The class managing the custom selector component.
 		 */
 		require_once PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-selector.php';
+		require_once PN_COOKIES_MANAGER_DIR . 'includes/class-pn-cookies-manager-seasonal.php';
 
 		/**
 		 * The class responsible for consent analytics.

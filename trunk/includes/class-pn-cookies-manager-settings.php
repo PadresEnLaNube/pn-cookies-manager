@@ -308,7 +308,7 @@ class PN_COOKIES_MANAGER_Settings
     <div id="pn-cookies-manager-banner-preview-overlay"
       class="pn-cookies-manager-popup pn-cookies-manager-popup-size-full-size pn-cookies-manager-display-none-soft">
       <div class="pn-cookies-manager-popup-overlay"></div>
-      <div class="pn-cookies-manager-popup-content">
+      <div class="pn-cookies-manager-popup-content" role="dialog" aria-modal="true" aria-label="<?php esc_attr_e('Banner preview', 'pn-cookies-manager'); ?>">
         <button type="button" id="pn-cookies-manager-banner-preview-close" class="pn-cookies-manager-popup-close-wrapper" aria-label="<?php esc_attr_e('Close', 'pn-cookies-manager'); ?>"><i class="material-icons-outlined" aria-hidden="true">close</i></button>
         <div id="pn-cookies-manager-banner-preview-frame" class="pn-cookies-manager-banner-preview-frame"></div>
       </div>
@@ -1396,6 +1396,9 @@ class PN_COOKIES_MANAGER_Settings
     ];
 
     // Close System section after User Roles
+    // Seasonal decorations (shared component): master switch and per-period modes.
+    $pn_cookies_manager_options = array_merge($pn_cookies_manager_options, PN_COOKIES_MANAGER_Seasonal::settings_fields());
+
     $pn_cookies_manager_options['pn_cookies_manager_system_section_end'] = [
       'id' => 'pn_cookies_manager_system_section_end',
       'section' => 'end',
@@ -1798,13 +1801,14 @@ class PN_COOKIES_MANAGER_Settings
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-rp-btn pn-cookies-manager-tooltip"
             title="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>"
             aria-label="<?php esc_attr_e('Recommended plugins', 'pn-cookies-manager'); ?>">
+            <span class="material-icons-outlined">extension</span>
             
             <?php if ($rp_badge_count > 0): ?>
               <span class="pn-cookies-manager-rp-badge"><?php echo (int) $rp_badge_count; ?></span>
             <?php endif; ?>
           </button>
           <input type="file" id="pn-cookies-manager-settings-import-file" class="pn-cookies-manager-settings-hidden-input"
-            accept=".json">
+            accept=".json" aria-label="<?php esc_attr_e('Import settings file', 'pn-cookies-manager'); ?>">
           <button type="button" id="pn-cookies-manager-settings-import"
             class="pn-cookies-manager-settings-footer-icon-btn pn-cookies-manager-tooltip"
             title="<?php esc_attr_e('Import settings', 'pn-cookies-manager'); ?>" aria-label="<?php esc_attr_e('Import settings', 'pn-cookies-manager'); ?>">
@@ -1815,6 +1819,7 @@ class PN_COOKIES_MANAGER_Settings
             title="<?php esc_attr_e('Export settings', 'pn-cookies-manager'); ?>" aria-label="<?php esc_attr_e('Export settings', 'pn-cookies-manager'); ?>">
             <span class="material-icons-outlined">file_download</span>
           </button>
+          <?php PN_COOKIES_MANAGER_Data::pn_cookies_manager_loader(); ?>
           <button type="button" id="pn-cookies-manager-settings-save"
             class="pn-cookies-manager-btn pn-cookies-manager-btn-mini">
             <?php esc_html_e('Save', 'pn-cookies-manager'); ?>
@@ -1827,8 +1832,8 @@ class PN_COOKIES_MANAGER_Settings
     <div class="pn-cookies-manager-popup-overlay pn-cookies-manager-display-none-soft"></div>
     <div id="pn-cookies-manager-recommended-plugins"
       class="pn-cookies-manager-popup pn-cookies-manager-popup-size-medium pn-cookies-manager-display-none-soft">
-      <div class="pn-cookies-manager-popup-content pn-cookies-manager-p-30">
-        <h3><?php esc_html_e('Recommended Plugins', 'pn-cookies-manager'); ?></h3>
+      <div class="pn-cookies-manager-popup-content pn-cookies-manager-p-30" role="dialog" aria-modal="true" aria-labelledby="pn-cookies-manager-recommended-plugins-title">
+        <h3 id="pn-cookies-manager-recommended-plugins-title"><?php esc_html_e('Recommended Plugins', 'pn-cookies-manager'); ?></h3>
         <p>
           <?php esc_html_e('Enhance your workflow with these companion plugins.', 'pn-cookies-manager'); ?>
         </p>

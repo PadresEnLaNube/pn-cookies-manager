@@ -3734,3 +3734,155 @@ msgstr "Cookies funcionais"
 
 msgid "Cookies List"
 msgstr "Lista de cookies"
+
+#: includes/class-pn-cookies-manager-seasonal.php:138
+msgid "%s decoration"
+msgstr "Decoração %s"
+
+#: includes/class-pn-cookies-manager-seasonal.php:143
+msgid "Always on"
+msgstr "Sempre ativo"
+
+#: includes/class-pn-cookies-manager-seasonal.php:142
+msgid "Automatic (in season)"
+msgstr "Automático (na época)"
+
+#: includes/class-pn-cookies-manager-seasonal.php:140
+msgid ""
+"Automatic shows it from %1$s to %2$s. Always on shows it all year. Off never"
+" shows it."
+msgstr ""
+"O Automático mostra-a de %1$s a %2$s. Sempre ativo mostra-a durante todo o "
+"ano. Desativado nunca a mostra."
+
+#: includes/class-pn-cookies-manager-settings.php:311
+msgid "Banner preview"
+msgstr "Pré-visualização do banner"
+
+#: includes/class-pn-cookies-manager-seasonal.php:80
+msgid "Christmas"
+msgstr "Natal"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+#: includes/class-pn-cookies-manager-forms.php:317
+msgid "Click to choose or drag and drop the file here"
+msgstr "Clica para escolher ou arrasta e larga o ficheiro aqui"
+
+#: includes/class-pn-cookies-manager-forms.php:269
+msgid "Click to choose or drag and drop the files here"
+msgstr "Clica para escolher ou arrasta e larga os ficheiros aqui"
+
+#: includes/class-pn-cookies-manager-seasonal.php:120
+msgid "Decoration scope"
+msgstr "Âmbito da decoração"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:295
+msgid "Generated Gutenberg blocks"
+msgstr "Blocos Gutenberg gerados"
+
+#: includes/class-pn-cookies-manager-cookie-policy-generator.php:310
+msgid "Generated HTML code"
+msgstr "Código HTML gerado"
+
+#: includes/class-pn-cookies-manager-seasonal.php:86
+msgid "Halloween"
+msgstr "Halloween"
+
+#: includes/class-pn-cookies-manager-settings.php:1811
+msgid "Import settings file"
+msgstr "Importar ficheiro de definições"
+
+#: includes/class-pn-cookies-manager-seasonal.php:113
+msgid ""
+"Master switch for this plugin's seasonal decorations. When it is on, the "
+"decoration of the current period is applied automatically on its dates. "
+"Below you can also force one decoration all year or turn a period off."
+msgstr ""
+"Interruptor principal das decorações sazonais deste plugin. Quando está "
+"ligado, a decoração do período atual é aplicada automaticamente nas suas "
+"datas. Abaixo, também podes forçar uma decoração durante todo o ano ou "
+"desativar um período."
+
+#: includes/class-pn-cookies-manager-seasonal.php:144
+msgid "Off"
+msgstr "Desativado"
+
+#: includes/class-pn-cookies-manager-common.php:472
+msgid "Remove"
+msgstr "Remover"
+
+#: includes/class-pn-cookies-manager-forms.php:220
+msgid "Remove %s"
+msgstr "Remover %s"
+
+#: includes/class-pn-cookies-manager-forms.php:314
+msgid "Replace file"
+msgstr "Substituir ficheiro"
+
+#: includes/class-pn-cookies-manager-seasonal.php:112
+msgid "Seasonal decorations"
+msgstr "Decorações sazonais"
+
+#: includes/class-pn-cookies-manager-seasonal.php:123
+msgid "Suite pages only"
+msgstr "Apenas páginas da suite"
+
+#: includes/class-pn-cookies-manager-seasonal.php:121
+msgid ""
+"Suite pages only applies the decorations where this suite shows its own "
+"interface. Whole platform applies them on every front-end and administration"
+" page of the site, theme buttons included. Turning it on in any one suite "
+"plugin turns it on for the whole platform."
+msgstr ""
+"A opção Apenas páginas da suite aplica as decorações onde esta suite mostra "
+"a sua própria interface. A opção Plataforma inteira aplica-as em todas as "
+"páginas de front-end e de administração do site, botões do tema incluídos. "
+"Ativá-la em qualquer plugin da suite ativa-a para toda a plataforma."
+
+#: includes/class-pn-cookies-manager-ajax.php:117
+msgid "The requested settings section could not be found."
+msgstr "Não foi possível encontrar a secção de definições pedida."
+
+#: includes/class-pn-cookies-manager-forms.php:251
+#: includes/class-pn-cookies-manager-forms.php:299
+msgid "Upload a file"
+msgstr "Carregar um ficheiro"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+#: includes/class-pn-cookies-manager-forms.php:302
+msgid "Upload a video"
+msgstr "Carregar um vídeo"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+#: includes/class-pn-cookies-manager-forms.php:305
+msgid "Upload an audio file"
+msgstr "Carregar um ficheiro de áudio"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+#: includes/class-pn-cookies-manager-forms.php:308
+msgid "Upload an image"
+msgstr "Carregar uma imagem"
+
+#: includes/class-pn-cookies-manager-forms.php:250
+msgid "Upload audio files"
+msgstr "Carregar ficheiros de áudio"
+
+#: includes/class-pn-cookies-manager-forms.php:251
+msgid "Upload files"
+msgstr "Carregar ficheiros"
+
+#: includes/class-pn-cookies-manager-forms.php:248
+msgid "Upload images"
+msgstr "Carregar imagens"
+
+#: includes/class-pn-cookies-manager-forms.php:249
+msgid "Upload videos"
+msgstr "Carregar vídeos"
+
+#: includes/class-pn-cookies-manager-seasonal.php:124
+msgid "Whole platform"
+msgstr "Plataforma inteira"
+
+#: includes/class-pn-cookies-manager-ajax.php:109
+msgid "You are not authorized to perform this action."
+msgstr "Você não tem permissão para executar esta ação."

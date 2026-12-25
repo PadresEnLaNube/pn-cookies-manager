@@ -81,7 +81,7 @@ class PN_COOKIES_MANAGER_Ajax_Nopriv {
 
           if ($is_multiple_field) {
             $pn_cookies_manager_clear_key = $clear_key;
-            ${$pn_cookies_manager_clear_key} = $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
+            $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
 
             if (!empty($posted_value)) {
               $unslashed_array = $posted_value;
@@ -115,10 +115,9 @@ class PN_COOKIES_MANAGER_Ajax_Nopriv {
               // parallel arrays aligned (e.g. cookie id/duration/description)
               $sanitized_array = array_values($sanitized_array);
 
-              ${$pn_cookies_manager_clear_key} = $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = $sanitized_array;
+              $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = $sanitized_array;
             } else {
               // Explicitly store empty array for multiple fields with no selection
-              ${$pn_cookies_manager_clear_key} = [];
               $pn_cookies_manager_key_value[$pn_cookies_manager_clear_key] = [];
             }
           } else {
@@ -133,7 +132,7 @@ class PN_COOKIES_MANAGER_Ajax_Nopriv {
                 $pn_cookies_manager_key['field_config'] ?? [],
               ) : '';
             
-              ${$pn_cookies_manager_key['id']} = $pn_cookies_manager_key_value[$pn_cookies_manager_key['id']] = $pn_cookies_manager_key_id;
+              $pn_cookies_manager_key_value[$pn_cookies_manager_key['id']] = $pn_cookies_manager_key_id;
           }
         }
       }

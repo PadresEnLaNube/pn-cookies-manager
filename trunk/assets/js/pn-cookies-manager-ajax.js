@@ -126,6 +126,11 @@
         }
 
         pn_cookies_manager_btn.removeClass('pn-cookies-manager-link-disabled').siblings('.pn-cookies-manager-waiting').addClass('pn-cookies-manager-display-none')
+      }).fail(function() {
+        // Transport-level failure: recover the button and its loader
+        // exactly as on success, and tell the admin it did not save.
+        pn_cookies_manager_btn.removeClass('pn-cookies-manager-link-disabled').siblings('.pn-cookies-manager-waiting').addClass('pn-cookies-manager-display-none');
+        pn_cookies_manager_get_main_message(pn_cookies_manager_i18n.an_error_has_occurred);
       });
 
       delete window['pn_cookies_manager_window_vars'];

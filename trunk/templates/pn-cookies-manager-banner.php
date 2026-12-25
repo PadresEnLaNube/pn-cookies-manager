@@ -183,7 +183,7 @@ $pn_cookies_manager_save_text = __('Save preferences', 'pn-cookies-manager');
 <div class="pn-cookies-manager-settings-panel" role="dialog" aria-labelledby="pn-cookies-manager-settings-title" aria-modal="true">
   <div class="pn-cookies-manager-settings-panel-header">
     <h3 class="pn-cookies-manager-settings-panel-title" id="pn-cookies-manager-settings-title"><?php echo esc_html($pn_cookies_manager_settings_text); ?></h3>
-    <button type="button" class="pn-cookies-manager-settings-panel-close" aria-label="<?php esc_attr_e('Close', 'pn-cookies-manager'); ?>">&times;</button>
+    <button type="button" class="pn-cookies-manager-settings-panel-close" aria-label="<?php esc_attr_e('Close', 'pn-cookies-manager'); ?>"><i class="material-icons-outlined" aria-hidden="true">close</i></button>
   </div>
 
   <div class="pn-cookies-manager-settings-panel-body">

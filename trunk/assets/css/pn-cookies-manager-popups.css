@@ -52,8 +52,9 @@
     position: absolute;
     top: 10px;
     right: 10px;
-    background: none;
-    border: none;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
     font-size: 24px;
     cursor: pointer;
     color: #666;
@@ -64,6 +65,7 @@
 }
 .pn-cookies-manager-popup-close-wrapper:hover {
     color: #000;
+    background: rgba(0, 0, 0, 0.06) !important;
 }
 
 /* Gallery styles */

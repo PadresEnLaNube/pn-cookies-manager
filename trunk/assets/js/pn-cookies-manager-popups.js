@@ -28,6 +28,13 @@
   
         // Show popup - Remove any inline styles and add active class
         popupElement.removeClass('pn-cookies-manager-display-none-soft').addClass('pn-cookies-manager-popup-active').css('display', '');
+        popupElement.data('pnA11yOpener', document.activeElement);
+        var pnA11yFocusable = popupElement.find('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])').filter(':visible');
+        if (pnA11yFocusable.length) {
+          pnA11yFocusable.first().focus();
+        } else {
+          popupElement.find('.pn-cookies-manager-popup-content').attr('tabindex', '-1').focus();
+        }
   
         // Ensure close button is present (unless ESC is disabled)
         var popupContent = popupElement.find('.pn-cookies-manager-popup-content');
@@ -59,6 +66,12 @@
       },
   
       close: function() {
+        var pnA11yOpener = null;
+        $('.pn-cookies-manager-popup').each(function() {
+          var pnA11ySaved = $(this).data('pnA11yOpener');
+          if (pnA11ySaved) { pnA11yOpener = pnA11ySaved; }
+          $(this).removeData('pnA11yOpener');
+        });
         // Hide all popups - Remove classes and set inline display:none
         $('.pn-cookies-manager-popup').each(function() {
           $(this).removeClass('pn-cookies-manager-popup-active').addClass('pn-cookies-manager-display-none-soft').css('display', 'none');
@@ -77,6 +90,9 @@
         });
 
         document.body.classList.remove('pn-cookies-manager-popup-open');
+        if (pnA11yOpener && document.contains(pnA11yOpener) && typeof pnA11yOpener.focus === 'function') {
+          pnA11yOpener.focus();
+        }
       }
     };
   
@@ -109,6 +125,31 @@
         }
       });
   
+      // Keep keyboard focus inside the open popup (focus trap)
+      $(document).on('keydown', function(e) {
+        if (e.key !== 'Tab') {
+          return;
+        }
+        var $pnA11yActive = $('.pn-cookies-manager-popup.pn-cookies-manager-popup-active').last();
+        if (!$pnA11yActive.length) {
+          return;
+        }
+        var $pnA11yItems = $pnA11yActive.find('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])').filter(':visible');
+        if (!$pnA11yItems.length) {
+          e.preventDefault();
+          return;
+        }
+        var pnA11yFirst = $pnA11yItems.first()[0];
+        var pnA11yLast = $pnA11yItems.last()[0];
+        if (e.shiftKey && document.activeElement === pnA11yFirst) {
+          e.preventDefault();
+          pnA11yLast.focus();
+        } else if (!e.shiftKey && document.activeElement === pnA11yLast) {
+          e.preventDefault();
+          pnA11yFirst.focus();
+        }
+      });
+
       // Close popup when clicking close button
       $(document).on('click', '.pn-cookies-manager-popup-close, .pn-cookies-manager-popup-close-wrapper', function(e) {
         e.preventDefault();

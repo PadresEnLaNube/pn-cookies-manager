@@ -73,7 +73,7 @@ class PN_COOKIES_MANAGER_Data {
 	 */
 	public static function pn_cookies_manager_popup_loader() {
 		?>
-			<div class="pn-cookies-manager-popup-content">
+			<div class="pn-cookies-manager-popup-content" role="dialog" aria-modal="true">
 				<div class="pn-cookies-manager-loader-circle-wrapper"><div class="pn-cookies-manager-text-align-center"><div class="pn-cookies-manager-loader-circle"><div></div><div></div><div></div><div></div></div></div></div>
 			</div>
 		<?php

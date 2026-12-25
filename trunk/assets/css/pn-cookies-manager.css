@@ -1547,6 +1547,148 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     width:100%;
     height:100px;
   }
+  .pn-cookies-manager-upload{
+    position:relative;
+    text-align:left;
+  }
+  .pn-cookies-manager-upload-list{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    margin-bottom:10px;
+  }
+  .pn-cookies-manager-upload-list:empty{
+    margin-bottom:0;
+  }
+  .pn-cookies-manager-upload-item{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border:1px solid #dcdcde;
+    border-radius:8px;
+    padding:8px 10px;
+    background:#ffffff;
+  }
+  .pn-cookies-manager-upload-item-icon{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:40px;
+    height:40px;
+    flex:0 0 40px;
+    border-radius:6px;
+    background:#f0f0f1;
+    color:color-mix(in srgb, var(--pn-cookies-manager-color-main) 55%, #000000);
+    overflow:hidden;
+  }
+  .pn-cookies-manager-upload-item-icon i{
+    font-size:24px;
+  }
+  .pn-cookies-manager-upload-item-thumb{
+    width:40px;
+    height:40px;
+    object-fit:cover;
+    display:block;
+  }
+  .pn-cookies-manager-upload-item-meta{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+    min-width:0;
+  }
+  .pn-cookies-manager-upload-item-name{
+    font-weight:600;
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+  }
+  .pn-cookies-manager-upload-item-size{
+    font-size:12px;
+    opacity:0.7;
+  }
+  .pn-cookies-manager-upload-remove{
+    background:transparent;
+    border:0;
+    cursor:pointer;
+    padding:6px;
+    margin:0;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:inherit;
+    flex:0 0 auto;
+  }
+  .pn-cookies-manager-upload-remove:hover{
+    background:rgba(0,0,0,0.06);
+  }
+  .pn-cookies-manager-upload-remove i{
+    font-size:20px;
+  }
+  .pn-cookies-manager-upload-zone{
+    border:2px dashed #c3c4c7;
+    border-radius:8px;
+    padding:18px 12px;
+    text-align:center;
+    cursor:pointer;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+    background:#fafafa;
+    transition:border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .pn-cookies-manager-upload-zone:hover{
+    border-color:var(--pn-cookies-manager-color-main);
+  }
+  .pn-cookies-manager-upload-zone.pn-cookies-manager-upload-dragover{
+    border-color:var(--pn-cookies-manager-color-main);
+    background:rgba(0,0,0,0.04);
+  }
+  .pn-cookies-manager-upload-zone-icon{
+    font-size:38px;
+    color:var(--pn-cookies-manager-color-main);
+  }
+  .pn-cookies-manager-upload-zone-label{
+    font-weight:600;
+  }
+  .pn-cookies-manager-upload-zone-hint{
+    font-size:12px;
+    opacity:0.7;
+  }
+  .pn-cookies-manager-upload-remove:focus-visible,
+  .pn-cookies-manager-upload-zone:focus-visible{
+    outline:2px solid var(--pn-cookies-manager-color-main);
+    outline-offset:2px;
+  }
+  .pn-cookies-manager-upload-disabled .pn-cookies-manager-upload-zone{
+    opacity:0.5;
+    cursor:not-allowed;
+  }
+  .pn-cookies-manager-upload-native{
+    position:absolute !important;
+    width:1px !important;
+    height:1px !important;
+    opacity:0;
+    overflow:hidden;
+    clip:rect(0 0 0 0);
+    clip-path:inset(50%);
+    white-space:nowrap;
+  }
+  .pn-cookies-manager-upload .pn-cookies-manager-waiting{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,0.75);
+    z-index:6;
+  }
+  .pn-cookies-manager-upload .pn-cookies-manager-waiting.pn-cookies-manager-display-block{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
   .pn-cookies-manager-input-range{
     height:35px;
     -webkit-appearance:none;
@@ -2111,7 +2253,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     background-color: var(--pn-cookies-manager-color-main-grey);
     border-radius: 4px;
     text-decoration: none;
-    color: #2196F3;
+    color: #0a6ebd;
   }
 
   .pn-cookies-manager-file-link:hover {
@@ -2143,7 +2285,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 
   .pn-cookies-manager-checkbox-status.unchecked {
     background-color: var(--pn-cookies-manager-color-main-grey);
-    color: #757575;
+    color: #6c6c6c;
   }
 
   /* Radio Display */
@@ -2151,7 +2293,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
     display: inline-block;
     padding: 6px 12px;
     background-color: #e3f2fd;
-    color: #1976d2;
+    color: #176dc1;
     border-radius: 4px;
     font-weight: 500;
   }
@@ -2674,7 +2816,7 @@ header .wp-block-navigation .wp-block-navigation-item__content.wp-block-navigati
 [class*="-selector__menu"]{left:0;right:auto;width:100%;overflow-x:hidden}
 [class*="-selector__option"]{box-sizing:border-box;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 [class*="-selector__search"] input{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
-@media (max-width:782px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
+@media (max-width: 768px){[class*="-input-wrapper"] select,[class*="-input-wrapper"] textarea,[class*="-input-wrapper"] input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]){font-size:16px}}
 
 /* pn-suite-popup-zindex-20261220: suite popups above cookies button/banner (999900-999930) */
 .pn-cookies-manager-reopen-btn{z-index:999900!important}
@@ -2702,3 +2844,16 @@ button:not([aria-label]):not([title]) > .material-icons:not(:only-child),
 a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons-outlined:not(:only-child),
 a[class*="-btn"]:not([aria-label]):not([title]) > .material-symbols-outlined:not(:only-child),
 a[class*="-btn"]:not([aria-label]):not([title]) > .material-icons:not(:only-child) { display: none !important; }
+
+/* a11y-focus-net: Accessibility remediation 2026-12-24 (WCAG 2.4.7 / 2.3.3):
+   visible-focus safety net and reduced-motion coverage for every
+   pn-cookies-manager control, including rules that remove the outline. */
+[class*="pn-cookies-manager-"]:focus-visible { outline: 2px solid var(--pn-cookies-manager-color-main, #2271b1) !important; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  [class*="pn-cookies-manager-"], [class*="pn-cookies-manager-"]::before, [class*="pn-cookies-manager-"]::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

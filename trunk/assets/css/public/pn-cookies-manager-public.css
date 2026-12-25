@@ -44,3 +44,9 @@
     background:transparent;
     border:1px solid currentColor;
 }
+
+/* PN responsive layer (360/768/1024) — a11y remediation 2026-12-24: fixed 800px player overflowed small screens. */
+@media (max-width: 1024px) {
+  #pn-cookies-manager-popup-player { width: 100%; max-width: 800px; }
+  .pn-cookies-manager-carousel { width: 100%; }
+}

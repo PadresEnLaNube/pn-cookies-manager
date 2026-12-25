@@ -4,11 +4,11 @@ Donate link: https://padresenlanube.com/
 Tags: cookie consent, gdpr, ccpa, privacy, cookie banner
 Requires at least: 6.3
 Tested up to: 7.2
-Stable tag: 1.0.90
+Stable tag: 1.0.114
 Requires PHP: 7.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-GDPR and CCPA cookie consent for WordPress: automatic cookie scan, preventive script blocking, Google Consent Mode v2, customizable banner and consent logs that prove compliance.
+GDPR cookie consent for WordPress with automatic cookie scanning, a customizable banner and consent records for compliance.
 
 == Description ==
 
@@ -150,25 +150,12 @@ Display a fully customizable cookie consent banner, register the cookies your si
 * Outputs both Gutenberg block markup and raw HTML ready to paste into any WordPress page.
 * Available as a submenu page under Cookies Manager.
 
-= Lazy Settings Sections =
-
-* Settings sections load via AJAX on first open, keeping the page fast even with many options.
-* Each section fetches its content only when expanded, reducing initial page weight.
-
 = Lightweight & Developer Friendly =
 
 * No external dependencies for the front-end banner (jQuery only).
 * Deferred script loading for minimal performance impact.
 * Clean CSS class naming convention (pn-cookies-manager-*) for easy custom styling.
 * Hooks and filters for developer extensibility.
-
-= Key Developer Files =
-
-* class-pn-cookies-manager-ai.php – AI integrations layer (Abilities API, REST endpoints, llms.txt).
-* class-pn-cookies-manager-scheduled-scan.php – Scheduled weekly cookie scan and change reports.
-* class-pn-cookies-manager-privacy-extras.php – CCPA/CPRA opt-out, experimental TCF v2.2 and cross-subdomain consent.
-* class-pn-cookies-manager-script-blocker.php – Preventive script and iframe blocking before consent.
-* class-pn-cookies-manager-notifications.php – Suite notification events (consent_recorded, scan_alert).
 
 
 = AI & automation =
@@ -279,189 +266,132 @@ For support, visit the plugin's support forum on WordPress.org or contact us at 
 
 == Changelog ==
 
-= 1.0.90 =
-* Fix: the Cookie Registry (html_multi) blank template row rendered each subfield without its row index, so the whole stored array reached esc_attr()/esc_textarea() and raised "Array to string conversion" warnings inside the field values; a later save could persist that warning text as the only registered cookie in every category. Field values are now forced scalar in the Forms builder and value getter, the blank row asks for a non-existent row index, the field sanitizer refuses arrays for scalar fields, and the cookies-list shortcode applies the same type guards as the banner template.
+= 1.0.114 =
+* Seasonal decorations: at Christmas the plugin's popups now hang a Santa stocking on their left edge, half outside the frame so it never covers content, and smaller on small screens; the Halloween ornament is unchanged.
 
-= 1.0.89 =
-* Enhancement: the Cookies abilities now declare MCP metadata (meta.mcp.public, type tool), so the official WordPress MCP Adapter exposes them on its default server when AI integrations are enabled. Execution still requires the same capabilities as before.
+= 1.0.113 =
+* Seasonal decorations: the top edge of the plugin's popups and of the cookie settings panel now wears the same thin, irregular strip of snow as the buttons and section headers (one of six silhouettes of plain white snow, dealt at random by the shared script, the bare third included) instead of the old scalloped band, and buttons hosted inside popups and in the settings panel are dealt their snow like any other button.
 
-= 1.0.85 =
-* Fix: memory pattern in the Forms user role selector: it no longer loads every user as a full object (with all their usermeta) when rendering Settings; it now requests only ID, display name and email, and resolves role membership with a separate ids-only query. On sites with tens of thousands of users the old query could exhaust the PHP memory limit (same pattern fixed in PN Learning Manager 1.0.76 and MailPN 1.0.157). No behaviour changes.
-
-= 1.0.84 =
-* Fix: Plugin Check fixes: the four "not set" values in the configuration summary are now printed through wp_kses_post(), as the checker requires for unescaped output. The rendered HTML is identical.
-
-= 1.0.83 =
-* Improvement: the suite button classes (.pn-cookies-manager-btn, .pn-cookies-manager-btn-mini, .pn-cookies-manager-btn-transparent) now pin their essential properties (background, color, font, padding, border, radius, height) with !important in the plugin stylesheet, so themes can no longer restyle them, and they never render a text shadow (text-shadow: none !important).
-
-= 1.0.82 =
-* Fix: the plugin text domain is now actually loaded, so the plugin interface is translated again.
+= 1.0.112 =
+* Plugin Check fixes: added the missing translators comment for the file field remove label and a justified phpcs:ignore annotation for the upload item markup echoed by the Forms class (built internally from escaped values).
 
 
-= 1.0.81 =
-* Improvement: Tutorial navigation buttons (Get Started, Next, Finish Tutorial) are now text-only, with no icons. Icon-only buttons with tooltips are unchanged.
-* Note: This build is based on the local 1.0.78 copy; the version is numbered 1.0.81 to stay ahead of the 1.0.80 build already installed on the servers. Merge the server 1.0.80 changes before uploading.
-= 1.0.78 =
-* Unified all popups on the plugin popup system (PN_COOKIES_MANAGER_Popups): the admin banner preview no longer uses its own fixed overlay/close markup, CSS and fadeIn/fadeOut handling and now opens as a full-size plugin popup, and the Recommended Plugins popup in Settings lost its inline z-index, padding and colour styles. The consent banner itself is unchanged (it is not a popup).
-
-= 1.0.75 =
-* Buttons carry text only (no decorative icons); the booking configuration popup is titled Configuration with a plain Save button.
+= 1.0.111 =
+* Accessibility fix: the uploaded-file icon in Forms file fields now renders in a darkened variant of the main colour (55% main colour mixed with black), so it meets the WCAG 1.4.11 non-text contrast minimum of 3:1 against its light chip background in every colour scheme (the default cyan of PN Learning Manager goes from 1.27:1 to 4.02:1, and site-customised main colours are darkened the same way).
 
 
-= 1.0.74 =
-* Fix: buttons can no longer stretch to giant heights in flex column layouts (landscape phones).
+= 1.0.110 =
+* Minimalist close buttons: the close control in popups and side panels is now just the close icon on a transparent background (no coloured disc behind it), with a subtle neutral hover/focus shade, hardened so theme and page-builder button styles cannot paint it.
+* Seasonal decorations: the Christmas snow on buttons, floating tabs and section headers is now a thin strip of snow running the whole width of the top edge - six different irregular silhouettes of plain white snow with only a whisper of neutral grey shading at the bottom and a soft neutral shadow underneath, the blue tint gone - dealt at random by the seasonal script with a random mirror, while about a third of the elements stay bare, so neighbouring buttons no longer wear the same snow.
 
-= 1.0.73 =
-* Mobile/tablet usability (360/768/1024px): banner buttons are at least 48px tall, the banner is capped to the viewport height and scrolls internally with safe-area padding, banner text is 15px, the settings panel uses the full viewport height (dvh) with a 44px close button, category headers are 56px with a larger toggle hit area, the cookie table scrolls sideways instead of squeezing, settings footer actions stack full-width on phones, and the keyboard focus ring uses a higher-contrast blue. Desktop layout is unchanged.
+= 1.0.109 =
+* Fix: the "Cookie settings" button added to blocked-embed placeholders in 1.0.108 could not be clicked inside responsive embed blocks. The neutralised iframe stayed in the page stretched over the whole embed by the responsive-embed CSS, covering the placeholder and swallowing its clicks. Blocked iframes are now kept fully hidden until consent restores them, so the placeholder button always receives the click, opens the settings panel, and accepting the category brings the embed back in place without reloading.
 
-= 1.0.72 =
-* Suite notifications: this plugin now registers its events in the shared PN notification catalog (pn_notification_catalog filter) and fires pn_notification_event when a consent decision is recorded (consent_recorded, in-app by default, addressed to the visitor when logged in) and when a scheduled scan finds relevant changes (scan_alert, addressed to the site admin, independent of the alert-email setting). Nothing is sent by this plugin (the scheduled-scan alert email is unchanged); MailPN applies the recipient's preferences and decides the channel. Without MailPN nothing changes.
+= 1.0.108 =
+* Blocked embeds (Vimeo, YouTube, maps and other consent-blocked iframes) now carry a call to action: the placeholder shows a "Cookie settings" button - labelled with the same text configured for the banner settings button - that opens the cookie settings panel directly, and accepting the category there restores the embed in place without reloading the page.
 
-= 1.0.71 =
-* Fix: the AI layer is now registered when the plugin loads instead of from the init constructor, so the wp_abilities_api_init hook is never missed; abilities also declare show_in_rest so they appear in the core Abilities API REST endpoints.
+= 1.0.107 =
+* Seasonal decorations: the Christmas snow piles on buttons, floating tabs and section headers are now natural drifts of accumulated snow - an irregular, stroke-free silhouette, white with a very soft cool shading at the base and a soft shadow underneath - resting on the top edge from behind, with the bulk above the edge and only a thin tongue over the face. Each pile also lands at a random spot now: the seasonal script gives every decorated element its own side, mirror and offset along the edge, so no two buttons wear their snow in the same place.
 
-= 1.0.69 =
-* Fix: WordPress Abilities API registration now happens only on the dedicated wp_abilities_api_categories_init / wp_abilities_api_init hooks. The previous 'init' fallback ran before wp_abilities_api_init and triggered "registered too early" notices that could dirty REST JSON responses and, in some setups, prevent the abilities from registering at all. The shared pn-suite category is registered only on wp_abilities_api_categories_init (deduplicated across PN plugins), and registration flags are only set after successful registration. The pn/v1 REST discovery, OpenAPI and llms.txt endpoints are unchanged and keep working without the Abilities API.
-
-= 1.0.68 =
-* Performance: PN Cookies Manager assets (common bundle, admin styles/scripts and the selector) now load in wp-admin only on plugin screens (settings, analytics, cookie policy generator and the widgets screen) instead of every wp-admin screen; the consent banner assets are unchanged. Sites that need them elsewhere can force loading with the pn_cookies_manager_force_admin_assets filter. The pn/cookie-scan-report ability/REST response is cached in a transient for 5 minutes by default (filter pn_cookies_manager_cookie_scan_report_cache_ttl, 0 disables) and is invalidated immediately when a scan is saved or deleted; registry/compliance option changes can be up to that TTL behind.
-* Accessibility/UX: visible keyboard focus on plugin admin screens, aria-labels on icon-only controls (analytics sort, popup/banner-preview close), and call-to-action links on the empty scan history and scheduled-scan states.
-
-= 1.0.67 =
-* Translations: complete Italian (it_IT), Portuguese (pt_PT), Catalan (ca), Galician (gl_ES), Asturian (ast) and Basque (eu) translations added, in friendly informal address throughout. Machine-assisted from the Spanish translation; human review recommended, especially for Asturian and Basque.
-
-= 1.0.66 =
-* Performance: the common admin/form assets (popups, selector, tooltip, Trumbowyg, Owl Carousel, forms/ajax scripts and the main stylesheet) and the public carousel script no longer load for every front-end visitor. The consent banner (styles, script and icon font) still loads on every page; the common bundle now loads only on pages containing a PN Cookies Manager shortcode or block (including widgets and page-builder content), on plugin action URLs, and in the Customizer preview, and a shortcode/block rendered from a theme or FSE template enqueues it late at render time. wp-admin is unchanged. Sites that hardcode plugin markup in the theme and need the assets in the head can force them with add_filter( 'pn_cookies_manager_force_front_assets', '__return_true' )
-
-= 1.0.65 =
-* Admin menu title harmonised with the PN suite (no PN prefix in the sidebar).
-* Spanish (es_ES) translation revised to informal "tú" address throughout.
+= 1.0.106 =
+* Seasonal decorations: the snow piles on buttons, floating tabs and section headers are now bigger comic-style mounds with a darker outline and a soft shadow, clearly visible on light backgrounds too, and the Christmas gifts picture now has a transparent background instead of the white box.
 
 
-= 1.0.64 =
-* New: "Suite Pro" section at the bottom of the Settings screen (administrators only) describing the optional PN Suite Pro add-on and linking to padresenlanube.com (pricing placeholder); it shows "Pro active" instead when PN Suite Pro is detected. No locked features, no tracking, and this plugin never installs or updates Pro
-
-= 1.0.63 =
-* New (off by default): CCPA/CPRA "Do Not Sell or Share My Personal Information" opt-out in Settings > Regional Privacy & Cross-Subdomain - [pn-cookies-manager-do-not-sell] link shortcode, [pn-cookies-manager-ccpa-opt-out] page control, optional automatic footer link and Do Not Sell page URL, show-to-everyone or US-only (trusted-proxy country) modes. A persistent pncm_ccpa_optout cookie forces Advertising off in the consent cookie, Google Consent Mode v2 defaults/updates and script blocking until the visitor opts back in; Accept All and banner resets do not override it, the GPC signal is honored as an opt-out (including over a previous advertising consent) when GPC is enabled, and opt-out/opt-in are recorded in the consent proof log (ccpa_optout/ccpa_optin, opt-in not double-counted in aggregates)
-* New (off by default, experimental): IAB TCF v2.2 basics, clearly marked not IAB-certified in settings and readme - basic window.__tcfapi stub (ping, getTCData, getInAppTCData, addEventListener, removeEventListener, getVendorList) with the __tcfapiLocator frame, simplified TC core-string generation from banner categories plus a minimal locally configured vendor list (id:name:purposes, validated and capped on save), euconsent-v2 cookie, and a pncm_tcf_consent dataLayer event next to the existing Consent Mode signals; no Global Vendor List is fetched, legitimate-interest purposes stay off, CMP ID defaults to the unregistered placeholder 0
-* New (off by default): cross-subdomain consent - optional validated parent cookie domain (same registrable domain as the site, public suffixes/IP/localhost rejected on save and on every read, extendable via the pn_cookies_manager_public_suffixes filter) shared by the consent, CCPA opt-out and euconsent-v2 cookies, with host-only duplicates expired on write and a browser-side re-check before use
-* Hardening: every new option is validated/normalised through pre_update_option/pre_add_option filters, so the settings form (nonce + administrator), settings import and any other write path fail closed to the safe value; admin notice when a stored cookie domain no longer matches the site or TCF is on with an empty vendor list; a pncm:consent DOM event now fires on every consent change for integrations
-* Fix: after a GPC auto-consent the banner event handlers (including the re-open button) are now registered instead of being skipped by an early return
-
-= 1.0.62 =
-* Packaging: the development test suite is excluded from the distribution package for real - .distignore now lists includes/tests (and a top-level tests/) in every pattern form the packaging tools understand (anchored, plain and recursive), the shipped copy contains no includes/tests directory, and there is no Tests submenu/page or test shortcode in production
-* Plugin Check: ABSPATH direct-access guards added to the AJAX, attachment and post helper classes; attribute/class output escaped for its context (esc_attr()/esc_textarea(), checked()/selected() helpers, companion-plugin SVG icons through wp_kses() with an SVG allowlist instead of an unescaped echo); translator comments moved next to their strings; wp_json_encode()/wp_parse_url()/wp_date() replace json_encode()/parse_url()/date_i18n(); the admin post ID from the request is unslashed before absint()
-* UX: the scheduled-scan alert email field is pre-filled with the site admin email address while no address is stored (or an empty one was saved), instead of showing an empty field with only a placeholder; the send-time fallback to the admin email is unchanged
-
-= 1.0.61 =
-* PN suite menu block: the plugin menu now sits at position 80.5 so all PN plugins stay consecutive in wp-admin (80.1 Customers Manager, 80.2 MailPN, 80.3 UsersPN, 80.4 Tasks Manager, 80.5 Cookies Manager, 80.6 Learning Manager)
-* No external font request: the Material Symbols Outlined icon font is bundled locally (assets/fonts/, Apache License 2.0) instead of loaded from Google Fonts
-
-= 1.0.60 =
-
-* Compatibility: Requires at least WordPress 6.3 (block apiVersion 3, deferred script loading strategy and sanitize_url()); the Abilities API integration stays optional and feature-detected on WordPress 6.9+
-* Plugin Check: ordered, translator-documented placeholders, escaped output, sanitized and unslashed AJAX inputs (settings import and saved scans included), wp_date() for the scan CSV filename, and error logging only under WP_DEBUG
-* Packaging: the built-in test suite and its admin page/card no longer ship with the plugin (.distignore already excluded them); block.json now declares apiVersion 3 and the same category the editor script registers
-* Fix: settings import now preserves array options (such as the cookie registry) instead of flattening them, and malformed AJAX payloads are rejected instead of raising warnings
-
-= 1.0.59 =
-
-* New: scheduled weekly cookie scan (WP-Cron, on by default, first run about an hour after activation/update, then weekly; unscheduled on deactivation and uninstall) reusing the existing scanner and its anti-SSRF validation over the home page plus a configurable sample of key pages (1-20, default 6)
-* New: change report in Settings > Cookie Scanner comparing each run with the previous successful one - new/removed cookies, cookies set before consent that are not registered as Necessary (Set-Cookie names only, values are never stored), and third-party scripts/iframes loading live before consent, with uncategorised hosts flagged; latest 12 reports kept, highlighted warning plus dismissible admin notice when changes need attention, and a "Run scan now" button (capability, nonce and cooldown protected)
-* New: email alert only when a weekly scan finds relevant changes (never on no-change runs or the first baseline), configurable on/off and recipient (site admin email by default)
-* AI & automation: pn/cookie-scan-report (admin only) now also returns the scheduled-scan status, next run and latest change report
-* Hardening: failed runs never become the comparison baseline, cron runs are lock- and rate-guarded, sampled URLs are same-host only with query strings stripped, and reports store cookie names/hosts only
-
-= 1.0.58 =
-
-* AI & automation: WordPress Abilities API support (pn/consent-status for the visitor's own consent or anonymised admin aggregates, pn/cookie-scan-report for the latest scan and compliance summary) with JSON Schemas, registered under the pn-suite category when available
-* AI & automation: REST namespace pn/v1 reusing the ability callbacks, plus suite-wide discovery at /wp-json/pn/v1/abilities and an OpenAPI 3.0 document at /wp-json/pn/v1/openapi.json (idempotent across PN plugins, Application Passwords for admin operations)
-* AI & automation: virtual /llms.txt with a privacy and consent summary (shared idempotently across PN plugins), new AI integrations setting (on by default), and an AI crawlers note: crawlers are not blocked by default, opt out via robots.txt or the pn_cookies_manager_ai_block_ai_crawlers filter
-
-= 1.0.57 =
-
-* Quick Setup: Auto-configure now shows a visible success summary (or a clear error) in the card, verifies the applied settings were really saved before confirming, and leaves a one-time notice after the page reloads so you can see exactly what changed
-* Quick Setup card and settings page now link to the documentation and support forum
-* Analytics: category bars use a neutral track, so 0% acceptance reads as empty instead of a full bar; days with no data are 0 wide; empty state explains when data will appear and links to the banner settings
-* Recommended plugins modal now lists the full PN suite (including PN Learning Manager and PN Cookies Manager itself), and the footer button is labelled "Recommended plugins" instead of an icon-only "+"
-* Consistent English naming: plugin renamed to "PN Cookies Manager – GDPR Cookie Consent", admin menu and page titles unified, Cookie Policy Generator submenu matches its page title
-* Fix Spanish translation of the "Clear analytics data" button (it read as a statement instead of a delete action)
-* Fix unreadable hover on transparent buttons (main-colour text on a near-black background)
-* Readme: SEO title, tags and short description, tested up to WordPress 7.2, screenshots section and new FAQ entries
-
-= 1.0.56 =
-
-* Security: rate-limit (10/hour per visitor) and 24 h deduplication of identical decisions on the public consent-logging endpoint, with generic responses
-* Security: consent log purge now uses the configured retention (clamped to 30-3650 days) in the daily cron, the cron and log table schema are ensured on update, and Analytics warns when the log grows past a threshold
-* Privacy: regional consent defaults only trust geolocation headers from an explicitly configured trusted proxy (new Privacy & Compliance setting, none by default); admin notice when a Cloudflare/Vercel header is detected but no trusted proxy is configured
-* Privacy: stronger consent proof records (exact accepted/rejected categories, banner text hash, plugin version) and signed CSV export with SHA-256 signature
-* Security: cookie scanner follows redirects manually (max 3), revalidating every hop with wp_http_validate_url(), same-host, scheme and port checks, under a total timeout and response-size limit
-* Security: capability checks on the calendar view and tutorial completion AJAX actions; the form-save dispatcher now rejects unknown form types and non-admin callers by default
-* Privacy: dynamically injected scripts are blocked per rejected category even after a partial consent; youtube-nocookie.com embeds get the iframe placeholder too
-* Accessibility: initial focus goes to the banner instead of the Accept button, and ESC closes the banner without consenting
-* Hygiene: .distignore keeps tests and development files out of the distribution zip
-
-= 1.0.55 =
-
-* Add configuration summary blocks (Cookie Registry, Script Blocking, Privacy & Compliance) at the top of the settings page with expandable details, status dots, and live option values
-* Add one-click auto-configure button that applies recommended defaults: populates all cookie presets, enables script blocking with default patterns, sets GCM to advanced mode, enables GPC, strict regional defaults, and consent analytics
-* Add auto-configure AJAX handler with capability check, preset population, privacy policy auto-detection, and auto-configured flag
-* Add Cookie Policy Generator submenu page that builds cookie policy content from registered cookies with Gutenberg block markup and raw HTML output
-* Add Run Tests card with icon, description, and transparent button matching the auto-configure card style
-* Replace cookie registry merge-on-save with direct replacement so that deleted cookies are actually removed instead of being re-added from the database
-* Add cleanup for categories where all cookies were removed to explicitly clear the stored arrays
-* Add is_string() guards in the cookie registry save handler to prevent non-string values from being stored in cookie arrays
-* Add is_string() guards in the frontend banner template to skip non-string cookie values instead of rendering "Array" text
-* Fix cookie scanner progress message showing literal "%actual%" instead of the current page number in Spanish, Catalan, and Galician translations
-* Reduce spacing between the form sections and the Run Tests card
-
-= 1.0.50 =
-
-* Add Secure flag to the consent cookie when site is served over HTTPS
-* Add SSRF protection to the cookie scanner: validate URLs against site host, reject private/reserved IP ranges, disable redirect following, and enable SSL verification
-* Propagate scanner errors to the admin UI with differentiated error messages per URL
-* Add preventive script and iframe blocking before user consent via new Script Blocker class
+= 1.0.105 =
+* Forms: the file, image, video and audio upload fields now use an intuitive drop zone (click to choose or drag and drop) with a per-file row showing a type icon, name and size, and minimalist Material icon actions to replace or remove each file. Dropped files upload right away with the shared Data loader while they are sent. Field names, stored values and field configuration are unchanged.
+* Add AI integrations layer with WordPress Abilities API (WordPress 6.9+): pn/consent-status and pn/cookie-scan-report abilities
+* Add MCP metadata for the official WordPress MCP Adapter
+* Add REST API namespace pn/v1 with idempotent discovery routes, OpenAPI 3.0 document generation and Application Password authentication
+* Add virtual /llms.txt endpoint for AI crawlers with privacy/consent summary
+* Add suite-wide notification events: consent_recorded and scan_alert, integrating with MailPN for channel/preference routing
+* Add scheduled weekly cookie scan (WP-Cron) comparing current site with previous baseline to detect new/removed cookies and unblocked scripts
+* Add cookie scan change reports with highlighted warnings, dismissible admin notices and email alerts
+* Add configurable scan sample size (1-20 key pages per scan, default 6)
+* Add CCPA/CPRA "Do Not Sell or Share My Personal Information" opt-out with [pn-cookies-manager-do-not-sell] and [pn-cookies-manager-ccpa-opt-out] shortcodes
+* Add persistent CCPA opt-out cookie that forces Advertising category off; GPC signal honoured as opt-out
+* Add experimental (non-certified) IAB TCF v2.2 support with window.__tcfapi stub, simplified TC core-string generation, euconsent-v2 cookie
+* Add cross-subdomain consent cookies with validated parent domain setting
+* Add Secure flag to consent cookie when site is served over HTTPS
+* Add configuration summary blocks at top of settings page with live status dots and collapsible details
+* Add one-click Auto-configure button that applies recommended defaults
+* Add Cookie Policy Generator submenu page with Gutenberg block markup and raw HTML output
+* Add Tests submenu page (administrators only) for the standalone test runner
+* Add full individual consent proof logging with pncm_consent_log table
+* Add policy version hash based on banner message content and total registered cookie count
+* Add consent log CSV export with SHA-256 signature line for edit detection
+* Add configurable consent log retention period (clamped to 30-3650 days, default 730) with daily cron purge
+* Add preventive script and iframe blocking before user consent via Script Blocker class
 * Add admin settings section to configure blocking patterns per category with sensible defaults
-* Add toggle to enable/disable script blocking globally
-* Re-enable blocked scripts and restore iframe sources client-side when the user grants consent
+* Add re-enabling of blocked scripts and restoring of iframe sources client-side when user grants consent
 * Add MutationObserver to intercept and block dynamically injected scripts that match blocking patterns
-* Delete known tracking cookies client-side when a user revokes consent for a category
+* Add client-side deletion of known tracking cookies when a user revokes consent
 * Add Google Consent Mode v2 Basic/Advanced mode selector
 * Add regional consent defaults based on user geolocation with EU/EEA country list
-* Add regional defaults mode selector: Strict, Mixed, and Lenient
-* Add geolocation fallback setting for when user region cannot be detected
-* Add Global Privacy Control (GPC) support with automatic opt-out consent
-* Add GPC toggle in Privacy & Compliance settings section
-* Add WP Consent API integration with category mapping and consent sync
-* Add individual consent proof logging table with hashed IP, user agent, consent hash, policy version, categories, consent type, region, and GPC signal
-* Add policy version hash based on banner message content and registered cookie count
-* Add consent log CSV export from the Analytics admin page
-* Add consent log purge with configurable retention period from the Analytics admin page
-* Add ARIA attributes to the cookie banner for screen reader support
-* Add focus management and focus trap in the settings panel
-* Add keyboard accessibility for category headers
-* Add :focus-visible, prefers-reduced-motion, and prefers-contrast CSS support
-* Add hideable settings banner image with close button and AJAX persistence
-* Add Script Blocking and Privacy & Compliance settings sections
-* Add Tests submenu page under Cookies Manager for administrators
-* Add standalone test runner with tests for scanner security, consent cookies, GCM signals, and consent logging
-* Add file upload input type, section labels, and colored section headers in the forms builder
-* Fix default value logic for options to only apply defaults when get_option returns false
-* Fix unsaved changes warning appearing on page load due to browser normalizing color input values
-* Fix tutorial completion handler to pass boolean directly
-
-= 1.0.46 =
-
-* New: Added Cookie Scanner section to detect cookies used on your website
-* New: Scan multiple pages to identify cookies from videos, forms, and external tools
-* New: Detailed cookie information with name, provider/domain, duration, category, and purpose
-* New: Export scan results to CSV format
-* New: Scan history with date, time, and cookies found per scan
-* Improved: Reorganized settings structure - Design and User Roles are now subsections within System
-* Enhanced: Cookie detection for YouTube, Vimeo, Google Maps, HubSpot, Mailchimp, and more
-* Enhanced: Automatic categorization of detected cookies based on known patterns
-* Enhanced: Database table for storing scan history and results
-
-= 1.0.0 =
-
-Hello world!
+* Add regional defaults mode selector: Strict, Mixed, Lenient
+* Add trusted-proxy geolocation validation (Cloudflare, Vercel or none)
+* Add admin notice when geolocation header detected but no trusted proxy configured
+* Add Global Privacy Control (GPC) support
+* Add WP Consent API integration
+* Add Cookie Scanner section with batch processing and progress indicator
+* Add automatic categorization of discovered cookies
+* Add one-click import of scanned cookies into the Cookie Registry with smart duplicate detection
+* Add scan history with ability to view, export (CSV), and delete previous scans
+* Add SSRF protection in cookie scanner with IP range validation, redirect validation and size limits
+* Add rate-limiting (10/hour per visitor) on public consent-logging endpoint with 24-hour deduplication
+* Add option validation through pre_update_option/pre_add_option filters
+* Add capability checks to form-save dispatcher rejecting unknown form types
+* Add option validation for CCPA mode, TCF CMP ID, TCF publisher country code and cookie domain
+* Add public suffix list validation for cross-subdomain cookie domain
+* Add full ARIA support to cookie banner
+* Add focus management: save and restore focus when opening/closing banner and settings panel
+* Add focus trap in settings panel
+* Add keyboard accessibility for category headers (Enter/Space to toggle) and ESC to close banner
+* Add :focus-visible outline styles for all interactive elements
+* Add @media (prefers-reduced-motion: reduce) and @media (prefers-contrast: high) support
+* Add mobile/tablet usability: 48px minimum banner buttons, viewport-capped banner, 44px close button
+* Add lazy-loaded settings sections via AJAX
+* Remove PHP variable variables across AJAX handlers
+* Wrap SHOW TABLES LIKE queries with $wpdb->prepare()
+* Add is_string() guards in cookie registry save handler and frontend banner template
+* Add missing wp_unslash() before sanitize_text_field()
+* Replace regex-based getCookieValue() with safe split approach to avoid regex injection
+* Fix Cookie Registry blank template row rendering causing "Array to string conversion" warnings
+* Fix memory pattern in Forms user role selector: request only needed columns
+* Fix plugin text domain loading
+* Fix cookie scanner progress message in Spanish, Catalan and Galician
+* Fix default value logic to only apply defaults when get_option returns false
+* Fix unsaved changes warning appearing on page load
+* Fix open redirect vulnerability after GPC auto-consent
+* Remove duplicate body_class filter registration
+* Pre-load all category options into cache map before cookie import loop
+* Set autoload=false on update_option() calls for cookie registry fields
+* Add static-cached get_banner_options() method loading options in single pass
+* Add clearInterval() cleanup on beforeunload for countdown timer
+* Add observer.disconnect() cleanup on beforeunload for MutationObserver
+* Add 5-minute transient cache for pn/cookie-scan-report
+* Add upgrade routine (pncm_maybe_upgrade) for cron and schema maintenance
+* Implement full data cleanup in uninstall.php: drop tables, delete options and transients, unschedule cron, remove role
+* Replace cookie registry merge-on-save with direct replacement so deleted cookies are actually removed
+* Change loose comparisons to strict for get_option() checks
+* Replace date() with gmdate(), unlink() with wp_delete_file()
+* Replace string concatenation inside __() with sprintf() and positional placeholders
+* Add translator comments before all translation function calls containing format placeholders
+* Add ABSPATH direct-access guards
+* Escape attribute/class output with esc_attr()/esc_textarea(), use checked()/selected() helpers
+* Use wp_json_encode()/wp_parse_url()/wp_date() instead of json_encode()/parse_url()/date_i18n()
+* Remove action/method from KSES form tag allowlist
+* Eliminate duplicate get_post_meta(), get_user_meta(), get_option() calls
+* Add pncm_csv_escape() helper in consent log CSV export to prevent CSV injection
+* Conditional popup/footer template loading: only include modal markup on screens where the plugin CSS/JS load
+* Add file_exists() guard for privacy-extras require_once
+* Update plugin name to "PN Cookies Manager -- GDPR Cookie Consent"
+* Harmonise admin menu title with PN suite
+* PN suite menu position 80.5 for consistent sidebar ordering
+* Add Suite Pro section at the bottom of Settings screen
+* Add recommended plugins modal listing the full PN suite
+* Add Italian, Portuguese, Catalan, Galician, Asturian and Basque translations
+* Update Spanish translation to informal "tu" address throughout
+* Conditional front-end and admin asset loading
+* Bundle Material Icons Outlined icon font locally replacing Google Fonts CDN
+* Add .distignore for distribution packaging
+* Add visible keyboard focus and aria-labels on icon-only controls

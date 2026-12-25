@@ -99,10 +99,6 @@ class PN_COOKIES_MANAGER_Tutorial
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Cookie categorization and management', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('GDPR and privacy regulation compliance', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('User preference tracking and consent logs', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('One-click Auto-configure with recommended GDPR defaults', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Automatic cookie scanner and weekly compliance monitoring', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Google Consent Mode v2 and preventive script blocking', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">check_circle</i> <?php esc_html_e('Consent proof logs with CSV export for compliance audits', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
       <div class="pn-cookies-manager-tutorial-footer">
@@ -132,7 +128,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <p><?php esc_html_e('Configure the appearance and behavior of your cookie consent banner to match your website design.', 'pn-cookies-manager'); ?></p>
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">palette</i> <?php esc_html_e('Customize colors, fonts and styles', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">position</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">aspect_ratio</i> <?php esc_html_e('Choose banner position and layout', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">text_fields</i> <?php esc_html_e('Edit consent messages and button labels', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
@@ -169,7 +165,7 @@ class PN_COOKIES_MANAGER_Tutorial
         <ul class="pn-cookies-manager-tutorial-features">
           <li><i class="material-icons-outlined">shield</i> <?php esc_html_e('Essential cookies (always active)', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">analytics</i> <?php esc_html_e('Analytics and performance cookies', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">ads</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
+          <li><i class="material-icons-outlined">ads_click</i> <?php esc_html_e('Marketing and advertising cookies', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">settings</i> <?php esc_html_e('Functional and preference cookies', 'pn-cookies-manager'); ?></li>
         </ul>
       </div>
@@ -201,9 +197,6 @@ class PN_COOKIES_MANAGER_Tutorial
           <li><i class="material-icons-outlined">history</i> <?php esc_html_e('Consent log and audit trail', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">policy</i> <?php esc_html_e('Privacy policy and cookie policy links', 'pn-cookies-manager'); ?></li>
           <li><i class="material-icons-outlined">lock</i> <?php esc_html_e('Secure user preference storage', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">block</i> <?php esc_html_e('Third-party scripts are blocked before consent (Script Blocking)', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">code</i> <?php esc_html_e('Google Consent Mode v2 is built in and works with GA4 and Google Ads', 'pn-cookies-manager'); ?></li>
-          <li><i class="material-icons-outlined">public</i> <?php esc_html_e('CCPA opt-out and experimental TCF support available in Settings', 'pn-cookies-manager'); ?></li>
         </ul>
         <p class="pn-cookies-manager-tutorial-tip">
           <i class="material-icons-outlined">info</i>
